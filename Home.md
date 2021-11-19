@@ -8,7 +8,7 @@ Welcome to the jouets wiki!
 
  préparation de la boite à outils ; recyclage d'appareils ménagers, de jouets : garder des composants ; garder des bouts des fils électriques, récupérer des fiches, des prises USB, demander aux ateliers une plaque de circuit "breadbord" pour réaliser des montages sans soudure
 
-# niveau 2 : clique et test
+# niveau 2 : clique et teste
 
 les premiers automates ; installation d'un arduino en ligne ou avec des composants
 

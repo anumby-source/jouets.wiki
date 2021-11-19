@@ -4,9 +4,9 @@ Welcome to the jouets wiki!
 
 5 étapes sont proposés ( électronique, arduino, wifi, robot, système )
 
-# étape 1 : la boite à outils
+# étape 1 : la boîte à outils
 
- préparation de la boite à outils ; recyclage d'appareils ménagers, de jouets : garder des composants ; garder des bouts des fils électriques, récupérer des fiches, des prises USB, demander aux ateliers une plaque de circuit "breadbord" pour réaliser des montages sans soudure
+ préparation de la boîte à outils ; recyclage d'appareils ménagers, de jouets : garder des composants ; garder des bouts des fils électriques, récupérer des fiches, des prises USB, demander aux ateliers une plaque de circuit "breadbord" pour réaliser des montages sans soudure
 
 [Montages ](https://github.com/anumby-source/jouets/wiki/Montages)
 

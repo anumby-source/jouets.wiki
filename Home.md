@@ -1,6 +1,6 @@
 Welcome to the jouets wiki!
 
-
+{{Sommaire}}
 
 5 niveaux sont proposés ( électronique, arduino, wifi, robot, système )
 

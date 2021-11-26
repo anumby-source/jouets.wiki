@@ -1,7 +1,10 @@
 Welcome to the jouets wiki!
 
 1. [étape 1](#étape-1--la-boîte-à-outils)
-1. [étape 2]
+1. [étape 2](#étape-2--clique-et-teste)
+1. [étape 3](#étape-3--click-and-connect)
+1. [étape 4](#étape-4--automates)
+1. [étape 5](#étape-5--systèmes)
 
 5 étapes sont proposées ( électronique, arduino, wifi, robot, système )
 

@@ -19,3 +19,4 @@ automates avec moteur, lampe, afficheur
 automates composés de plusieurs objets 
 
 construction participative de projets 
+![Jouet pour enfant avec des lumières qui s'allument](https://github.com/anumby-source/jouets/blob/main/demo/boite.png)

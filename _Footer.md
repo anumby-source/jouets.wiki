@@ -18,7 +18,7 @@ automates avec moteur, lampe, afficheur
 
 automates composés de plusieurs objets 
 
-construction de projets : Jouets pour enfant avec des lumières qui s'allument, reconnaissance de visage avec un simple module caméra, rose des vents connectée sur internet pour avoir l'orientation du vent et son intensité 
+construction de projets : Jouets pour enfant avec des lumières qui s'allument, reconnaissance de visage avec un simple module caméra, rose des vents connectée sur internet pour avoir l'orientation du vent ( les 8 leds autour de la boite ) et son intensité 
 
 ![Jouet pour enfant avec des lumières qui s'allument](https://github.com/anumby-source/jouets/blob/main/demo/boite.png)
 

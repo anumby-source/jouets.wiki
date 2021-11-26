@@ -8,6 +8,8 @@ montage à base esp avec ajout de la connexion wifi
 
 # Les logiciels et progiciels
 
+aide pour l'utilisation des logiciels libres
+
 ateliers logiciels en environnement arduino
 
 objets connectés en réseau domestique sans programmation (esp easy)

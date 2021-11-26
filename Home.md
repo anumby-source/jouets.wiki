@@ -1,5 +1,8 @@
 Welcome to the jouets wiki!
 
+1. [étape 1]
+1. [étape 2]
+
 5 étapes sont proposées ( électronique, arduino, wifi, robot, système )
 
 # étape 1 : la boîte à outils

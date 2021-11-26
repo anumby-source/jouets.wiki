@@ -3,7 +3,7 @@
 Sommaire:
 1. [étape 1 : la boîte à outils](#étape-1--la-boîte-à-outils)
 1. [étape 2 : clique et teste](#étape-2--clique-et-teste)
-1. [étape 3 : click and connect](#étape-3--click-and-connect)
+1. [étape 3 : click and connect]
 1. [étape 4 : automates](#étape-4--automates)
 1. [étape 5 : systèmes](#étape-5--systèmes)
 

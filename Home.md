@@ -1,6 +1,6 @@
-[TOC]
-
 Welcome to the jouets wiki!
+
+[TOC]
 
 5 étapes sont proposées ( électronique, arduino, wifi, robot, système )
 

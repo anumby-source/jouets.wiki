@@ -1,4 +1,4 @@
-# Les composants (hardware)
+# Les composants 
 
 ateliers orientés sur le matériel, les capteurs
 

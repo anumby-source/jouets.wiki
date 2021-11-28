@@ -31,8 +31,11 @@ Voulez vous comprendre le fonctionnement des appareils électroniques qui nous e
 [Teste ](https://github.com/anumby-source/jouets/wiki/Test)
 
 https://github.com/anumby-source/jouets/tree/main/clique-et-test
+
 https://github.com/arnaudrco/exemples/blob/main/read-me-boite-a-musique.pdf
+
 https://github.com/arnaudrco/exemples/blob/main/read-me-tracker.pdf
+
 https://github.com/arnaudrco/exemples/blob/main/read-me-jacadi.pdf
 
 
@@ -43,8 +46,11 @@ clique et connecte toi sur une connexion WIFI pour communiquer avec le monde ; l
 [Connect ](https://github.com/anumby-source/jouets/wiki/Connect)
 
 https://github.com/arnaudrco/exemples/blob/main/clique-et-connect/click-and-connect.pdf
+
 https://github.com/arnaudrco/exemples/blob/main/read-me-clavier.pdf
+
 https://github.com/arnaudrco/exemples/blob/main/read-meteo.pdf
+
 https://github.com/arnaudrco/festisol/blob/main/co2/read-me-CO2.pdf
 
 # étape 4 : automates 
@@ -58,7 +64,9 @@ il faut un peu de soudure et de la lumière : le kit "festisol" est facile à mo
 [Robot ](https://github.com/anumby-source/jouets/wiki/Robot)
 
 https://github.com/arnaudrco/exemples/blob/main/read-me-jouet-en-bois.pdf
+
 https://github.com/arnaudrco/exemples/blob/main/read-me-camera.pdf
+
 https://github.com/arnaudrco/festisol/blob/main/voiture/read-me-voiture.pdf
 
 # étape 5 : systèmes
@@ -68,5 +76,7 @@ systèmes ; éco-système, intelligence artificelle , serveur, domotique ; le Ra
 [Domotique ](https://github.com/anumby-source/jouets/wiki/Domotique)
 
 https://github.com/arnaudrco/exemples/blob/main/read-me-domotique.pdf
+
 https://github.com/arnaudrco/festisol/blob/main/cymbale/read-me-feu-cymbale.pdf
+
 https://github.com/anumby-source/jouets/blob/main/affichage-a-distance/read-me-affichage.pdf

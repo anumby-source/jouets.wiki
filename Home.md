@@ -59,7 +59,7 @@ il faut un peu de soudure et de la lumière : le kit "festisol" est facile à mo
 
 https://github.com/arnaudrco/exemples/blob/main/read-me-jouet-en-bois.pdf
 https://github.com/arnaudrco/exemples/blob/main/read-me-camera.pdf
-
+https://github.com/arnaudrco/festisol/blob/main/voiture/read-me-voiture.pdf
 
 # étape 5 : systèmes
 
@@ -68,3 +68,4 @@ systèmes ; éco-système, intelligence artificelle , serveur, domotique ; le Ra
 [Domotique ](https://github.com/anumby-source/jouets/wiki/Domotique)
 
 https://github.com/arnaudrco/exemples/blob/main/read-me-domotique.pdf
+https://github.com/anumby-source/jouets/blob/main/affichage-a-distance/read-me-affichage.pdf

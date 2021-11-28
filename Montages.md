@@ -10,3 +10,5 @@ https://github.com/arnaudrco/exemples/blob/main/read-me-electronique.pdf
 
 https://github.com/arnaudrco/exemples/blob/main/read-me-tournesol.pdf
 
+https://github.com/arnaudrco/festisol/blob/main/read-me-horloge.pdf
+

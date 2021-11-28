@@ -42,8 +42,14 @@ il faut un peu de soudure et de la lumière : le kit "festisol" est facile à mo
 
 [Robot ](https://github.com/anumby-source/jouets/wiki/Robot)
 
+https://github.com/arnaudrco/exemples/blob/main/read-me-jouet-en-bois.pdf
+
+https://github.com/arnaudrco/exemples/blob/main/read-me-camera.pdf
+
 # étape 5 : systèmes
 
 systèmes ; éco-système, intelligence artificelle , serveur, domotique ; le Raspberry pi est interdit d'importation en Australie mais c'est un outil très puissant!
 
 [Domotique ](https://github.com/anumby-source/jouets/wiki/Domotique)
+
+https://github.com/arnaudrco/exemples/blob/main/read-me-domotique.pdf

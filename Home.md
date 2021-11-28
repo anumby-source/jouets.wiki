@@ -20,7 +20,7 @@ Sommaire:
 
 https://github.com/arnaudrco/exemples/blob/main/read-me-electronique.pdf
 https://github.com/arnaudrco/exemples/blob/main/read-me-tournesol.pdf
-
+https://github.com/arnaudrco/festisol/blob/main/read-me-horloge.pdf
 
 # étape 2 : clique et teste
 
@@ -45,7 +45,7 @@ clique et connecte toi sur une connexion WIFI pour communiquer avec le monde ; l
 https://github.com/arnaudrco/exemples/blob/main/clique-et-connect/click-and-connect.pdf
 https://github.com/arnaudrco/exemples/blob/main/read-me-clavier.pdf
 https://github.com/arnaudrco/exemples/blob/main/read-meteo.pdf
-
+https://github.com/arnaudrco/festisol/blob/main/co2/read-me-CO2.pdf
 
 # étape 4 : automates 
 
@@ -68,4 +68,5 @@ systèmes ; éco-système, intelligence artificelle , serveur, domotique ; le Ra
 [Domotique ](https://github.com/anumby-source/jouets/wiki/Domotique)
 
 https://github.com/arnaudrco/exemples/blob/main/read-me-domotique.pdf
+https://github.com/arnaudrco/festisol/blob/main/cymbale/read-me-feu-cymbale.pdf
 https://github.com/anumby-source/jouets/blob/main/affichage-a-distance/read-me-affichage.pdf

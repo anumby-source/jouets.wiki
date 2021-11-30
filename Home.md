@@ -41,7 +41,7 @@ https://github.com/arnaudrco/exemples/blob/main/read-me-jacadi.pdf
 
 clique et connecte toi sur une connexion WIFI pour communiquer avec le monde ; les objets parlent entre eux ou avec internet
 
-[Connect ](https://github.com/anumby-source/jouets/wiki/Connect)
+[Connecte ](https://github.com/anumby-source/jouets/wiki/Connecte)
 
 https://github.com/arnaudrco/exemples/blob/main/clique-et-connect/click-and-connect.pdf
 https://github.com/arnaudrco/exemples/blob/main/read-me-clavier.pdf

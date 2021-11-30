@@ -1,3 +1,5 @@
+Nos objets communiquent entre eux. Les installations de domotique existent dans le commerce mais nous pouvons construire nous-même la notre et ajouter autant de capteurs que nous voulons sans dépenser beaucoup. Nos capteurs programmés avec des logiciels libres sont visibles partout dans la maison à portée de wifi ! nous pouvons recycler une batterie avec ses cymbales ; nous pouvons perfectionner notre voiture pour qu'elle cherche la lumière comme un tournesol ; avec un vieil écran VGA, nous pouvons construire un superbe affichage pilotable à distance.. 
+
 https://github.com/arnaudrco/exemples/blob/main/read-me-domotique.pdf
 
 https://github.com/arnaudrco/festisol/blob/main/cymbale/read-me-feu-cymbale.pdf

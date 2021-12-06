@@ -1,4 +1,4 @@
-[Github](https://github.com/arnaudrco) du [Repair Café d'Orsay](https://www.repaircafe-orsay.org/category/blog/ateliers-numeriques-blog/)
+[Github](https://github.com/arnaudrco) des Ateliers numériques du [Repair Café d'Orsay](https://www.repaircafe-orsay.org/category/blog/ateliers-numeriques-blog/)
 
 Sommaire:
 1. [étape 1 : la boîte à outils](#étape-1--la-boîte-à-outils)

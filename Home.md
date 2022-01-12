@@ -31,10 +31,10 @@ Voulez vous comprendre le fonctionnement des appareils électroniques qui nous e
 
 [Teste ](https://github.com/anumby-source/jouets/wiki/Teste)
 
-[clique et test](https://github.com/anumby-source/jouets/tree/main/clique-et-test)
-[une boîte à musique](https://github.com/arnaudrco/exemples/blob/main/read-me-boite-a-musique.pdf)
-[orienter une cellule solaire pour suivre la lumière](https://github.com/arnaudrco/exemples/blob/main/read-me-tracker.pdf)
-[un jeu Jacadi](https://github.com/arnaudrco/exemples/blob/main/read-me-jacadi.pdf)
+[clique et test](https://github.com/anumby-source/jouets/tree/main/clique-et-test) ;
+[une boîte à musique](https://github.com/arnaudrco/exemples/blob/main/read-me-boite-a-musique.pdf) ;
+[orienter une cellule solaire pour suivre la lumière](https://github.com/arnaudrco/exemples/blob/main/read-me-tracker.pdf) ;
+[un jeu Jacadi](https://github.com/arnaudrco/exemples/blob/main/read-me-jacadi.pdf) ;
 [un caméléon](https://github.com/arnaudrco/exemples/blob/main/cameleon/read-me-cameleon.pdf)
 
 # étape 3 : click and connect 

@@ -19,7 +19,7 @@ Sommaire:
 [Montages ](https://github.com/anumby-source/jouets/wiki/Montages)
 
 [premiers montages d'électronique](https://github.com/arnaudrco/exemples/blob/main/read-me-electronique.pdf)
-[une voiture tournesol simple]https://github.com/arnaudrco/exemples/blob/main/read-me-tournesol.pdf)
+[une voiture tournesol simple](https://github.com/arnaudrco/exemples/blob/main/read-me-tournesol.pdf)
 [réaliser une horloge à marée](https://github.com/arnaudrco/festisol/blob/main/read-me-horloge.pdf)
 [préparer des batteries pour faire du zéro déchet](https://github.com/arnaudrco/exemples/blob/main/Zero-dechet.pdf)
 

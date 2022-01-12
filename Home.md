@@ -18,10 +18,10 @@ Sommaire:
 
 [Montages ](https://github.com/anumby-source/jouets/wiki/Montages)
 
-https://github.com/arnaudrco/exemples/blob/main/read-me-electronique.pdf
-https://github.com/arnaudrco/exemples/blob/main/read-me-tournesol.pdf
-https://github.com/arnaudrco/festisol/blob/main/read-me-horloge.pdf
-https://github.com/arnaudrco/exemples/blob/main/Zero-dechet.pdf
+[premiers montages d'électronique](https://github.com/arnaudrco/exemples/blob/main/read-me-electronique.pdf)
+[une voiture tournesol simple]https://github.com/arnaudrco/exemples/blob/main/read-me-tournesol.pdf)
+[réaliser une horloge à marée](https://github.com/arnaudrco/festisol/blob/main/read-me-horloge.pdf)
+[préparer des batteries pour faire du zéro déchet](https://github.com/arnaudrco/exemples/blob/main/Zero-dechet.pdf)
 
 # étape 2 : clique et teste
 
@@ -31,11 +31,11 @@ Voulez vous comprendre le fonctionnement des appareils électroniques qui nous e
 
 [Teste ](https://github.com/anumby-source/jouets/wiki/Teste)
 
-https://github.com/anumby-source/jouets/tree/main/clique-et-test
-https://github.com/arnaudrco/exemples/blob/main/read-me-boite-a-musique.pdf
-https://github.com/arnaudrco/exemples/blob/main/read-me-tracker.pdf
-https://github.com/arnaudrco/exemples/blob/main/read-me-jacadi.pdf
-https://github.com/arnaudrco/exemples/blob/main/cameleon/read-me-cameleon.pdf
+[clique et test](https://github.com/anumby-source/jouets/tree/main/clique-et-test)
+[une boîte à musique](https://github.com/arnaudrco/exemples/blob/main/read-me-boite-a-musique.pdf)
+[orienter une cellule solaire pour suivre la lumière](https://github.com/arnaudrco/exemples/blob/main/read-me-tracker.pdf)
+[un jeu Jacadi](https://github.com/arnaudrco/exemples/blob/main/read-me-jacadi.pdf)
+[un caméléon](https://github.com/arnaudrco/exemples/blob/main/cameleon/read-me-cameleon.pdf)
 
 # étape 3 : click and connect 
 

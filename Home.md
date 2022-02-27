@@ -6,6 +6,7 @@ Sommaire:
 1. [étape 3 : click and connect](#étape-3--click-and-connect)
 1. [étape 4 : automates](#étape-4--automates)
 1. [étape 5 : systèmes](#étape-5--systèmes)
+1. [Video](https://github.com/arnaudrco/visio/wiki/Video)
 
 ***
 

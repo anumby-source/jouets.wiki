@@ -15,7 +15,7 @@ Sommaire:
 
  préparation de la boîte à outils ; recyclage d'appareils ménagers, de jouets : garder des composants ; garder des bouts des fils électriques, récupérer des fiches, des prises USB, demander aux ateliers une plaque de circuit "breadbord" pour réaliser des montages sans soudure
 
-[présentation des montages ](https://github.com/anumby-source/jouets/wiki/Montages)
+[présentation de premiers montages ](https://github.com/anumby-source/jouets/wiki/Montages)
 
 
 # étape 2 : clique et teste

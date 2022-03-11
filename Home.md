@@ -40,20 +40,7 @@ Voulez vous comprendre le fonctionnement des appareils électroniques qui nous e
 
 clique et connecte toi sur une connexion WIFI pour communiquer avec le monde ; les objets parlent entre eux ou avec internet
 
-[Connecte ](https://github.com/anumby-source/jouets/wiki/Connecte)
-
-https://github.com/arnaudrco/exemples/blob/main/clique-et-connect/click-and-connect.pdf
-https://github.com/arnaudrco/exemples/blob/main/read-me-clavier.pdf
-https://github.com/arnaudrco/exemples/blob/main/read-meteo.pdf
-https://github.com/arnaudrco/festisol/blob/main/co2/read-me-CO2.pdf
-
-réaliser une station [meteo](https://github.com/arnaudrco/exemples/tree/main/clique-et-connect/esp8266-weather-station-StEtienne)
-
-![co](https://github.com/arnaudrco/exemples/blob/main/meteo-suisse.gif)
-
-réaliser une station météo avec une rose-des-vents
-
-![co](https://github.com/arnaudrco/exemples/blob/main/clique-et-connect/rose-des%20vents.gif)
+[Connecte ](https://github.com/anumby-source/jouets/wiki/connect)
 
 # étape 4 : automates 
 

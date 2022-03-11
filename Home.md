@@ -4,15 +4,7 @@ Sommaire:
 1. [étape 1 : la boîte à outils](#étape-1--la-boîte-à-outils)
 1. [étape 2 : clique et teste](#étape-2--clique-et-teste)
 1. [étape 3 : click and connect](#étape-3--click-and-connect)
-1. [étape 4 : automates](#étape-4--automates)réaliser une station [meteo](https://github.com/arnaudrco/exemples/tree/main/clique-et-connect/esp8266-weather-station-StEtienne)
-
-![co](https://github.com/arnaudrco/exemples/blob/main/meteo-suisse.gif)
-
-réaliser une station météo avec une rose-des-vents
-
-![co](https://github.com/arnaudrco/exemples/blob/main/clique-et-connect/rose-des%20vents.gif)
-1. [étape 5 : systèmes](#étape-5--systèmes)
-1. [Video](https://github.com/arnaudrco/visio/wiki/Video)
+1. [étape 4 : automates](#étape-4--automates)
 
 ***
 

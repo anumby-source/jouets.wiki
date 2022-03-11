@@ -16,5 +16,3 @@ réaliser une station [meteo](https://github.com/arnaudrco/exemples/tree/main/cl
 réaliser une station météo avec une rose-des-vents
 
 ![co](https://github.com/arnaudrco/exemples/blob/main/clique-et-connect/rose-des%20vents.gif)
-1. [étape 5 : systèmes](#étape-5--systèmes)
-1. [Video](https://github.com/arnaudrco/visio/wiki/Video)

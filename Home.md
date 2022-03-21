@@ -1,6 +1,4 @@
-anumby : [developpement-voiture](https://github.com/anumby-source/developpement-voiture/wiki) [jouets](https://github.com/anumby-source/jouets/wiki) [raspberry-pico](https://github.com/anumby-source/raspberry-pico/wiki) arnaudrco : [exemples-de-montages](https://github.com/arnaudrco/exemples/wiki) [visio](https://github.com/arnaudrco/visio/wiki) [festisol](https://github.com/arnaudrco/festisol/wiki) [CROUS-micro-python](https://github.com/arnaudrco/CROUS-micro-python/wiki) [piano](https://github.com/arnaudrco/piano-pour-adulte-debutant/wiki) Ateliers numériques [Repair Café d'Orsay](https://www.repaircafe-orsay.org/category/blog/ateliers-numeriques-blog/)
-
-Les présentations en format pdf sont disponibles dans [exemples-de-montages](https://github.com/arnaudrco/exemples/wiki) 
+anumby : [developpement-voiture](https://github.com/anumby-source/developpement-voiture/wiki) [jouets](https://github.com/anumby-source/jouets/wiki) [raspberry-pico](https://github.com/anumby-source/raspberry-pico/wiki) arnaudrco : [exemples-de-montages](https://github.com/arnaudrco/exemples/wiki) [visio](https://github.com/arnaudrco/visio/wiki) [festisol](https://github.com/arnaudrco/festisol/wiki) [CROUS-micro-python](https://github.com/arnaudrco/CROUS-micro-python/wiki) [piano](https://github.com/arnaudrco/piano-pour-adulte-debutant/wiki) Ateliers numériques [Repair Café d'Orsay](https://www.repaircafe-orsay.org/category/blog/ateliers-numeriques-blog/) 
 
 Sommaire:
 1. [étape 1 : la boîte à outils](#étape-1--la-boîte-à-outils)
@@ -22,7 +20,7 @@ Avec les deux exemples de la librairie LEDCONTROL de l’afficheur, nous avons r
 
 ![ledcontrol](https://github.com/anumby-source/jouets/blob/main/ledcontrol.png)
 
-Voulez vous vous amuser à faire vous même vos jouets ? 
+Voulez vous vous amuser à faire vous même vos jouets ? Les présentations telechargeables en format pdf sont disponibles dans [exemples-de-montages](https://github.com/arnaudrco/exemples/wiki)
 
 ![jouet](https://github.com/anumby-source/jouets/blob/main/jouet.png)
 

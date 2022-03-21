@@ -19,7 +19,7 @@ Une nouvelle activité est en route avec des ateliers pour tester des composants
 
 Avec les deux exemples de la librairie LEDCONTROL de l’afficheur, nous avons réalisé un dé et une fontaine lumineuse sans programmation en quelques clics. Lire la suite sur le [blog](https://www.repaircafe-orsay.org/un-nouvel-atelier-confine-pour-le-repair-cafe/)
 
-![jouet](https://github.com/anumby-source/jouets/blob/main/jouet.png)
+![ledcontrol](https://github.com/anumby-source/jouets/blob/main/ledcontrol.png)
 
 5 étapes sont proposées ( électronique, arduino, wifi, robot, système )
 

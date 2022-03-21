@@ -7,7 +7,7 @@ nous disposons d'une multitude de composant de l'univers arduino (5V) ou de l'é
 nous n'avons pas cherché le montage d'un projet complet et complexe, nous prenons un composant élémentaire pour comprendre son fonctionnement , avec le moins de développement et de soudure possible ! un automate va prendre les données d'un capteur pour afficher ses sorties, ou donner des ordres pour actionneur : moteur, servo, lampe, ... 
 
 
-Fichiers Pdf [premiers montages d'électronique](https://github.com/arnaudrco/exemples/blob/main/read-me-electronique.pdf) :
+Fichiers Pdf [premiers montages d'électronique](https://github.com/arnaudrco/exemples/blob/main/read-me-electronique.pdf)
 [une voiture tournesol simple](https://github.com/arnaudrco/exemples/blob/main/read-me-tournesol.pdf) ou 
 [réaliser une horloge à marée](https://github.com/arnaudrco/festisol/blob/main/read-me-horloge.pdf) ou
 [réparer des batteries pour faire du zéro déchet](https://github.com/arnaudrco/exemples/blob/main/Zero-dechet.pdf)

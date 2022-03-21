@@ -22,7 +22,7 @@ Avec les deux exemples de la librairie LEDCONTROL de l’afficheur, nous avons r
 
 ![ledcontrol](https://github.com/anumby-source/jouets/blob/main/ledcontrol.png)
 
-5 étapes sont proposées ( électronique, arduino, wifi, robot, système )
+Voulez vous vous amuser à faire vous même vos jouets ? 5 étapes sont proposées ( électronique, arduino, wifi, robot, système )
 
 # étape 1 : la boîte à outils
 

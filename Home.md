@@ -6,6 +6,7 @@ Sommaire:
 1. [étape 3 : click and connect](#étape-3--click-and-connect)
 1. [étape 4 : automates](#étape-4--automates)
 1. [étape 5 : système](#étape-5--systèmes)
+Projets:
 * [Projet Tournesol](https://github.com/arnaudrco/exemples/wiki/Projet-Tournesol-:-Commande-de-cellule-solaire)
 ***
 ![ukraine](https://github.com/arnaudrco/exemples/blob/main/ukraine.png)

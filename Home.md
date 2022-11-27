@@ -10,6 +10,7 @@ Sommaire:
 Projets clique et teste:
 * [Projet Tournesol](https://github.com/arnaudrco/exemples/wiki/Projet-Tournesol-:-Commande-de-cellule-solaire)
 * [Boîtes à musique](https://github.com/arnaudrco/exemples/wiki/Bo%C3%AEtes-%C3%A0-musique)
+* [Jouets amusants](https://github.com/arnaudrco/exemples/wiki/Jouets-amusants)
 ***
 ![ukraine](https://github.com/arnaudrco/exemples/blob/main/ukraine.png)
 # Un nouvel atelier pour jouer

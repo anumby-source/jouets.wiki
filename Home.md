@@ -7,8 +7,9 @@ Sommaire:
 1. [étape 4 : automates](#étape-4--automates)
 1. [étape 5 : système](#étape-5--systèmes)
 
-Projets:
+Projets clique et teste:
 * [Projet Tournesol](https://github.com/arnaudrco/exemples/wiki/Projet-Tournesol-:-Commande-de-cellule-solaire)
+* [Boîtes à musique](https://github.com/arnaudrco/exemples/wiki/Bo%C3%AEtes-%C3%A0-musique)
 ***
 ![ukraine](https://github.com/arnaudrco/exemples/blob/main/ukraine.png)
 # Un nouvel atelier pour jouer

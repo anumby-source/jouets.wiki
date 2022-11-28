@@ -35,6 +35,8 @@ Voulez vous vous amuser à faire vous même vos jouets ? Les présentations tele
 
  préparation de la boîte à outils ; recyclage d'appareils ménagers, de jouets : garder des composants ; garder des bouts des fils électriques, récupérer des fiches, des prises USB, demander aux ateliers une plaque de circuit "breadbord" pour réaliser des montages sans soudure
 
+![image](https://user-images.githubusercontent.com/90700891/204380731-1e61c11f-6313-4e50-87ea-1905413d4db9.png)
+
 [présentation de premiers montages ](https://github.com/anumby-source/jouets/wiki/Montages)
 
 

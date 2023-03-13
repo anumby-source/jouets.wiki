@@ -1,4 +1,4 @@
-sonnette programmable 
+# sonnette programmable arduino
 
 le premier projet à base d'arduino est sur le site ( clique et teste )
 
@@ -15,6 +15,7 @@ sonnette avec buzzer et clavier calculatrice : des petits claviers de calculatri
 
 ![image](https://user-images.githubusercontent.com/90700891/224640178-8b27abc5-7fa0-4433-9f0a-a0471d256b4e.png)
 
+# sonnette programmable par wifi
 
 sonnette sans buzzer ni clavier : j'ai présenté à Nathan mon robot rustique en bois et matériel de récupération ; il n'y a plus de clavier puisque le robot est programmé et commandé directement par un paddle virtuel sur un PC ou un navigateur de téléphone ( en bas à gauche ) ; les moteurs sont à remplacer par un buzzer et le paddle par un clavier de piano ou de calculatrice sous forme d'une page web ( HTML 5 ) : un esp, son alim et le buzzer devrait tenir dans une boite d'allumettes
 

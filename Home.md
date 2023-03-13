@@ -7,6 +7,7 @@
 1. [télécommande IR pour tractopelle](https://github.com/arnaudrco/exemples/wiki/T%C3%A9l%C3%A9commande-IR)
 1. [Jouets à construire](https://github.com/arnaudrco/exemples/wiki/Jouets-amusants)
 1. [Jouets à construire pour tout petit](https://github.com/arnaudrco/exemples/wiki/Jouets-%C3%A0-construire-pour-tout-petit)
+1. [Sonnette programmable](https://github.com/anumby-source/jouets/wiki/Sonnette-programmable)
 1. [Visio](https://github.com/arnaudrco/visio/wiki/Visio)
 1. [Video](https://github.com/arnaudrco/visio/wiki/Video)
 

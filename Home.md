@@ -24,6 +24,22 @@ Projets clique et teste:
 * [Jouets amusants](https://github.com/arnaudrco/exemples/wiki/Jouets-amusants)
 ***
 ![ukraine](https://github.com/arnaudrco/exemples/blob/main/ukraine.png)
+
+# réparer les jouets
+
+Avant de construire un nouveau jouet, pensez à refaire des anciens jouets cassés
+
+![image](https://user-images.githubusercontent.com/90700891/226544377-59642a0b-4c9d-4160-86c6-41f6b680a194.png)
+
+1. [Jeux informatiques anciens](https://github.com/arnaudrco/exemples/wiki/Jeux-anciens)
+1. [ludothèque](https://github.com/arnaudrco/exemples/wiki/Ludoth%C3%A8que)
+1. [Télécommandes diverses](https://github.com/arnaudrco/exemples/wiki/T%C3%A9l%C3%A9commande)
+1. [télécommande IR pour tractopelle](https://github.com/arnaudrco/exemples/wiki/T%C3%A9l%C3%A9commande-IR)
+1. [Jouets à construire](https://github.com/arnaudrco/exemples/wiki/Jouets-amusants)
+1. [Jouets à construire pour tout petit](https://github.com/arnaudrco/exemples/wiki/Jouets-%C3%A0-construire-pour-tout-petit)
+1. [Visio](https://github.com/arnaudrco/visio/wiki/Visio)
+1. [Video](https://github.com/arnaudrco/visio/wiki/Video)
+
 # Un nouvel atelier pour jouer
 
 Une nouvelle activité est en route avec des ateliers pour tester des composants et réaliser des petits montages pour les assembler sur une base arduino , en suivant les exemples des librairies des composants avec :

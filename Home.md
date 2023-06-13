@@ -14,7 +14,7 @@ Projets clique et teste:
 ***
 ![ukraine](https://github.com/arnaudrco/exemples/blob/main/ukraine.png)
 
-# réparer les jouets
+# construire et réparer les jouets
 
 Avant de construire un nouveau jouet, pensez à refaire des anciens jouets cassés
 

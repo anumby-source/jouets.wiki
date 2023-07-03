@@ -16,9 +16,7 @@ Projets clique et teste:
 
 # construire et réparer les jouets
 
-Avant de construire un nouveau jouet, pensez à refaire des anciens jouets cassés
-
-https://github.com/arnaudrco/exemples/wiki/Mini-Austin-avec-batterie-plomb
+Avant de construire un nouveau jouet, pensez à refaire des anciens jouets cassés. De nombreux exemples comme ce tractopelle sans télécommande ou une mini vespa Austin [ici](https://github.com/arnaudrco/exemples/wiki/Mini-Austin-avec-batterie-plomb)
 
 ![image](https://user-images.githubusercontent.com/90700891/226544377-59642a0b-4c9d-4160-86c6-41f6b680a194.png)
 

@@ -20,18 +20,6 @@ Avant de construire un nouveau jouet, pensez à refaire des anciens jouets cass�
 
 ![image](https://user-images.githubusercontent.com/90700891/226544377-59642a0b-4c9d-4160-86c6-41f6b680a194.png)
 
-1. [Proto 204](https://github.com/arnaudrco/exemples/wiki/Proto-204)
-1. [Jeux informatiques anciens](https://github.com/arnaudrco/exemples/wiki/Jeux-anciens)
-1. [ludothèque](https://github.com/arnaudrco/exemples/wiki/Ludoth%C3%A8que)
-1. [Télécommandes diverses](https://github.com/arnaudrco/exemples/wiki/T%C3%A9l%C3%A9commande)
-1. [télécommande IR pour tractopelle](https://github.com/arnaudrco/exemples/wiki/T%C3%A9l%C3%A9commande-IR)
-1. [Mini-Austin-avec-batterie-plomb](https://github.com/arnaudrco/exemples/wiki/Mini-Austin-avec-batterie-plomb)
-1. [Jouets à construire](https://github.com/arnaudrco/exemples/wiki/Jouets-amusants)
-1. [Jouets à construire pour tout petit](https://github.com/arnaudrco/exemples/wiki/Jouets-%C3%A0-construire-pour-tout-petit)
-1. [Sonnette programmable](https://github.com/anumby-source/jouets/wiki/Sonnette-programmable)
-1. [Visio](https://github.com/arnaudrco/visio/wiki/Visio)
-1. [Video](https://github.com/arnaudrco/visio/wiki/Video)
-
 # Un nouvel atelier pour jouer
 
 Une nouvelle activité est en route avec des ateliers pour tester des composants et réaliser des petits montages pour les assembler sur une base arduino , en suivant les exemples des librairies des composants avec :
@@ -95,5 +83,18 @@ systèmes ; éco-système, intelligence artificelle , serveur, domotique
 [présentation de Domotique ](https://github.com/anumby-source/jouets/wiki/Domotique)
 
 https://github.com/arnaudrco/exemples/wiki/Domotique
+
+
+1. [Proto 204](https://github.com/arnaudrco/exemples/wiki/Proto-204)
+1. [Jeux informatiques anciens](https://github.com/arnaudrco/exemples/wiki/Jeux-anciens)
+1. [ludothèque](https://github.com/arnaudrco/exemples/wiki/Ludoth%C3%A8que)
+1. [Télécommandes diverses](https://github.com/arnaudrco/exemples/wiki/T%C3%A9l%C3%A9commande)
+1. [télécommande IR pour tractopelle](https://github.com/arnaudrco/exemples/wiki/T%C3%A9l%C3%A9commande-IR)
+1. [Mini-Austin-avec-batterie-plomb](https://github.com/arnaudrco/exemples/wiki/Mini-Austin-avec-batterie-plomb)
+1. [Jouets à construire](https://github.com/arnaudrco/exemples/wiki/Jouets-amusants)
+1. [Jouets à construire pour tout petit](https://github.com/arnaudrco/exemples/wiki/Jouets-%C3%A0-construire-pour-tout-petit)
+1. [Sonnette programmable](https://github.com/anumby-source/jouets/wiki/Sonnette-programmable)
+1. [Visio](https://github.com/arnaudrco/visio/wiki/Visio)
+1. [Video](https://github.com/arnaudrco/visio/wiki/Video)
 
 La progression par 5 niveaux des [exemples-de-montages](https://github.com/arnaudrco/exemples/wiki) est importante pour aborder des projets de plus en plus ambitieux. Compléter votre boite à outils avec des [Capteurs](https://github.com/arnaudrco/exemples/wiki/Capteurs), des [Afficheurs](https://github.com/arnaudrco/exemples/wiki/Les-afficheurs) en utilisant des [Instruments de mesure](https://github.com/arnaudrco/exemples/wiki/G%C3%A9n%C3%A9rateurs-et-mesures). Regarder les [Videos](https://github.com/arnaudrco/visio/wiki/Video) et montez vos propres projets pour refaire les jeux du festival [festisol](https://github.com/arnaudrco/festisol/wiki) et commencer à utiliser les nouveaux [raspberry-pico](https://github.com/anumby-source/raspberry-pico/wiki). Voulez-vous nous aider à développer d'autres applications ? Commencez un peu de code [CROUS-micro-python](https://github.com/arnaudrco/CROUS-micro-python/wiki), participez au [developpement-voiture](https://github.com/anumby-source/developpement-voiture/wiki) ou pour construire des [jouets](https://github.com/anumby-source/jouets/wiki) Anumby

@@ -22,6 +22,15 @@ Les [Montages](https://github.com/anumby-source/jouets/wiki/Montages) ou les [jo
 
 Pages connexes
 
+1. [Capteurs](https://github.com/arnaudrco/exemples/wiki/Capteurs)
+1. [Afficheurs](https://github.com/arnaudrco/exemples/wiki/Les-afficheurs)
+1. [Actionneurs](https://github.com/arnaudrco/exemples/wiki/servomoteurs)
+1. [Instruments](https://github.com/arnaudrco/exemples/wiki/G%C3%A9n%C3%A9rateurs-et-mesures)
+1. [Processeur](https://github.com/anumby-source/raspberry-pico/wiki#s%C3%A9ances-crous)
+1. [Arduino](https://github.com/arnaudrco/CROUS-micro-python/wiki/Arduino)
+1. [servomoteurs](https://github.com/arnaudrco/exemples/wiki/servomoteurs)
+1. [Caméléon](https://github.com/arnaudrco/exemples/wiki/Cam%C3%A9l%C3%A9on)
+
 * [Animation jardin solaire 2023](https://github.com/arnaudrco/festisol/wiki/Animation-Panneaux-solaires)
 * [Transmission-des-savoirs](https://github.com/arnaudrco/visio/wiki/Transmission-des-savoirs)
 * [Atelier Bois](https://github.com/arnaudrco/exemples/wiki/Atelier-Bois)

@@ -14,10 +14,11 @@ Fichiers Pdf [premiers montages d'électronique](https://github.com/arnaudrco/ex
 [réaliser une horloge à marée](https://github.com/arnaudrco/festisol/blob/main/read-me-horloge.pdf) ,
 [réparer des batteries pour faire du zéro déchet](https://github.com/arnaudrco/exemples/blob/main/Zero-dechet.pdf)
 
-Les [Montages](https://github.com/anumby-source/jouets/wiki/Montages) ou les 
-[jouets](https://github.com/anumby-source/jouets/wiki)sont réalisés en quelques clics en ajoutant un [Processeur](https://github.com/anumby-source/raspberry-pico/wiki#s%C3%A9ances-crous) un  [afficheur](https://github.com/arnaudrco/exemples/wiki/Les-afficheurs#%C3%A9cran-nokia-5110) des [Capteurs](https://github.com/arnaudrco/exemples/wiki/Capteurs) des [servomoteurs](https://github.com/arnaudrco/exemples/wiki/servomoteurs) ...
+voir les [matrices-de-diodes](https://github.com/arnaudrco/exemples/wiki/Les-afficheurs#matrices-de-diodes) dans le blog
 
-![image](https://github.com/anumby-source/jouets/assets/90700891/87b1ca95-e7be-48af-9835-ee16def1a506)
+Les [Montages](https://github.com/anumby-source/jouets/wiki/Montages) ou les [jouets](https://github.com/anumby-source/jouets/wiki)sont réalisés en quelques clics en ajoutant un [Processeur](https://github.com/anumby-source/raspberry-pico/wiki#s%C3%A9ances-crous) un  [afficheur](https://github.com/arnaudrco/exemples/wiki/Les-afficheurs#%C3%A9cran-nokia-5110) des [Capteurs](https://github.com/arnaudrco/exemples/wiki/Capteurs) des [servomoteurs](https://github.com/arnaudrco/exemples/wiki/servomoteurs) ...
+
+![image](https://github.com/anumby-source/jouets/assets/90700891/0938eb7e-2c88-4c38-8c64-c17a1a044b1e)
 
 Pages connexes
 

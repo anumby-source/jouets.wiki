@@ -2,9 +2,6 @@
 
 nous avons souvent des pannes de capteurs ou de logiciel : un aspirateur qui s'arrête pour un capteur de dépression déréglé, une sécurité comme un système anti-pincement bloquant la remontée d'une fenêtre de voiture, ou une sécurité enfant un toit ouvrant.. 
 
-![image](https://github.com/anumby-source/jouets/assets/90700891/87b1ca95-e7be-48af-9835-ee16def1a506)
-
-
 l’objectif est dans un premier d'avoir une série amusante de montages faciles à faire et à partager ; nous utilisons les montages pour comprendre les composants ; à titre personnel, au lieu d'avoir des composants stockés dans mon garage j'ai des démonstrateurs pour faire fonctionner chaque composant et le tester. C'est très pratique pour vérifier la qualité !
 
 nous disposons d'une multitude de composant de l'univers arduino (5V) ou de l'écosystème développé autour des smartphones (3.3V), souvent compatibles les uns et les autres grâce à des micro-contrôleurs que nous appellerons plus simplement des automates. Dans le monde arduino, l'automate après une phase d'initialisation ( setup ) exécute une boucle à l'infini (loop) 
@@ -17,10 +14,12 @@ Fichiers Pdf [premiers montages d'électronique](https://github.com/arnaudrco/ex
 [réaliser une horloge à marée](https://github.com/arnaudrco/festisol/blob/main/read-me-horloge.pdf) ,
 [réparer des batteries pour faire du zéro déchet](https://github.com/arnaudrco/exemples/blob/main/Zero-dechet.pdf)
 
+Les [Montages](https://github.com/anumby-source/jouets/wiki/Montages) sont réalisés en quelques clics en ajoutant un [Processeur](https://github.com/anumby-source/raspberry-pico/wiki) un  [afficheur](https://github.com/arnaudrco/exemples/wiki/Les-afficheurs#%C3%A9cran-nokia-5110) des [Capteurs](https://github.com/arnaudrco/exemples/wiki/Capteurs) des [servomoteurs](https://github.com/arnaudrco/exemples/wiki/servomoteurs)
+
+![image](https://github.com/anumby-source/jouets/assets/90700891/87b1ca95-e7be-48af-9835-ee16def1a506)
+
 Pages connexes
 
-* [afficheurs](https://github.com/arnaudrco/exemples/wiki/Les-afficheurs#%C3%A9cran-nokia-5110)
-* [Capteurs](https://github.com/arnaudrco/exemples/wiki/Capteurs)
 * [Animation jardin solaire 2023](https://github.com/arnaudrco/festisol/wiki/Animation-Panneaux-solaires)
 * [Transmission-des-savoirs](https://github.com/arnaudrco/visio/wiki/Transmission-des-savoirs)
 * [Atelier Bois](https://github.com/arnaudrco/exemples/wiki/Atelier-Bois)

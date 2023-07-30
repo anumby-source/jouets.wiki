@@ -1,4 +1,9 @@
+8 dépôts github : [exemples-de-montages](https://github.com/arnaudrco/exemples/wiki) [festisol](https://github.com/arnaudUrco/festisol/wiki) [CROUS-micro-python](https://github.com/arnaudrco/CROUS-micro-python/wiki) [piano](https://github.com/arnaudrco/piano-pour-adulte-debutant/wiki) [visio](https://github.com/arnaudrco/visio/wiki) anumby [jouets](https://github.com/anumby-source/jouets/wiki) [developpement-voiture](https://github.com/anumby-source/developpement-voiture/wiki)  [raspberry-pico](https://github.com/anumby-source/raspberry-pico/wiki) Blog ateliers numériques [Repair Café d'Orsay](https://www.repaircafe-orsay.org/category/blog/) 
+
 nous avons souvent des pannes de capteurs ou de logiciel : un aspirateur qui s'arrête pour un capteur de dépression déréglé, une sécurité comme un système anti-pincement bloquant la remontée d'une fenêtre de voiture, ou une sécurité enfant un toit ouvrant.. 
+
+![image](https://github.com/anumby-source/jouets/assets/90700891/87b1ca95-e7be-48af-9835-ee16def1a506)
+
 
 l’objectif est dans un premier d'avoir une série amusante de montages faciles à faire et à partager ; nous utilisons les montages pour comprendre les composants ; à titre personnel, au lieu d'avoir des composants stockés dans mon garage j'ai des démonstrateurs pour faire fonctionner chaque composant et le tester. C'est très pratique pour vérifier la qualité !
 
@@ -11,3 +16,21 @@ Fichiers Pdf [premiers montages d'électronique](https://github.com/arnaudrco/ex
 [une voiture tournesol simple](https://github.com/arnaudrco/exemples/blob/main/read-me-tournesol.pdf) , 
 [réaliser une horloge à marée](https://github.com/arnaudrco/festisol/blob/main/read-me-horloge.pdf) ,
 [réparer des batteries pour faire du zéro déchet](https://github.com/arnaudrco/exemples/blob/main/Zero-dechet.pdf)
+
+Pages connexes
+
+* [afficheurs](https://github.com/arnaudrco/exemples/wiki/Les-afficheurs#%C3%A9cran-nokia-5110)
+* [Capteurs](https://github.com/arnaudrco/exemples/wiki/Capteurs)
+* [Animation jardin solaire 2023](https://github.com/arnaudrco/festisol/wiki/Animation-Panneaux-solaires)
+* [Transmission-des-savoirs](https://github.com/arnaudrco/visio/wiki/Transmission-des-savoirs)
+* [Atelier Bois](https://github.com/arnaudrco/exemples/wiki/Atelier-Bois)
+* [Atelier numérique](https://github.com/arnaudrco/exemples/wiki/Atelier-num%C3%A9rique)
+* [Atelier soudure brasure](https://github.com/arnaudrco/exemples/wiki/Atelier-soudure---brasure)
+* [Atelier textile](https://github.com/arnaudrco/exemples/wiki/Atelier-Textile)
+* [Batterie](https://github.com/arnaudrco/exemples/wiki/Atelier-Batterie)
+* [Poulailler](https://github.com/arnaudrco/exemples/wiki/Poulailler)
+* [Eolienne](    https://github.com/arnaudrco/exemples/wiki/Eolienne)
+* [Plusieurs-panneaux-solaires](    https://github.com/arnaudrco/exemples/wiki/Plusieurs-panneaux-solaires)
+
+
+[Proto 204](https://github.com/arnaudrco/exemples/wiki/Proto-204)

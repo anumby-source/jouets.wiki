@@ -14,7 +14,7 @@ Fichiers Pdf [premiers montages d'électronique](https://github.com/arnaudrco/ex
 [réaliser une horloge à marée](https://github.com/arnaudrco/festisol/blob/main/read-me-horloge.pdf) ,
 [réparer des batteries pour faire du zéro déchet](https://github.com/arnaudrco/exemples/blob/main/Zero-dechet.pdf)
 
-voir les [matrices-de-diodes](https://github.com/arnaudrco/exemples/wiki/Les-afficheurs#matrices-de-diodes) dans le blog
+voir les [matrices-de-diodes](https://github.com/arnaudrco/exemples/wiki/Les-afficheurs#matrices-de-diodes) dans le blog https://www.repaircafe-orsay.org/un-nouvel-atelier-confine-pour-le-repair-cafe/
 
 ![image](https://github.com/anumby-source/jouets/assets/90700891/0938eb7e-2c88-4c38-8c64-c17a1a044b1e)
 

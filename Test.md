@@ -3,6 +3,10 @@ Nous avons maintenant une belle boîte à outils. Nous pouvons nous lancer dans 
 
 # Montages sans soudure
 
+J'utilise des plaques (" breadboard" ) en utilisant les 2 cotés pour installer sans soudure en quelques clics les composants autour. Aucun fil n'est visible : ils sont cachés sous le module [arduino](https://github.com/arnaudrco/CROUS-micro-python/wiki/Arduino),  [esp](https://github.com/arnaudrco/CROUS-micro-python/wiki) ou [raspberry pico](https://github.com/anumby-source/raspberry-pico/wiki)
+
+
+
 ## plein de capteurs économiques
 
 le monde arduino est riche !

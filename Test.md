@@ -25,10 +25,9 @@ le monde arduino est riche !
 
 les fils d'alimentation de l'afficheur sont discrètement placés sous le module arduino
 
-
-
 ![image](https://github.com/anumby-source/jouets/assets/90700891/c805225c-1276-45a1-99bd-355e2b4094a8)
 
+Les [Montages](https://github.com/anumby-source/jouets/wiki/Montages) ou les [jouets](https://github.com/anumby-source/jouets/wiki) sont réalisés en quelques clics en ajoutant un [Processeur](https://github.com/anumby-source/raspberry-pico/wiki#s%C3%A9ances-crous) un  [afficheur](https://github.com/arnaudrco/exemples/wiki/Les-afficheurs#%C3%A9cran-nokia-5110) des [Capteurs](https://github.com/arnaudrco/exemples/wiki/Capteurs) des [servomoteurs](https://github.com/arnaudrco/exemples/wiki/servomoteurs) sans aucune [soudure]( https://github.com/anumby-source/jouets/wiki/Test)
 
 [clique et test](https://github.com/anumby-source/jouets/blob/main/clique-et-test/read-me-clique-et-teste.pdf) ;
 [une boîte à musique](https://github.com/arnaudrco/exemples/blob/main/read-me-boite-a-musique.pdf) ;

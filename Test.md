@@ -1,7 +1,7 @@
 
 Nous avons maintenant une belle boîte à outils. Nous pouvons nous lancer dans la construction de jeux !
 
-# Détecteurs
+# Montages sans soudure
 
 ## plein de capteurs économiques
 

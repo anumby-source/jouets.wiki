@@ -5,7 +5,7 @@ Nous avons maintenant une belle boîte à outils. Nous pouvons nous lancer dans 
 
 J'utilise des plaques de 170 trous (" breadboard" ) en utilisant les 2 cotés pour installer sans soudure en quelques clics les composants autour. Aucun fil n'est visible : ils sont cachés sous le module [arduino](https://github.com/arnaudrco/CROUS-micro-python/wiki/Arduino),  [esp](https://github.com/arnaudrco/CROUS-micro-python/wiki) ou [raspberry pico](https://github.com/anumby-source/raspberry-pico/wiki)
 
-![image](https://github.com/anumby-source/jouets/assets/90700891/0c61aff2-5bf4-4732-a64b-eacc6d3fe551)
+![image](https://github.com/anumby-source/jouets/assets/90700891/25094ae7-bef7-4954-8e66-434f3fa30a77)
 
 
 ## plein de capteurs économiques

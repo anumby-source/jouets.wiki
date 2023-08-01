@@ -1,3 +1,4 @@
+![image](https://github.com/anumby-source/jouets/assets/90700891/7765add9-cd66-4989-97b3-4060597addcd)
 # Les composants 
 
 ateliers orientés sur le matériel, les capteurs

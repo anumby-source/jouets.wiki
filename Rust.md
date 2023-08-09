@@ -14,7 +14,7 @@ J'ai trouvé plein d'exemples
 
 ![image](https://github.com/anumby-source/jouets/assets/90700891/65fe2a29-7152-4747-bcb2-ee20a46a4917)
 
-Marc a donné des références [Rust By Example](https://doc.rust-lang.org/rust-by-example/hello.html) et nous avons commencé
+Marc a donné des références [Rust By Example](https://doc.rust-lang.org/rust-by-example/hello.html) et nous avons commencé ; Marc regrette de ne pas avoir de gestion des pointeurs, mais rust a une très bonne bibliothèque comme le langage C++ et il est complètement multiplateforme
 
 
 https://doc.rust-lang.org/rust-by-example/

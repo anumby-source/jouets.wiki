@@ -2,7 +2,10 @@
 
 # apprendre rust
 
-Tout à commencer au Proto. Une jeune étudiante voulait apprendre à programmer. Marc lui conseille de commencer par rust
+Tout à commencer au Proto. Une jeune étudiante voulait apprendre à programmer. Marc lui conseille de commencer par rust : ce n'est pas drôle mais on s'y est mis tous les 2
+
+![image](https://github.com/anumby-source/jouets/assets/90700891/370a92c0-65ae-49f0-b269-0a61ea90d626)
+
 
 ![image](https://github.com/anumby-source/jouets/assets/90700891/65fe2a29-7152-4747-bcb2-ee20a46a4917)
 

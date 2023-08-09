@@ -6,6 +6,11 @@ Tout à commencer au Proto. Une jeune étudiante voulait apprendre à programmer
 
 ![image](https://github.com/anumby-source/jouets/assets/90700891/370a92c0-65ae-49f0-b269-0a61ea90d626)
 
+J'ai commencé par l'éditeur en ligne [ici](https://play.rust-lang.org/?version=stable&mode=debug&edition=2021) : il suffit de cliquer sur RUN
+
+![image](https://github.com/anumby-source/jouets/assets/90700891/ff963ae1-ec6a-4c02-b6d9-135ac5fe5a1b)
+
+J'ai trouvé plein d'exemples
 
 ![image](https://github.com/anumby-source/jouets/assets/90700891/65fe2a29-7152-4747-bcb2-ee20a46a4917)
 

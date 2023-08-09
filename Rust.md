@@ -2,7 +2,11 @@
 
 # apprendre rust
 
+Tout à commencer au Proto. Une jeune étudiante voulait apprendre à programmer. Marc lui conseille de commencer par rust
+
 ![image](https://github.com/anumby-source/jouets/assets/90700891/65fe2a29-7152-4747-bcb2-ee20a46a4917)
+
+Marc a donné des références [Rust By Example](https://doc.rust-lang.org/rust-by-example/hello.html) et nous avons commencé
 
 
 https://doc.rust-lang.org/rust-by-example/

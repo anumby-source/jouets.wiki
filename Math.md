@@ -60,7 +60,7 @@ cette pièce couvre entièrement le plan, sans répétition [source](https://www
 ![image](https://github.com/anumby-source/jouets/assets/90700891/2ede1516-53a5-4281-873f-ffd7d0165c86)
 David Smith et al : tuile aperiodique
 
-
+* [Logiciels-libres-PC](https://github.com/arnaudrco/exemples/wiki/Logiciels-libres-PC)
 * [afficheurs](https://github.com/arnaudrco/exemples/wiki/Les-afficheurs#%C3%A9cran-nokia-5110)
 * [Capteurs](https://github.com/arnaudrco/exemples/wiki/Capteurs)
 * [Animation jardin solaire 2023](https://github.com/arnaudrco/festisol/wiki/Animation-Panneaux-solaires)

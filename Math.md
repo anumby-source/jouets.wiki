@@ -2,6 +2,12 @@
 
 Petites récréations mathématiques dans les jeux
 
+# 
+
+
+![image](https://github.com/anumby-source/jouets/assets/90700891/375f50a7-5439-4cdb-8eae-0b82fd15673a)
+
+
 # Pavage de l'espace
 
 ![image](https://github.com/anumby-source/jouets/assets/90700891/7265b2c8-4d22-4dc0-b6aa-c3cc20897b2f)

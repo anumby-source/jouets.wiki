@@ -8,6 +8,7 @@ Amusez vous à jouer le Boléro de Ravel avec le programme [sonic-pi](https://fr
 
 ![image](https://github.com/anumby-source/jouets/assets/90700891/a5c95e54-cf3b-4607-b67e-fe29086c98fe)
 
+
 Le Boléro de Ravel mis en équation par Claude Gueganno [ici](https://github.com/anumby-source/jouets/blob/main/demo/sonic-pi-gueganno.txt)
 
 J'écoute la musique de l'océan avec rand un générateur de bruit aléatoire
@@ -22,6 +23,17 @@ J'écoute la musique de l'océan avec rand un générateur de bruit aléatoire
        end
      end
 
+Pour faire un arpège pour le Boléro
+
+     define :arpege do |accord, n, synth|
+       use_synth synth
+       n.times do
+         12.times do
+           play choose(accord), release: 0.3, cutoff: rrand(60, 120), amp: 0.5
+           sleep tempo/8
+         end
+       end
+     end
 
 # Hamilton
 

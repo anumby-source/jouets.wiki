@@ -4,6 +4,10 @@ Petites récréations mathématiques dans les jeux
 
 # Musique
 
+Ce n'est pas facile d'expliquer le piano à un jeune enfant ; amusez vous à mettre la musique en équation
+
+![image](https://github.com/anumby-source/jouets/assets/90700891/4bcbfdae-bddc-4dea-b391-9d1671017014)
+
 Amusez vous à jouer le Boléro de Ravel avec le programme [sonic-pi](https://framalibre.org/content/sonic-pi)
 
 ![image](https://github.com/anumby-source/jouets/assets/90700891/a5c95e54-cf3b-4607-b67e-fe29086c98fe)

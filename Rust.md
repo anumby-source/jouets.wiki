@@ -46,7 +46,9 @@ https://doc.rust-lang.org/rust-by-example/
 	     let age = "Test";
      }
 
-Deux fenêtres apparaissent : le programme et son exécution
+Sur le navigateur je tape https://play.rust-lang.org/?version=stable&mode=debug&edition=2021
+
+En cliquant sur RUN deux fenêtres apparaissent : le programme et son exécution. 32 ans = actif !
 
 ![image](https://github.com/anumby-source/jouets/assets/90700891/34574c8c-5a61-4bb4-9249-e2ea90a34d21)
 

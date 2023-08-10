@@ -25,7 +25,25 @@ https://doc.rust-lang.org/rust-by-example/
          // Print text to the console.
          println!("Hello World!");
      }
+Marc a été plus loin avec ce code
 
+     fn test(age: usize) -> bool {
+	     age > 64
+     }
+
+     fn main() {
+	     let age = 32usize;
+
+	     if test(age) {
+		     println!("Retraité");
+	     } else if age < 24 {
+		     println!("Étudiant");
+	     } else {
+		println!("Actif");
+	     }
+
+	     let age = "Test";
+     }
 
 
 * [ Logiciels libres](https://github.com/arnaudrco/exemples/wiki/Logiciels-libres-PC)

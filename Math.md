@@ -8,6 +8,18 @@ Amusez vous à jouer le Boléro de Ravel avec le programme [sonic-pi](https://fr
 
 ![image](https://github.com/anumby-source/jouets/assets/90700891/a5c95e54-cf3b-4607-b67e-fe29086c98fe)
 
+J'écoute la musique de l'océan 
+
+     # Ocean
+     
+     with_fx :reverb, mix: 0.5 do
+       live_loop :oceans do
+         s = synth [:bnoise, :cnoise, :gnoise].choose, amp: rrand(0.5, 1.5), attack: rrand(0, 4), sustain: rrand(0, 2), release:                     rrand(1, 5), cutoff_slide: rrand(0, 5), cutoff: rrand(60, 100), pan: rrand(-1, 1), pan_slide: rrand(1, 5), amp: rrand(0.5, 1)
+         control s, pan: rrand(-1, 1), cutoff: rrand(60, 110)
+         sleep rrand(2, 4)
+       end
+     end
+
 
 # Hamilton
 

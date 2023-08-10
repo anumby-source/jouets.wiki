@@ -2,11 +2,11 @@
 
 Petites récréations mathématiques dans les jeux
 
-# 
+# Hamilton
 
+J'utilise les travaux du mathématicien irlandais Hamilton pour réaliser un  [accéléromètre](https://github.com/arnaudrco/exemples/wiki/Capteurs#acc%C3%A9l%C3%A9rom%C3%A8tres) et faire voler mon drone
 
 ![image](https://github.com/anumby-source/jouets/assets/90700891/375f50a7-5439-4cdb-8eae-0b82fd15673a)
-
 
 # Pavage de l'espace
 
@@ -26,3 +26,20 @@ cette pièce couvre entièrement le plan, sans répétition [source](https://www
 
 ![image](https://github.com/anumby-source/jouets/assets/90700891/2ede1516-53a5-4281-873f-ffd7d0165c86)
 David Smith et al : tuile aperiodique
+
+
+* [afficheurs](https://github.com/arnaudrco/exemples/wiki/Les-afficheurs#%C3%A9cran-nokia-5110)
+* [Capteurs](https://github.com/arnaudrco/exemples/wiki/Capteurs)
+* [Animation jardin solaire 2023](https://github.com/arnaudrco/festisol/wiki/Animation-Panneaux-solaires)
+* [Transmission-des-savoirs](https://github.com/arnaudrco/visio/wiki/Transmission-des-savoirs)
+* [Atelier Bois](https://github.com/arnaudrco/exemples/wiki/Atelier-Bois)
+* [Atelier numérique](https://github.com/arnaudrco/exemples/wiki/Atelier-num%C3%A9rique)
+* [Atelier soudure brasure](https://github.com/arnaudrco/exemples/wiki/Atelier-soudure---brasure)
+* [Atelier textile](https://github.com/arnaudrco/exemples/wiki/Atelier-Textile)
+* [Batterie](https://github.com/arnaudrco/exemples/wiki/Atelier-Batterie)
+* [Poulailler](https://github.com/arnaudrco/exemples/wiki/Poulailler)
+* [Eolienne](    https://github.com/arnaudrco/exemples/wiki/Eolienne)
+* [Plusieurs-panneaux-solaires](    https://github.com/arnaudrco/exemples/wiki/Plusieurs-panneaux-solaires)
+
+
+[Proto 204](https://github.com/arnaudrco/exemples/wiki/Proto-204)

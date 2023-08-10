@@ -8,6 +8,8 @@ Amusez vous à jouer le Boléro de Ravel avec le programme [sonic-pi](https://fr
 
 ![image](https://github.com/anumby-source/jouets/assets/90700891/a5c95e54-cf3b-4607-b67e-fe29086c98fe)
 
+Le Boléro de Ravel mis en équation par Claude Gueganno [ici](https://github.com/anumby-source/jouets/blob/main/demo/sonic-pi-gueganno.txt)
+
 J'écoute la musique de l'océan avec rand un générateur de bruit aléatoire
 
      # Ocean

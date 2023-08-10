@@ -25,7 +25,8 @@ https://doc.rust-lang.org/rust-by-example/
          // Print text to the console.
          println!("Hello World!");
      }
-Marc a été plus loin avec ce code
+
+ Marc a été plus loin avec ce code ! Il n'y a pas d'age pour venir au Repair café et je suis un contre exemple de retraité actif 
 
      fn test(age: usize) -> bool {
 	     age > 64
@@ -45,7 +46,8 @@ Marc a été plus loin avec ce code
 	     let age = "Test";
      }
 
-
+* [Math](https://github.com/anumby-source/jouets/wiki/Math#musique)
+* [piano-pour-adulte-debutant](https://github.com/arnaudrco/piano-pour-adulte-debutant/wiki)
 * [ Logiciels libres](https://github.com/arnaudrco/exemples/wiki/Logiciels-libres-PC)
 * [ Domotique / Énergie / Objets connectés](https://github.com/arnaudrco/exemples/wiki/Domotique)
 * [Piscine](https://github.com/arnaudrco/exemples/wiki/Piscine)

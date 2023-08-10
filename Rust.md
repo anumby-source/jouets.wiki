@@ -46,6 +46,10 @@ https://doc.rust-lang.org/rust-by-example/
 	     let age = "Test";
      }
 
+Deux fenêtres apparaissent : le programme et son exécution
+
+![image](https://github.com/anumby-source/jouets/assets/90700891/34574c8c-5a61-4bb4-9249-e2ea90a34d21)
+
 * [Math](https://github.com/anumby-source/jouets/wiki/Math#musique)
 * [piano-pour-adulte-debutant](https://github.com/arnaudrco/piano-pour-adulte-debutant/wiki)
 * [ Logiciels libres](https://github.com/arnaudrco/exemples/wiki/Logiciels-libres-PC)

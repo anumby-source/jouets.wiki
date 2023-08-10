@@ -2,6 +2,13 @@
 
 Petites récréations mathématiques dans les jeux
 
+# Musique
+
+Amusez vous à jouer le Boléro de Ravel avec le programme [sonic-pi](https://framalibre.org/content/sonic-pi)
+
+![image](https://github.com/anumby-source/jouets/assets/90700891/a5c95e54-cf3b-4607-b67e-fe29086c98fe)
+
+
 # Hamilton
 
 J'utilise les travaux du mathématicien irlandais Hamilton pour réaliser un  [accéléromètre](https://github.com/arnaudrco/exemples/wiki/Capteurs#acc%C3%A9l%C3%A9rom%C3%A8tres) et faire voler mon drone

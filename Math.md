@@ -8,7 +8,7 @@ nous avons un octave entre deux do successifs pour les 7 notes
 
 ![image](https://github.com/anumby-source/jouets/assets/90700891/7bb2ac66-640d-4ecb-b155-eb88c64ee972)
 
-Pour une quinte
+Entre deux do, j'ai exactement un rapport de 2 entre les fréquences. Pour une quinte
 
 ![image](https://github.com/anumby-source/jouets/assets/90700891/74194f7f-4183-46f2-afe0-9e966f3de3bd)
 
@@ -16,7 +16,7 @@ c'est amusant, nous avons exactement un rapport de 3/2 entre les fréquences des
 
 ![image](https://github.com/anumby-source/jouets/assets/90700891/cce89a24-a3c0-4759-a21b-412c43a3facd)
 
-![image](https://github.com/anumby-source/jouets/assets/90700891/9c454d83-0094-4c87-9894-734b421f51fe)
+La gamme de Pythagore, utilisée en Occident jusqu’au Moyen Âge, si l’on change sept fois d’octave, du do1 au do7, chaque intervalle a pour valeur 2 puissance 7 = 128 !
 
 Pour une quarte
 

@@ -8,11 +8,11 @@ nous avons un octave entre deux do successifs pour les 7 notes
 
 ![image](https://github.com/anumby-source/jouets/assets/90700891/7bb2ac66-640d-4ecb-b155-eb88c64ee972)
 
-Entre deux do, j'ai exactement un rapport de 2 entre les fréquences. Pour une quinte
+Entre deux do, j'ai exactement un rapport de 2 entre les fréquences. 
 
-![image](https://github.com/anumby-source/jouets/assets/90700891/74194f7f-4183-46f2-afe0-9e966f3de3bd)
+![image](https://github.com/anumby-source/jouets/assets/90700891/26e70a5c-e353-4295-94f5-739da9af3b9a)
 
-c'est amusant, nous avons exactement un rapport de 3/2 entre les fréquences des 2 notes 
+c'est amusant, nous avons exactement un rapport de 3/2 entre les fréquences des 2 notes d'une quinte
 
 ![image](https://github.com/anumby-source/jouets/assets/90700891/cce89a24-a3c0-4759-a21b-412c43a3facd)
 

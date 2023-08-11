@@ -18,10 +18,6 @@ c'est amusant, nous avons exactement un rapport de 3/2 entre les fréquences des
 
 La gamme de Pythagore, utilisée en Occident jusqu’au Moyen Âge, si l’on change sept fois d’octave, du do1 au do7, chaque intervalle a pour valeur 2 puissance 7 = 128 !
 
-Pour une quarte
-
-![image](https://github.com/anumby-source/jouets/assets/90700891/d993d39c-c260-4cae-a0c0-2f634bd62aa8)
-
 # Musique
 
 Ce n'est pas facile d'expliquer le piano à un jeune enfant ; amusez vous à mettre la musique en équation

@@ -20,6 +20,13 @@ Dans la gamme de Pythagore, utilisée en Occident jusqu’au Moyen Âge, si l’
 
 La gamme de Pythagore n'est pas exacte 
 
+En partant d'un do, il faut 12 quintes pour arriver sur un autre do, donc comme le rapport est de 1,5 chaque fois
+
+1.5 puissance 12 = 129.7 ce qui n'est pas égal à notre 128 
+
+L'écart qui sépare la note obtenue après 12 quintes et la 7e octave est appelé « comma ». En partant d'un do, il faut 12 quintes pour arriver sur un autre do, qui est la quinte de fa. Mais il existe un comma entre ce do et la 7e octave du do initial (notée do'), ce qui provoque la « quinte du loup ». (google)
+
+
 # Musique
 
 Ce n'est pas facile d'expliquer le piano à un jeune enfant ; amusez vous à mettre la musique en équation

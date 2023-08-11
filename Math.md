@@ -16,7 +16,9 @@ c'est amusant, nous avons exactement un rapport de 3/2 entre les fréquences des
 
 ![image](https://github.com/anumby-source/jouets/assets/90700891/cce89a24-a3c0-4759-a21b-412c43a3facd)
 
-La gamme de Pythagore, utilisée en Occident jusqu’au Moyen Âge, si l’on change sept fois d’octave, du do1 au do7, chaque intervalle a pour valeur 2 puissance 7 = 128 !
+Dans la gamme de Pythagore, utilisée en Occident jusqu’au Moyen Âge, si l’on change sept fois d’octave, du do1 au do7, chaque intervalle a pour valeur 2 puissance 7 = 128 !
+
+La gamme de Pythagore n'est pas exacte 
 
 # Musique
 

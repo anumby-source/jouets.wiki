@@ -104,4 +104,18 @@ David Smith et al : tuile aperiodique
 * [Plusieurs-panneaux-solaires](    https://github.com/arnaudrco/exemples/wiki/Plusieurs-panneaux-solaires)
 
 
+piano :
+1. [les-intervalles-au-piano](https://github.com/anumby-source/jouets/wiki/Math#les-intervalles-au-piano)
+1. [Jouer en comptant ses doigts](https://github.com/arnaudrco/piano-pour-adulte-debutant/wiki/Jouer-en-comptant-ses-doigts)
+1. [Faire tomber les armures](https://github.com/arnaudrco/piano-pour-adulte-debutant/wiki/Faire-tomber-les-armures#Armures)
+1. [notation alphabétique](https://github.com/arnaudrco/piano-pour-adulte-debutant/wiki/notation-ABCD)
+1. [La gamme pentatonique](https://github.com/arnaudrco/piano-pour-adulte-debutant/wiki/La-gamme-pentatonique)
+1. [Les accords](https://github.com/arnaudrco/piano-pour-adulte-debutant/wiki/les-accords)
+1. [Changer de tonalité](https://github.com/arnaudrco/piano-pour-adulte-debutant/wiki/Changer-de-tonalit%C3%A9)
+1. [Majeur et mineur](https://github.com/arnaudrco/piano-pour-adulte-debutant/wiki/Majeur-et-mineur)
+1. [Lire les notes](https://github.com/arnaudrco/piano-pour-adulte-debutant/wiki/Lire-les-notes)
+1. [Triolet](https://github.com/arnaudrco/piano-pour-adulte-debutant/wiki/Triolet)
+1. [Tables pour connaître la note pour commencer](https://github.com/arnaudrco/piano-pour-adulte-debutant/wiki/tables)
+
+
 [Proto 204](https://github.com/arnaudrco/exemples/wiki/Proto-204)

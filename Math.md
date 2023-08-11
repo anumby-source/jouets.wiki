@@ -2,6 +2,18 @@
 
 Petites récréations mathématiques dans les jeux
 
+# les intervalles au piano
+
+nous avons un octave entre deux do successifs
+
+![image](https://github.com/anumby-source/jouets/assets/90700891/7bb2ac66-640d-4ecb-b155-eb88c64ee972)
+
+Pour une quarte
+
+![image](https://github.com/anumby-source/jouets/assets/90700891/d993d39c-c260-4cae-a0c0-2f634bd62aa8)
+
+
+
 # Musique
 
 Ce n'est pas facile d'expliquer le piano à un jeune enfant ; amusez vous à mettre la musique en équation

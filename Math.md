@@ -32,10 +32,13 @@ Les  [logarithmes](https://www.mathenjeans.fr/sites/default/files/comptes-rendus
 
 ![image](https://github.com/anumby-source/jouets/assets/90700891/1bf91bf4-fe6e-4d1c-9db3-87d38020e429)
 
-Si nous prenons des logarithmes en base 10
+Je représente les logarithmes sur une règle ou je vais écraser mes notes les unes à coté des autres 
 
 ![image](https://github.com/anumby-source/jouets/assets/90700891/55b70df9-2950-45fd-b4bd-a93903dc78c7)
 
+Autrefois, j'utilisais une règle à calculer pour faire des multiplications : nous multiplions avec des additions avec les logarithmes ! 
+
+log ( a x b ) = log ( a ) + log ( b )
 
 # Musique
 

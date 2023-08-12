@@ -32,13 +32,13 @@ Les  [logarithmes](https://www.mathenjeans.fr/sites/default/files/comptes-rendus
 
 ![image](https://github.com/anumby-source/jouets/assets/90700891/1bf91bf4-fe6e-4d1c-9db3-87d38020e429)
 
-ce n'est pas facile d'expliquer avec ce graphique : je vais prendre un [marteau](https://github.com/arnaudrco/piano-pour-adulte-debutant/wiki/Changer-de-tonalit%C3%A)
-
-![image](https://github.com/anumby-source/jouets/assets/90700891/343b20e8-5739-4910-af52-ae0f7a5ac773)
-
 Je représente les logarithmes sur une règle ou je vais écraser mes notes les unes à coté des autres.  
 
 ![image](https://github.com/anumby-source/jouets/assets/90700891/b9ca241f-7f69-4cd8-8a9b-b6bd98afbaa6)
+
+ce n'est pas facile d'expliquer avec ce graphique : je vais prendre un [marteau](https://github.com/arnaudrco/piano-pour-adulte-debutant/wiki/Changer-de-tonalit%C3%A)
+
+![image](https://github.com/anumby-source/jouets/assets/90700891/343b20e8-5739-4910-af52-ae0f7a5ac773)
 
 Maintenant, je représente les fréquences des notes sur cette règle
 
@@ -48,13 +48,15 @@ Les octaves se retrouvent tous espacés régulièrement 2, 2 x 2 , 2 x 2 x 2 etc
 
 ![image](https://github.com/anumby-source/jouets/assets/90700891/bdf461e1-b6ab-44ea-b180-67835359c3d8)
 
+Maintenant, pour un octave, j'ai les fréquences de chaque note découpant en 12 parts égales pour obtenir la gamme tempérée montrant [les-relations-entre-intervalles-et-frequences-des-note](https://osonslaguitarejazz.com/2021/10/24/les-relations-entre-intervalles-et-frequences-des-notes/)
+
+![image](https://github.com/anumby-source/jouets/assets/90700891/09bf4a90-fd22-4dd3-b41b-50f9178adea3)
+
+
 Autrefois, j'utilisais une règle à calculer pour faire des multiplications : nous multiplions avec des additions avec les logarithmes ! 
 
 log ( a x b ) = log ( a ) + log ( b )
 
-### références
-
-j'aime bien [les-relations-entre-intervalles-et-frequences-des-note](https://osonslaguitarejazz.com/2021/10/24/les-relations-entre-intervalles-et-frequences-des-notes/)
 
 # Musique
 

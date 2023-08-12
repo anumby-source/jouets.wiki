@@ -48,19 +48,21 @@ Les octaves se retrouvent tous espacés régulièrement 2, 2 x 2 , 2 x 2 x 2 etc
 
 ![image](https://github.com/anumby-source/jouets/assets/90700891/bdf461e1-b6ab-44ea-b180-67835359c3d8)
 
-Maintenant,  en découpant en 12 parts égale un octave, j'ai les fréquences de chaque notes pour obtenir la gamme tempérée avec [les-relations-entre-intervalles-et-frequences-des-note](https://osonslaguitarejazz.com/2021/10/24/les-relations-entre-intervalles-et-frequences-des-notes/)
+Maintenant,  en découpant en 12 parts égales un octave, j'ai les fréquences de chaque notes pour obtenir la gamme tempérée avec [les-relations-entre-intervalles-et-frequences-des-note](https://osonslaguitarejazz.com/2021/10/24/les-relations-entre-intervalles-et-frequences-des-notes/)
 
 ![image](https://github.com/anumby-source/jouets/assets/90700891/09bf4a90-fd22-4dd3-b41b-50f9178adea3)
 
 # la règle à calcul 
 
-Encore plus fort : le peux faire des additions ou des soustractions avec 2 règles droites en les déplaçant comme ici 30 - 3
+Les logarithmes sont bien pratiques pour expliquer la gamme tempérée. Encore plus fort : le peux faire des additions ou des soustractions avec 2 règles droites en les déplaçant comme ici 30 - 3
 
 ![image](https://github.com/anumby-source/jouets/assets/90700891/a14fa22a-c703-43a4-a91c-e9c15a23dd2f)
 
-Autrefois, j'utilisais une règle à calculer pour faire des multiplications ou des divisionss : nous multiplions avec des additions avec les [logarithmes](http://ressources.univ-lemans.fr/AccesLibre/UM/Pedago/physique/02/divers/regle.html)
+Autrefois, j'utilisais une règle à calculer pour faire des multiplications ou des divisions : nous multiplions avec les [logarithmes](http://ressources.univ-lemans.fr/AccesLibre/UM/Pedago/physique/02/divers/regle.html)
 
 log ( a x b ) = log ( a ) + log ( b )
+
+log ( a / b ) = log ( a ) - log ( b )
 
 ![image](https://github.com/anumby-source/jouets/assets/90700891/59799b3e-3521-4fc7-9d93-ed768c44e6f4)
 

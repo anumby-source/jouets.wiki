@@ -52,7 +52,9 @@ Maintenant,  en découpant en 12 parts égale un octave, j'ai les fréquences de
 
 ![image](https://github.com/anumby-source/jouets/assets/90700891/09bf4a90-fd22-4dd3-b41b-50f9178adea3)
 
-Encore plus fort : le peux faire des additions ou des soustractions avec 2 règles droites en les déplaçant
+# la règle à calcul 
+
+Encore plus fort : le peux faire des additions ou des soustractions avec 2 règles droites en les déplaçant comme ici 30 - 3
 
 ![image](https://github.com/anumby-source/jouets/assets/90700891/a14fa22a-c703-43a4-a91c-e9c15a23dd2f)
 

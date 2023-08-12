@@ -48,15 +48,13 @@ Les octaves se retrouvent tous espacés régulièrement 2, 2 x 2 , 2 x 2 x 2 etc
 
 ![image](https://github.com/anumby-source/jouets/assets/90700891/bdf461e1-b6ab-44ea-b180-67835359c3d8)
 
-Maintenant, pour un octave, j'ai les fréquences de chaque note découpant en 12 parts égales pour obtenir la gamme tempérée montrant [les-relations-entre-intervalles-et-frequences-des-note](https://osonslaguitarejazz.com/2021/10/24/les-relations-entre-intervalles-et-frequences-des-notes/)
+Maintenant,  en découpant en 12 parts égale un octave, j'ai les fréquences de chaque notes pour obtenir la gamme tempérée avec [les-relations-entre-intervalles-et-frequences-des-note](https://osonslaguitarejazz.com/2021/10/24/les-relations-entre-intervalles-et-frequences-des-notes/)
 
 ![image](https://github.com/anumby-source/jouets/assets/90700891/09bf4a90-fd22-4dd3-b41b-50f9178adea3)
-
 
 Autrefois, j'utilisais une règle à calculer pour faire des multiplications : nous multiplions avec des additions avec les logarithmes ! 
 
 log ( a x b ) = log ( a ) + log ( b )
-
 
 # Musique
 

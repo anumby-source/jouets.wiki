@@ -22,13 +22,14 @@ Nous prenons des rapports de fréquence pour définir les notes
 
 ![image](https://github.com/anumby-source/jouets/assets/90700891/26e70a5c-e353-4295-94f5-739da9af3b9a)
 
-c'est amusant, avec la gamme de Pythagore, nous avons exactement un rapport de 3/2 entre les fréquences des 2 notes d'une quinte
-
-![image](https://github.com/anumby-source/jouets/assets/90700891/cce89a24-a3c0-4759-a21b-412c43a3facd)
 
 ### faites tourner la roue
 
 ![image](https://github.com/anumby-source/jouets/assets/90700891/a7bf9ae9-560b-459d-be9c-a3f9317fae31)
+
+c'est amusant, avec la gamme de Pythagore, nous avons exactement un rapport de 3/2 entre les fréquences des 2 notes d'une quinte
+
+![image](https://github.com/anumby-source/jouets/assets/90700891/cce89a24-a3c0-4759-a21b-412c43a3facd)
 
 Pour régler un instrument, l'oreille est sensible au rapport de fréquence : le do de chaque octave par exemple ou la quinte. Dans la gamme de Pythagore, utilisée en Occident jusqu’au Moyen Âge, si l’on change sept fois d’octave, du do1 au do7, chaque intervalle a pour valeur 2 puissance 7 = 128 !
 

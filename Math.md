@@ -40,6 +40,10 @@ Je représente les logarithmes sur une règle ou je vais écraser mes notes les 
 
 ![image](https://github.com/anumby-source/jouets/assets/90700891/b9ca241f-7f69-4cd8-8a9b-b6bd98afbaa6)
 
+Maintenant, je représente les fréquences des notes sur cette règle
+
+![image](https://github.com/anumby-source/jouets/assets/90700891/57071102-6b0c-420d-9be5-ae6b2617b07a)
+
 Les octaves se retrouvent tous espacés régulièrement 2, 2 x 2 , 2 x 2 x 2 etc ..
 
 ![image](https://github.com/anumby-source/jouets/assets/90700891/bdf461e1-b6ab-44ea-b180-67835359c3d8)
@@ -47,6 +51,10 @@ Les octaves se retrouvent tous espacés régulièrement 2, 2 x 2 , 2 x 2 x 2 etc
 Autrefois, j'utilisais une règle à calculer pour faire des multiplications : nous multiplions avec des additions avec les logarithmes ! 
 
 log ( a x b ) = log ( a ) + log ( b )
+
+### références
+
+j'aime bien [les-relations-entre-intervalles-et-frequences-des-note](https://osonslaguitarejazz.com/2021/10/24/les-relations-entre-intervalles-et-frequences-des-notes/)
 
 # Musique
 

@@ -76,7 +76,11 @@ log ( a / b ) = log ( a ) - log ( b )
 
 # Musique
 
-Les mathématiciens ont un faible pour la musique. Ce n'est pas facile d'expliquer le piano à un jeune enfant ; amusez vous à mettre la musique en équation
+Les mathématiciens ont un faible pour la musique. 
+
+![image](https://github.com/anumby-source/jouets/assets/90700891/c6261025-ae9f-4a55-8a27-8b3786026f32)
+
+Ce n'est pas facile d'expliquer le piano à un jeune enfant ; amusez vous à mettre la musique en équation
 
 ![image](https://github.com/anumby-source/jouets/assets/90700891/4bcbfdae-bddc-4dea-b391-9d1671017014)
 

@@ -26,6 +26,10 @@ c'est amusant, avec la gamme de Pythagore, nous avons exactement un rapport de 3
 
 ![image](https://github.com/anumby-source/jouets/assets/90700891/cce89a24-a3c0-4759-a21b-412c43a3facd)
 
+### faites tourner la roue
+
+![image](https://github.com/anumby-source/jouets/assets/90700891/a7bf9ae9-560b-459d-be9c-a3f9317fae31)
+
 Pour régler un instrument, l'oreille est sensible au rapport de fréquence : le do de chaque octave par exemple ou la quinte. Dans la gamme de Pythagore, utilisée en Occident jusqu’au Moyen Âge, si l’on change sept fois d’octave, du do1 au do7, chaque intervalle a pour valeur 2 puissance 7 = 128 !
 
 La gamme de Pythagore n'est pas exacte. Imaginons une roue qui tourne comme dans une loterie. Nous plaçons nos notes autour de cette roue. En partant d'un do, il faut 12 quintes pour arriver sur un autre do, donc comme le rapport est de 1,5 chaque fois

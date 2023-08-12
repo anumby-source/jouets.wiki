@@ -32,9 +32,13 @@ Les  [logarithmes](https://www.mathenjeans.fr/sites/default/files/comptes-rendus
 
 ![image](https://github.com/anumby-source/jouets/assets/90700891/1bf91bf4-fe6e-4d1c-9db3-87d38020e429)
 
-Je représente les logarithmes sur une règle ou je vais écraser mes notes les unes à coté des autres 
+Je représente les logarithmes sur une règle ou je vais écraser mes notes les unes à coté des autres.  
 
-![image](https://github.com/anumby-source/jouets/assets/90700891/55b70df9-2950-45fd-b4bd-a93903dc78c7)
+![image](https://github.com/anumby-source/jouets/assets/90700891/b9ca241f-7f69-4cd8-8a9b-b6bd98afbaa6)
+
+Les octaves se retrouvent tous espacés régulièrement 2, 2 x 2 , 2 x 2 x 2 etc ..
+
+![image](https://github.com/anumby-source/jouets/assets/90700891/bdf461e1-b6ab-44ea-b180-67835359c3d8)
 
 Autrefois, j'utilisais une règle à calculer pour faire des multiplications : nous multiplions avec des additions avec les logarithmes ! 
 

@@ -12,19 +12,29 @@ Entre deux do, j'ai exactement un rapport de 2 entre les fréquences.
 
 ![image](https://github.com/anumby-source/jouets/assets/90700891/26e70a5c-e353-4295-94f5-739da9af3b9a)
 
-c'est amusant, nous avons exactement un rapport de 3/2 entre les fréquences des 2 notes d'une quinte
+## gamme de Pythagore
+
+c'est amusant, avec la gamme de Pythagore, nous avons exactement un rapport de 3/2 entre les fréquences des 2 notes d'une quinte
 
 ![image](https://github.com/anumby-source/jouets/assets/90700891/cce89a24-a3c0-4759-a21b-412c43a3facd)
 
-Dans la gamme de Pythagore, utilisée en Occident jusqu’au Moyen Âge, si l’on change sept fois d’octave, du do1 au do7, chaque intervalle a pour valeur 2 puissance 7 = 128 !
+Pour régler un instrument, l'oreille est sensible au rapport de fréquence : le do de chaque octave par exemple ou la quinte. Dans la gamme de Pythagore, utilisée en Occident jusqu’au Moyen Âge, si l’on change sept fois d’octave, du do1 au do7, chaque intervalle a pour valeur 2 puissance 7 = 128 !
 
-La gamme de Pythagore n'est pas exacte 
-
-En partant d'un do, il faut 12 quintes pour arriver sur un autre do, donc comme le rapport est de 1,5 chaque fois
+La gamme de Pythagore n'est pas exacte. Imaginons une roue qui tourne comme dans une loterie. Nous plaçons nos notes autour de cette roue. En partant d'un do, il faut 12 quintes pour arriver sur un autre do, donc comme le rapport est de 1,5 chaque fois
 
 1.5 puissance 12 = 129.7 ce qui n'est pas égal à notre 128 
 
 L'écart qui sépare la note obtenue après 12 quintes et la 7e octave est appelé « comma ». En partant d'un do, il faut 12 quintes pour arriver sur un autre do, qui est la quinte de fa. Mais il existe un comma entre ce do et la 7e octave du do initial (notée do'), ce qui provoque la « quinte du loup ». (google)
+
+## musique et logarithme
+
+Les  [logarithmes](https://www.mathenjeans.fr/sites/default/files/comptes-rendus/math_et_musique.pdf) sont très pratiques pour expliquer notre gamme actuelle
+
+![image](https://github.com/anumby-source/jouets/assets/90700891/1bf91bf4-fe6e-4d1c-9db3-87d38020e429)
+
+Si nous prenons des logarithmes en base 10
+
+![image](https://github.com/anumby-source/jouets/assets/90700891/55b70df9-2950-45fd-b4bd-a93903dc78c7)
 
 
 # Musique

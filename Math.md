@@ -10,9 +10,17 @@ nous avons un octave entre deux do successifs pour les 7 notes
 
 Entre deux do, j'ai exactement un rapport de 2 entre les fréquences. 
 
-![image](https://github.com/anumby-source/jouets/assets/90700891/26e70a5c-e353-4295-94f5-739da9af3b9a)
+![image](https://github.com/anumby-source/jouets/assets/90700891/0f440f84-d5e5-452e-8fed-5d8bf2b6fe7c)
+
+Pour une quinte
+
+![image](https://github.com/anumby-source/jouets/assets/90700891/9dc80c96-89be-4395-babb-bd0dd47fe804)
 
 ## gamme de Pythagore
+
+Nous prenons des rapports de fréquence pour définir les notes 
+
+![image](https://github.com/anumby-source/jouets/assets/90700891/26e70a5c-e353-4295-94f5-739da9af3b9a)
 
 c'est amusant, avec la gamme de Pythagore, nous avons exactement un rapport de 3/2 entre les fréquences des 2 notes d'une quinte
 

@@ -12,7 +12,7 @@ Entre deux do, j'ai exactement un rapport de 2 entre les fréquences.
 
 ![image](https://github.com/anumby-source/jouets/assets/90700891/0f440f84-d5e5-452e-8fed-5d8bf2b6fe7c)
 
-Pour une quinte
+Les enfants adorent jouer à l'ours en tapant avec le poing. On peut aussi jouer en espaçant les touches pour jouer des secondes, des tierces.. Pour une quinte
 
 ![image](https://github.com/anumby-source/jouets/assets/90700891/9dc80c96-89be-4395-babb-bd0dd47fe804)
 

@@ -52,14 +52,15 @@ Maintenant,  en découpant en 12 parts égale un octave, j'ai les fréquences de
 
 ![image](https://github.com/anumby-source/jouets/assets/90700891/09bf4a90-fd22-4dd3-b41b-50f9178adea3)
 
-Encore plus fort : le peux faire des additions avec 2 règles droites en les déplaçant
+Encore plus fort : le peux faire des additions ou des soustractions avec 2 règles droites en les déplaçant
 
-![image](https://github.com/anumby-source/jouets/assets/90700891/a502ce5b-9dd5-496e-83eb-5deda43fcffc)
+![image](https://github.com/anumby-source/jouets/assets/90700891/a14fa22a-c703-43a4-a91c-e9c15a23dd2f)
 
-
-Autrefois, j'utilisais une règle à calculer pour faire des multiplications : nous multiplions avec des additions avec les logarithmes ! 
+Autrefois, j'utilisais une règle à calculer pour faire des multiplications ou des divisionss : nous multiplions avec des additions avec les [logarithmes](http://ressources.univ-lemans.fr/AccesLibre/UM/Pedago/physique/02/divers/regle.html)
 
 log ( a x b ) = log ( a ) + log ( b )
+
+![image](https://github.com/anumby-source/jouets/assets/90700891/59799b3e-3521-4fc7-9d93-ed768c44e6f4)
 
 # Musique
 

@@ -21,11 +21,11 @@ Et si un ami ne me donne pas de carte SD ? Il faut être patient sans carte tout
 
 # Pi comme piano
 
-Les petits claviers n'ont pas toujours de sortie pour des écouteurs. C'est bien d'avoir un clavier de piano : j'ai joué avec [SamplerBox](https://github.com/josephernest/SamplerBox)
+Les petits claviers USB n'ont pas toujours de sortie pour des écouteurs. C'est bien d'avoir un clavier de piano : j'ai joué avec [SamplerBox](https://github.com/josephernest/SamplerBox)
 
 ![image](https://github.com/anumby-source/jouets/assets/90700891/ac638655-16f9-452f-afe4-240fe73118bc)
 
-Il existe une image disque ; j'ai suivi l'installation en Python
+Il existe une image disque [samplerbox](https://www.samplerbox.org/) ; j'ai suivi l'installation en Python
 
      sudo apt update
      sudo apt -y install git python3-pip python3-smbus python3-numpy libportaudio2 
@@ -42,13 +42,19 @@ Et je lance le programme en Python
 
      sudo python3 samplerbox.py
 
+Je branche mon casque et le clavier USB : ça marche !
 
 # Pi avec un disque externe amovible SSD
 
-la mise au point avec des cartes mémoires SD  me paraisait fastidieuse 
+la mise au point avec des cartes mémoires SD  me paraissait fastidieuse 
 
 ![image](https://github.com/anumby-source/jouets/assets/90700891/c5d09c3b-4ed5-4e76-85e5-335b1795121e)
 
+Pas facile pour les anciens Pi pour [booter-un-raspberry-sur-une-cle-usb-ou-un-disque-dur](https://domotique-home.fr/booter-un-raspberry-sur-une-cle-usb-ou-un-disque-dur/)
+
+C'est automatique pour le dernier Pi
+
+* [piano-pour-adulte-debutant](https://github.com/arnaudrco/piano-pour-adulte-debutant/wiki)
 * [références](https://github.com/arnaudrco/visio/wiki/R%C3%A9f%C3%A9rences)
 * [Animation jardin solaire 2023](https://github.com/arnaudrco/festisol/wiki/Animation-Panneaux-solaires)
 * [Transmission-des-savoirs](https://github.com/arnaudrco/visio/wiki/Transmission-des-savoirs)

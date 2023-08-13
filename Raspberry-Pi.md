@@ -21,6 +21,12 @@ Et si un ami ne me donne pas de carte SD ? Il faut être patient sans carte tout
 
 # Pi comme piano
 
+![image](https://github.com/anumby-source/jouets/assets/90700891/92d23032-3fd1-4633-a3e3-6eea233a2a88)
+
+un clavier piano souple est connecté sur le Pi
+
+![image](https://github.com/anumby-source/jouets/assets/90700891/5bcce8d6-f263-4dbc-a5a6-4f67c2ce070f)
+
 Les petits claviers USB n'ont pas toujours de sortie pour des écouteurs. C'est bien d'avoir un clavier de piano : j'ai joué avec [SamplerBox](https://github.com/josephernest/SamplerBox)
 
 ![image](https://github.com/anumby-source/jouets/assets/90700891/ac638655-16f9-452f-afe4-240fe73118bc)
@@ -41,6 +47,10 @@ Il faut être patient ; je copie le github
 Et je lance le programme en Python
 
      sudo python3 samplerbox.py
+
+Une fenêtre apparaît: le clavier est pris en compte 
+
+![image](https://github.com/anumby-source/jouets/assets/90700891/189f50ca-1dc6-4590-b5f6-b47a6e0b8578)
 
 Je branche mon casque et le clavier USB : ça marche !
 

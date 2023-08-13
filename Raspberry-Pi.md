@@ -2,17 +2,20 @@
 
 J'ai longtemps hésité à faire une page Pi : il y a tellement de tutos qui existent sur internet ; les Pi sont chers par rapport aux Pico mais il existe des anciens Pi souvent donnés ou jetés ; un jour, le jeune Clément m'a demandé : que peut on faire avec un Pi ?
 
-# Pi ou Pico ?
+# raspberry Pi ou [raspberry-pico](https://github.com/anumby-source/raspberry-pico/wiki) ?
 
- 
+Le débat a passionné l'anumby : fallait il commencer par un Pi ou un Pico ? D'abord, il faut comprendre ce que c'est un [raspberry-pico](https://github.com/anumby-source/raspberry-pico/wiki). Le pico est très orienté micro controlleur pour une multitude de composants avec des kits très riches
+
+![image](https://github.com/anumby-source/jouets/assets/90700891/45838278-ab15-4ffc-a097-e573c0399327)
+
 
 # Pi comme une boite à musique
 
-J'ai donné à Clément un ancien raspberry avec une carte SD comme pour les appareils photos avec un enregistrement de l'image  [comment-installer-openelec-sur-raspberry-pi-2](https://www.raspberrypi-france.fr/comment-installer-openelec-sur-raspberry-pi-2/)
+J'ai donné à Clément un ancien raspberry, un cable HDMI et une carte SD comme pour les appareils photos avec un enregistrement de l'image  [comment-installer-openelec-sur-raspberry-pi-2](https://www.raspberrypi-france.fr/comment-installer-openelec-sur-raspberry-pi-2/)
 
 ![image](https://github.com/anumby-source/jouets/assets/90700891/ccfaf1c4-3cd2-47bf-b29e-dcca25519add)
 
-Il faut être patient sans carte toute préparée. Le fichier est assez Sous Linux, un clic pour extraire le fichier 
+Et si un ami ne me donne pas de carte SD ? Il faut être patient sans carte toute préparée. Le fichier est assez Sous Linux, un clic pour extraire le fichier 
 
 ![image](https://github.com/anumby-source/jouets/assets/90700891/12dd6e9e-7be3-4ea6-922c-f42f980d8e24)
 

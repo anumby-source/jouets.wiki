@@ -21,9 +21,11 @@ Et si un ami ne me donne pas de carte SD ? Il faut être patient sans carte tout
 
 # Pi comme piano
 
+un Pi va servir pour écouter un clavier de piano USB
+
 ![image](https://github.com/anumby-source/jouets/assets/90700891/92d23032-3fd1-4633-a3e3-6eea233a2a88)
 
-un clavier piano souple est connecté sur le Pi
+Le clavier de piano est connecté sur le Pi sans alimentation autre que la prise USB
 
 ![image](https://github.com/anumby-source/jouets/assets/90700891/5bcce8d6-f263-4dbc-a5a6-4f67c2ce070f)
 

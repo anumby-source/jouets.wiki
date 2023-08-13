@@ -54,7 +54,7 @@ Une fenêtre apparaît: le clavier est pris en compte
 
 ![image](https://github.com/anumby-source/jouets/assets/90700891/189f50ca-1dc6-4590-b5f6-b47a6e0b8578)
 
-Je branche mon casque et le clavier USB : ça marche !
+Je branche mon casque en vérifiant que la sortie est bien sur prise Jack (icône son) : ça marche !
 
 # Pi avec un disque externe amovible SSD
 

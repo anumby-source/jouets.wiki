@@ -1,15 +1,26 @@
 8 dépôts github : [exemples-de-montages](https://github.com/arnaudrco/exemples/wiki) [festisol](https://github.com/arnaudrco/festisol/wiki) [CROUS-micro-python](https://github.com/arnaudrco/CROUS-micro-python/wiki) [piano](https://github.com/arnaudrco/piano-pour-adulte-debutant/wiki) [visio](https://github.com/arnaudrco/visio/wiki) anumby [jouets](https://github.com/anumby-source/jouets/wiki) [developpement-voiture](https://github.com/anumby-source/developpement-voiture/wiki)  [raspberry-pico](https://github.com/anumby-source/raspberry-pico/wiki) Blog ateliers numériques [Repair Café d'Orsay](https://www.repaircafe-orsay.org/category/blog/) 
 
-J'ai longtemps hésité à faire une page Pi : il y a tellement de tutos qui existent sur internet ; un jour, le jeune Clément m'a demandé : que peut on faire avec un Pi ! 
+J'ai longtemps hésité à faire une page Pi : il y a tellement de tutos qui existent sur internet ; les Pi sont chers par rapport aux Pico mais il existe des anciens Pi souvent donnés ou jetés ; un jour, le jeune Clément m'a demandé : que peut on faire avec un Pi ?
+
+# Pi ou Pico ?
+
+ 
 
 # Pi comme une boite à musique
 
+J'ai donné à Clément un ancien raspberry avec une carte SD comme pour les appareils photos avec un enregistrement de l'image  [comment-installer-openelec-sur-raspberry-pi-2](https://www.raspberrypi-france.fr/comment-installer-openelec-sur-raspberry-pi-2/)
+
 ![image](https://github.com/anumby-source/jouets/assets/90700891/ccfaf1c4-3cd2-47bf-b29e-dcca25519add)
+
+Il faut être patient sans carte toute préparée. Le fichier est assez Sous Linux, un clic pour extraire le fichier 
+
+![image](https://github.com/anumby-source/jouets/assets/90700891/12dd6e9e-7be3-4ea6-922c-f42f980d8e24)
+
 
 
 # Pi avec un disque externe amovible SSD
 
-la mise au point avec des cartes mémoires SD comme pour les appareils photos me paraisait fastidieuse 
+la mise au point avec des cartes mémoires SD  me paraisait fastidieuse 
 
 ![image](https://github.com/anumby-source/jouets/assets/90700891/c5d09c3b-4ed5-4e76-85e5-335b1795121e)
 

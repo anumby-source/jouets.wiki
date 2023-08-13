@@ -21,7 +21,26 @@ Et si un ami ne me donne pas de carte SD ? Il faut être patient sans carte tout
 
 # Pi comme piano
 
+Les petits claviers n'ont pas toujours de sortie pour des écouteurs. C'est bien d'avoir un clavier de piano : j'ai joué avec [SamplerBox](https://github.com/josephernest/SamplerBox)
+
 ![image](https://github.com/anumby-source/jouets/assets/90700891/ac638655-16f9-452f-afe4-240fe73118bc)
+
+Il existe une image disque ; j'ai suivi l'installation en Python
+
+     sudo apt update
+     sudo apt -y install git python3-pip python3-smbus python3-numpy libportaudio2 
+     sudo apt -y install raspberrypi-kernel  # quite long to install, do it only if necessary, it solves a "no sound before 25 second on boot" problem
+     sudo pip3 install cython rtmidi-python cffi sounddevice pyserial
+
+Il faut être patient ; je copie le github
+
+     git clone https://github.com/josephernest/SamplerBox.git
+     cd SamplerBox
+     sudo python3 setup.py build_ext --inplace
+
+Et je lance le programme en Python
+
+     sudo python3 samplerbox.py
 
 
 # Pi avec un disque externe amovible SSD

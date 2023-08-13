@@ -19,6 +19,9 @@ Et si un ami ne me donne pas de carte SD ? Il faut être patient sans carte tout
 
 ![image](https://github.com/anumby-source/jouets/assets/90700891/12dd6e9e-7be3-4ea6-922c-f42f980d8e24)
 
+# Pi comme piano
+
+![image](https://github.com/anumby-source/jouets/assets/90700891/ac638655-16f9-452f-afe4-240fe73118bc)
 
 
 # Pi avec un disque externe amovible SSD

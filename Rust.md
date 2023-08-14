@@ -1,5 +1,18 @@
 8 dépôts github : [exemples-de-montages](https://github.com/arnaudrco/exemples/wiki) [festisol](https://github.com/arnaudrco/festisol/wiki) [CROUS-micro-python](https://github.com/arnaudrco/CROUS-micro-python/wiki) [piano](https://github.com/arnaudrco/piano-pour-adulte-debutant/wiki) [visio](https://github.com/arnaudrco/visio/wiki) anumby [jouets](https://github.com/anumby-source/jouets/wiki) [developpement-voiture](https://github.com/anumby-source/developpement-voiture/wiki)  [raspberry-pico](https://github.com/anumby-source/raspberry-pico/wiki) Blog ateliers numériques [Repair Café d'Orsay](https://www.repaircafe-orsay.org/category/blog/)
 
+# un langage moderne et robuste
+
+Rust = rouille en français ! Un langage qui ne rouille pas 
+
+
+![image](https://github.com/anumby-source/jouets/assets/90700891/a2aea88b-6c43-4a24-b385-806dec60ef80Z
+
+c'est actuellement le langage le plus populaire  [most-loved-dreaded-and-wanted](https://insights.stackoverflow.com/survey/2016#technology-most-loved-dreaded-and-wanted)
+
+![image](https://github.com/anumby-source/jouets/assets/90700891/5411a2e5-246c-4424-bd50-c232583cbf6b)
+
+
+
 # apprendre rust
 
 Tout à commencer au Proto. Une jeune étudiante voulait apprendre à programmer. Marc lui conseille de commencer par rust : ce n'est pas drôle mais on s'y est mis tous les 2

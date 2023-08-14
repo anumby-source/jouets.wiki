@@ -2,6 +2,25 @@
 
 Je me suis amusé ! Petites récréations mathématiques dans les jeux
 
+# FabLab du moyen age
+
+![image](https://github.com/anumby-source/jouets/assets/90700891/4b0e865c-e954-49d1-b614-6c0a7e1c0e15)
+
+
+comment fabriquer un château avec peu de moyen ?  [Guédelon](https://www.guedelon.fr/fr)
+a trouvé la solution dans l'Atelier maçonnerie
+
+![image](https://github.com/anumby-source/jouets/assets/90700891/e2d1ef1f-84cc-4088-90b7-3709d43ee3bd)
+
+ils utilisent des cordes pour diviser et des compas pour multiplier les longueurs
+
+![image](https://github.com/anumby-source/jouets/assets/90700891/a6652db2-b917-4228-9f0a-f028b471a93f)
+
+la théorie des cordes [théorie des cordes](https://fr.m.wikipedia.org/wiki/Th%C3%A9orie_des_cordes) pour voir aussi en tout petit
+
+![image](https://github.com/anumby-source/jouets/assets/90700891/264701fb-cb6c-4a58-a001-f820d0f49942)
+
+
 # les intervalles au piano
 
 nous avons un octave entre deux do successifs pour les 7 notes 

@@ -8,8 +8,11 @@ Le débat a passionné l'anumby : fallait il commencer par un Pi ou un Pico ? D'
 
 ![image](https://github.com/anumby-source/jouets/assets/90700891/45838278-ab15-4ffc-a097-e573c0399327)
 
-
 # Pi comme une boite à musique
+
+je n'avais pas de son sur le Pi ; avant de commencer faire un clic droit sur l'icone son pour régler la sortie HDMI sur TV ou Jack pour des écouteurs 
+
+![image](https://github.com/anumby-source/jouets/assets/90700891/de89041b-3151-453b-bdb6-db5d3460846e)
 
 J'ai donné à Clément un ancien raspberry, un cable HDMI et une carte SD comme pour les appareils photos avec un enregistrement de l'image  [comment-installer-openelec-sur-raspberry-pi-2](https://www.raspberrypi-france.fr/comment-installer-openelec-sur-raspberry-pi-2/)
 

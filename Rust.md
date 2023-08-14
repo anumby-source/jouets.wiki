@@ -11,7 +11,7 @@ c'est actuellement le langage le plus populaire  [most-loved-dreaded-and-wanted]
 
 ![image](https://github.com/anumby-source/jouets/assets/90700891/5411a2e5-246c-4424-bd50-c232583cbf6b)
 
-
+J'ai testé avec une jeune étudiante un [programme-rust-sur-pico](https://github.com/anumby-source/raspberry-pico/wiki#programme-rust-sur-pico)
 
 # apprendre rust
 

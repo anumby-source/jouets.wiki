@@ -20,6 +20,13 @@ la théorie des cordes [théorie des cordes](https://fr.m.wikipedia.org/wiki/Th%
 
 ![image](https://github.com/anumby-source/jouets/assets/90700891/264701fb-cb6c-4a58-a001-f820d0f49942)
 
+pour faire de belles ogives
+
+![image](https://github.com/anumby-source/jouets/assets/90700891/5b4ba25c-29c8-4e4a-933c-6167dba8f43e)
+
+ou découper une tarte en 6 parts bien égales
+
+![image](https://github.com/anumby-source/jouets/assets/90700891/5845f7f3-f99e-4d06-af4d-c0997c1e6f44)
 
 # les intervalles au piano
 

@@ -20,13 +20,11 @@ Les contraintes
 
 ![image](https://github.com/anumby-source/jouets/assets/90700891/34cccddd-2d5e-4670-9865-e5922cbd09c0)
 
-
-assemblage de savoir faire  : voir plus loin l'Atelier maçonnerie mais aussi tous les ateliers que nous développons au Proto !
+Et un assemblage de savoir faire précieux : voir plus loin l'Atelier maçonnerie mais aussi tous les ateliers que nous développons au Proto !
 
 # FabLab du moyen age
 
 ![image](https://github.com/anumby-source/jouets/assets/90700891/4b0e865c-e954-49d1-b614-6c0a7e1c0e15)
-
 
 comment fabriquer un château avec peu de moyen ?  [Guédelon](https://www.guedelon.fr/fr)
 a trouvé la solution dans l'Atelier maçonnerie

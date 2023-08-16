@@ -2,6 +2,18 @@
 
 Je me suis amusé ! Petites récréations mathématiques avec les jeux
 
+# Architecture du Moyen Age
+
+Les architectes du Moyen Age ne disposaient pas de nos moyens de calculs puissants. Pourtant, ils réussissaient à construire les ogives, des châteaux et des cathédrales avec une vision système et un assemblage de savoir faire que nous cherchons à retrouver
+
+![image](https://github.com/anumby-source/jouets/assets/90700891/9485e56c-9b58-4a14-857d-3479a29913c5)
+
+L'analyse système
+
+![image](https://github.com/anumby-source/jouets/assets/90700891/a12a1304-88ad-4731-af9d-f2b61439418c)
+
+
+
 # FabLab du moyen age
 
 ![image](https://github.com/anumby-source/jouets/assets/90700891/4b0e865c-e954-49d1-b614-6c0a7e1c0e15)

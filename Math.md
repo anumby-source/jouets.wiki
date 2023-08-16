@@ -16,6 +16,11 @@ Les parties prenantes ( "stakeholder"  )
 
 ![image](https://github.com/anumby-source/jouets/assets/90700891/fb9d9376-048a-4514-8796-50261a260b8f)
 
+Les contraintes
+
+![image](https://github.com/anumby-source/jouets/assets/90700891/34cccddd-2d5e-4670-9865-e5922cbd09c0)
+
+
 assemblage de savoir faire  : voir plus loin l'Atelier maçonnerie mais aussi tous les ateliers que nous développons au Proto !
 
 # FabLab du moyen age

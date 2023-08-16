@@ -4,15 +4,19 @@ Je me suis amusé ! Petites récréations mathématiques avec les jeux
 
 # Architecture du Moyen Age
 
-Les architectes du Moyen Age ne disposaient pas de nos moyens de calculs puissants. Pourtant, ils réussissaient à construire les ogives, des châteaux et des cathédrales avec une vision système et un assemblage de savoir faire que nous cherchons à retrouver
+Les architectes du Moyen Age ne disposaient pas de nos moyens de calculs puissants. Pourtant, ils réussissaient à construire les ogives, des châteaux et des cathédrales avec une vision système et un assemblage de savoir faire que nous cherchons à retrouver 
 
 ![image](https://github.com/anumby-source/jouets/assets/90700891/9485e56c-9b58-4a14-857d-3479a29913c5)
 
-L'analyse système
+L'analyse système prend en compte l'ensemble des parties prenantes ( "stakeholder"  ) et des contraintes
 
 ![image](https://github.com/anumby-source/jouets/assets/90700891/a12a1304-88ad-4731-af9d-f2b61439418c)
 
+Les parties prenantes ( "stakeholder"  )
 
+![image](https://github.com/anumby-source/jouets/assets/90700891/fb9d9376-048a-4514-8796-50261a260b8f)
+
+assemblage de savoir faire  : voir plus loin l'Atelier maçonnerie mais aussi tous les ateliers que nous développons au Proto !
 
 # FabLab du moyen age
 

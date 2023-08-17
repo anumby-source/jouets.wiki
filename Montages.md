@@ -1,5 +1,14 @@
 8 dépôts github : [exemples-de-montages](https://github.com/arnaudrco/exemples/wiki) [festisol](https://github.com/arnaudUrco/festisol/wiki) [CROUS-micro-python](https://github.com/arnaudrco/CROUS-micro-python/wiki) [piano](https://github.com/arnaudrco/piano-pour-adulte-debutant/wiki) [visio](https://github.com/arnaudrco/visio/wiki) anumby [jouets](https://github.com/anumby-source/jouets/wiki) [developpement-voiture](https://github.com/anumby-source/developpement-voiture/wiki)  [raspberry-pico](https://github.com/anumby-source/raspberry-pico/wiki) Blog ateliers numériques [Repair Café d'Orsay](https://www.repaircafe-orsay.org/category/blog/) 
 
+# garder la mémoire de projets simples
+
+J'ai toujours cru qu'internet avait une mémoire éternelle des montages ; que les composants que je commandais étaient fiables ; que les tutos trouvés seraient la panacée. Ben non : au bout d'un temps très court, les bibliothèques étaient devenues obsoletes ou introuvables, mes composants ne répondaient pas , les tutos souvent compliqués inutilement et sans résultat tangible. 
+
+![image](https://github.com/anumby-source/jouets/assets/90700891/9915b482-56c8-4985-9e0b-093757cf9bf5)
+
+Garder la mémoire de projets simples pour les partager en association comme des bonnes graines que l'on échange !
+
+![image](https://github.com/anumby-source/jouets/assets/90700891/52f3bd5d-cbf1-445c-9838-55a7a35561ca)
 
 # Montages sans soudure
 

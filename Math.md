@@ -15,10 +15,9 @@ Ensuite, je pose des questions sous forme de requêtes
 
 ![image](https://github.com/anumby-source/jouets/assets/90700891/44b2a11a-b6d1-421f-9e01-0dba12e81274)
 
- 
-La programmation par contraintes sépare la partie modélisation à l'aide de satisfaction de contraintes et la partie résolution pour réduire la taille de l'espace des solutions à parcourir 
+La programmation par contraintes sépare la partie modélisation à l'aide de satisfaction de contraintes et la partie résolution pour réduire la taille de l'espace des solutions à parcourir. Pour aller plus : d'autres langages sont apparus depuis Prolog et les ingénieurs systèmes utilisent souvent UML  
 
-![image](https://github.com/anumby-source/jouets/assets/90700891/34cccddd-2d5e-4670-9865-e5922cbd09c0)
+![image](https://github.com/anumby-source/jouets/assets/90700891/b9f6f544-4299-4c7a-a759-2b0e0c151ff1)
 
 # Architecture du Moyen Age
 

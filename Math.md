@@ -26,7 +26,7 @@ L'analyse système prend en compte l'ensemble des parties prenantes ( "stakehold
 
 ![image](https://github.com/anumby-source/jouets/assets/90700891/bdaba5df-9f88-4f2e-bb62-b741c8173b57)
 
-C'est un jeu pour un groupe : J'identifie les parties prenantes, j'analyse, je planifie et j'engage des actions ; cela parait facile : essayez de faire une conception écologique d'un lave vaisselle !
+Cela parait facile mais essayez de faire une conception écologique d'un lave vaisselle ! C'est un jeu pour un groupe : j'identifie les parties prenantes, j'analyse, je planifie et j'engage des actions 
 
 # FabLab du moyen age
 

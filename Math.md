@@ -20,11 +20,11 @@ Les architectes du Moyen Age ne disposaient pas de nos moyens de calculs puissan
 
 L'analyse système prend en compte l'ensemble des parties prenantes ( "stakeholder"  ) et des contraintes
 
-![image](https://github.com/anumby-source/jouets/assets/90700891/a12a1304-88ad-4731-af9d-f2b61439418c)
+![image](https://github.com/anumby-source/jouets/assets/90700891/bdaba5df-9f88-4f2e-bb62-b741c8173b57)
 
-Les parties prenantes ( "stakeholder"  )
+C'est un jeu pour un groupe : J'identifie les parties prenantes, j'analyse, je planifie et j'engage des actions ; cela parait facile : essayee de faire une conception écologique d'un lave vaisselle !
 
-![image](https://github.com/anumby-source/jouets/assets/90700891/fb9d9376-048a-4514-8796-50261a260b8f)
+![image](https://github.com/anumby-source/jouets/assets/90700891/cb59eec6-6172-4533-bd70-6698ec1a2f95)
 
 Et un assemblage de savoir faire précieux : voir plus loin l'Atelier maçonnerie mais aussi tous les ateliers que nous développons au Proto !
 

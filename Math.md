@@ -4,10 +4,7 @@ Je me suis amusé ! Petites récréations mathématiques avec les jeux
 
 # programmer .. sans programme
 
-Amuser vous avec Prolog PROgrammation en LOGique est un langage de programmation logique [source](https://fr.m.wikipedia.org/wiki/Prolog)
-
-. J'ajoute les règles logiques attendues d'une solution et l'ajout ou la suppression de règles au cours du temps n'obligent pas à réexaminer toutes les autres ! Je pose mes définitions sous forme de prédicats
-
+Amuser vous avec Prolog PROgrammation en LOGique est un langage de programmation logique [source](https://fr.m.wikipedia.org/wiki/Prolog). J'ajoute les règles logiques attendues d'une solution et l'ajout ou la suppression de règles au cours du temps n'obligent pas à réexaminer toutes les autres ! Je pose mes définitions sous forme de prédicats
 
 ![image](https://github.com/anumby-source/jouets/assets/90700891/0fda201c-7fe0-4916-9424-da40c8454730)
 

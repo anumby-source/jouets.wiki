@@ -2,6 +2,16 @@
 
 Je me suis amusé ! Petites récréations mathématiques avec les jeux
 
+# programmer .. sans programme
+
+Amuser vous avec Prolog PROgrammation en LOGique est un langage de programmation logique. J'ajoute les règles logiques attendues d'une solution et l'ajout ou la suppression de règles au cours du temps n'obligent pas à réexaminer toutes les autres !
+
+![image](https://github.com/anumby-source/jouets/assets/90700891/0fda201c-7fe0-4916-9424-da40c8454730)
+ 
+La programmation par contraintes sépare la partie modélisation à l'aide de satisfaction de contraintes et la partie résolution pour réduire la taille de l'espace des solutions à parcourir 
+
+![image](https://github.com/anumby-source/jouets/assets/90700891/34cccddd-2d5e-4670-9865-e5922cbd09c0)
+
 # Architecture du Moyen Age
 
 Les architectes du Moyen Age ne disposaient pas de nos moyens de calculs puissants. Pourtant, ils réussissaient à construire les ogives, des châteaux et des cathédrales avec une vision système et un assemblage de savoir faire que nous cherchons à retrouver 
@@ -15,10 +25,6 @@ L'analyse système prend en compte l'ensemble des parties prenantes ( "stakehold
 Les parties prenantes ( "stakeholder"  )
 
 ![image](https://github.com/anumby-source/jouets/assets/90700891/fb9d9376-048a-4514-8796-50261a260b8f)
-
-Les contraintes
-
-![image](https://github.com/anumby-source/jouets/assets/90700891/34cccddd-2d5e-4670-9865-e5922cbd09c0)
 
 Et un assemblage de savoir faire précieux : voir plus loin l'Atelier maçonnerie mais aussi tous les ateliers que nous développons au Proto !
 

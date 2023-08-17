@@ -4,9 +4,17 @@ Je me suis amusé ! Petites récréations mathématiques avec les jeux
 
 # programmer .. sans programme
 
-Amuser vous avec Prolog PROgrammation en LOGique est un langage de programmation logique. J'ajoute les règles logiques attendues d'une solution et l'ajout ou la suppression de règles au cours du temps n'obligent pas à réexaminer toutes les autres !
+Amuser vous avec Prolog PROgrammation en LOGique est un langage de programmation logique [source](https://fr.m.wikipedia.org/wiki/Prolog)
+
+. J'ajoute les règles logiques attendues d'une solution et l'ajout ou la suppression de règles au cours du temps n'obligent pas à réexaminer toutes les autres ! Je pose mes définitions sous forme de prédicats
+
 
 ![image](https://github.com/anumby-source/jouets/assets/90700891/0fda201c-7fe0-4916-9424-da40c8454730)
+
+Ensuite, je pose des questions sous forme de requêtes
+
+![image](https://github.com/anumby-source/jouets/assets/90700891/44b2a11a-b6d1-421f-9e01-0dba12e81274)
+
  
 La programmation par contraintes sépare la partie modélisation à l'aide de satisfaction de contraintes et la partie résolution pour réduire la taille de l'espace des solutions à parcourir 
 

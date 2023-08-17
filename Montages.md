@@ -2,7 +2,7 @@
 
 # garder la mémoire de projets simples
 
-J'ai toujours cru qu'internet avait une mémoire éternelle des montages ; que les composants que je commandais étaient fiables ; que les tutos trouvés seraient la panacée. Ben non : au bout d'un temps très court, les bibliothèques étaient devenues obsoletes ou introuvables, mes composants ne répondaient pas , les tutos souvent compliqués inutilement et sans résultat tangible. 
+J'ai toujours cru qu'internet avait une mémoire éternelle des montages ; que les composants que je commandais étaient fiables ; que les tutos trouvés seraient la panacée. Ben non : au bout d'un temps très court, les bibliothèques étaient devenues obsoletes ou introuvables, mes composants ne répondaient pas , et j'ai trouvé trop de tutos compliqués inutilement ou des vidéos longues, avec des publicités, sans résultat tangible au bout. 
 
 ![image](https://github.com/anumby-source/jouets/assets/90700891/9915b482-56c8-4985-9e0b-093757cf9bf5)
 

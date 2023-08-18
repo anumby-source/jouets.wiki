@@ -22,7 +22,7 @@ Avec de beaux schémas du [magazine-education-jeunesse](https://www.ledauphine.c
 
 ![image](https://github.com/anumby-source/jouets/assets/90700891/8d05ded1-c98c-4ea5-b1f6-36de937ebf7e)
 
-Si j'ai un prisme je peux lui montrer le trajet de la lumière
+Si j'ai un prisme je peux lui montrer le trajet de la lumière : pratiquement droit pour le bleu, dévié pour le rouge
 
 ![image](https://github.com/anumby-source/jouets/assets/90700891/d2c4cfb5-12bb-4a75-bacf-f0c51effc89e)
 

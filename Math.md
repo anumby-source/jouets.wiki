@@ -23,6 +23,9 @@ Mais l'explication que je préfère est celle de science et vie junior avec les 
 
 ![image](https://github.com/anumby-source/jouets/assets/90700891/d2c4cfb5-12bb-4a75-bacf-f0c51effc89e)
 
+Et voilà, le bleu traverse plus facilement le ciel, et les couleurs chaudes comme les rouges sont plus déviées 
+
+![image](https://github.com/anumby-source/jouets/assets/90700891/531a5db5-8c80-4f1f-b352-a5d42568fe9d)
 
 
 # programmer .. sans programme

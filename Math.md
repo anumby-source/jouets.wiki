@@ -234,6 +234,11 @@ cette pièce couvre entièrement le plan, sans répétition [source](https://www
 ![image](https://github.com/anumby-source/jouets/assets/90700891/2ede1516-53a5-4281-873f-ffd7d0165c86)
 David Smith et al : tuile aperiodique
 
+Et voila, nous savons calculer la surface du pavé : 4/3 de l’hexagone inscrit 
+
+![image](https://github.com/anumby-source/jouets/assets/90700891/bfdb2420-d779-48bf-963b-30bdef3b293b)
+
+
 * [Logiciels-libres-PC](https://github.com/arnaudrco/exemples/wiki/Logiciels-libres-PC)
 * [afficheurs](https://github.com/arnaudrco/exemples/wiki/Les-afficheurs#%C3%A9cran-nokia-5110)
 * [Capteurs](https://github.com/arnaudrco/exemples/wiki/Capteurs)

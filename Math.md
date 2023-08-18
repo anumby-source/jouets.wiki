@@ -2,6 +2,28 @@
 
 Je me suis amusé ! Petites récréations mathématiques avec les jeux
 
+# pourquoi le ciel est bleu
+
+![image](https://github.com/anumby-source/jouets/assets/90700891/8e3ece24-9d82-43ab-95a7-1a1b120873e6)
+
+pourquoi le ciel est bleu demandent souvent les enfants ? Je peux faire une pirouette littéraire 
+
+![image](https://github.com/anumby-source/jouets/assets/90700891/f29b02cb-3bcf-486d-a1a4-d4d551090d14)
+
+Après je consulte l'oracle qui me parle de diffusion 
+
+![image](https://github.com/anumby-source/jouets/assets/90700891/db0fb0e7-ecb0-4411-b24b-870fc529c9a4)
+
+Avec de beaux schémas [image]https://www.ledauphine.com/magazine-education-jeunesse/2022/04/17/gabriel-pourquoi-le-ciel-est-bleu)
+
+![image](https://github.com/anumby-source/jouets/assets/90700891/8d05ded1-c98c-4ea5-b1f6-36de937ebf7e)
+
+
+Mais l'explication que je préfère est celle de science et vie junior avec les arcs en ciel !
+
+
+
+
 # programmer .. sans programme
 
 Amuser vous avec Prolog PROgrammation en LOGique [source](https://fr.m.wikipedia.org/wiki/Prolog). J'ajoute les règles logiques attendues d'une solution : l'ajout ou la suppression de règles au cours du temps n'obligent pas à réexaminer toutes les autres ! Je pose mes définitions sous forme de prédicats

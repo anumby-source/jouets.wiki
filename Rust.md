@@ -5,7 +5,7 @@
 Rust = rouille en français ! Un langage qui ne rouille pas 
 
 
-![image](https://github.com/anumby-source/jouets/assets/90700891/a2aea88b-6c43-4a24-b385-806dec60ef80Z
+![image](https://github.com/anumby-source/jouets/assets/90700891/a2aea88b-6c43-4a24-b385-806dec60ef80Z)
 
 c'est actuellement le langage le plus populaire  [most-loved-dreaded-and-wanted](https://insights.stackoverflow.com/survey/2016#technology-most-loved-dreaded-and-wanted)
 

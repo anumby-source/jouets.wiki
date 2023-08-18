@@ -26,7 +26,7 @@ Si j'ai un prisme je peux lui montrer le trajet de la lumière : pratiquement dr
 
 ![image](https://github.com/anumby-source/jouets/assets/90700891/d2c4cfb5-12bb-4a75-bacf-f0c51effc89e)
 
-Avec un simple voilage derriere un rideau, cela marche aussi ! [source](http://res-nlp.univ-lemans.fr/NLP_C_M09_G01/co/Contenu_029.html)
+Avec un simple réseau constitué par les fils de coton d'un voilage de rideau derriere une fenêtre, cela marche aussi ! [source](http://res-nlp.univ-lemans.fr/NLP_C_M09_G01/co/Contenu_029.html)
 
 ![image](https://github.com/anumby-source/jouets/assets/90700891/0d4639bf-f92e-43af-b3fb-4f3f28463de3)
 

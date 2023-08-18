@@ -21,6 +21,7 @@ Avec de beaux schémas [image]https://www.ledauphine.com/magazine-education-jeun
 
 Mais l'explication que je préfère est celle de science et vie junior avec les arcs en ciel !
 
+![image](https://github.com/anumby-source/jouets/assets/90700891/d2c4cfb5-12bb-4a75-bacf-f0c51effc89e)
 
 
 

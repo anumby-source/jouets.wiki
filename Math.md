@@ -26,13 +26,18 @@ Si j'ai un prisme je peux lui montrer le trajet de la lumière : pratiquement dr
 
 ![image](https://github.com/anumby-source/jouets/assets/90700891/d2c4cfb5-12bb-4a75-bacf-f0c51effc89e)
 
-Avec un simple voilage derriere un rideau, cela marche aussi !
+Avec un simple voilage derriere un rideau, cela marche aussi ! [source](http://res-nlp.univ-lemans.fr/NLP_C_M09_G01/co/Contenu_029.html)
 
 ![image](https://github.com/anumby-source/jouets/assets/90700891/0d4639bf-f92e-43af-b3fb-4f3f28463de3)
 
 Mais l'explication que je préfère est celle de science et vie junior avec les arcs en ciel !Et voilà, le bleu traverse plus facilement le ciel, et les couleurs chaudes comme les rouges sont plus déviées 
 
 ![image](https://github.com/anumby-source/jouets/assets/90700891/531a5db5-8c80-4f1f-b352-a5d42568fe9d)
+
+Après, je peux faire de grands réseaux pour le laser du CEA ou de LLNL pour concentrer la lumière 
+
+![image](https://github.com/anumby-source/jouets/assets/90700891/3fca8f92-9ac9-4c51-94a4-308c4fa7fe1c)
+
 
 
 # programmer .. sans programme

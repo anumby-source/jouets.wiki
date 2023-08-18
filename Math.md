@@ -39,7 +39,7 @@ Mais l'explication que je préfère est celle de science et vie junior avec les 
 
 Amuser vous avec Prolog PROgrammation en LOGique [source](https://fr.m.wikipedia.org/wiki/Prolog). J'ajoute les règles logiques attendues d'une solution : l'ajout ou la suppression de règles au cours du temps n'obligent pas à réexaminer toutes les autres ! Je pose mes définitions sous forme de prédicats
 
-![image](https://github.com/anumby-source/jouets/assets/90700891/0fda201c-7fe0-4916-9424-da40c8454730)
+![image](https://github.com/anumby-source/jouets/assets/90700891/b048bcc8-b990-48f6-8341-e823446f9756)
 
 Ensuite, je pose des questions sous forme de requêtes
 

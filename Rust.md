@@ -65,7 +65,7 @@ En cliquant sur RUN deux fenêtres apparaissent : le programme et son exécution
 
 ![image](https://github.com/anumby-source/jouets/assets/90700891/34574c8c-5a61-4bb4-9249-e2ea90a34d21)
 
-sur le site https://www.repaircafe-orsay.org/reprise-des-activites-dete/
+Lire sur le  [site](https://www.repaircafe-orsay.org/reprise-des-activites-dete/)
 
 * [Math](https://github.com/anumby-source/jouets/wiki/Math#musique)
 * [piano-pour-adulte-debutant](https://github.com/arnaudrco/piano-pour-adulte-debutant/wiki)

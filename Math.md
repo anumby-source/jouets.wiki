@@ -10,7 +10,11 @@ pourquoi le ciel est bleu demandent souvent les enfants ? Je peux faire une piro
 
 ![image](https://github.com/anumby-source/jouets/assets/90700891/f29b02cb-3bcf-486d-a1a4-d4d551090d14)
 
-Après je consulte l'oracle qui me parle de diffusion 
+Ou écouter un spécialiste des couleurs [Michel Pastoureau](https://www.radiofrance.fr/franceculture/podcasts/serie-michel-pastoureau-l-homme-arc-en-ciel)
+
+![image](https://github.com/anumby-source/jouets/assets/90700891/181ec314-52cf-4ebc-b2c7-5d63cc5bb8bf)
+
+Si je consulte l'oracle google qui me parle de diffusion 
 
 ![image](https://github.com/anumby-source/jouets/assets/90700891/db0fb0e7-ecb0-4411-b24b-870fc529c9a4)
 

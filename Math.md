@@ -18,10 +18,9 @@ Si je consulte l'oracle google qui me parle de diffusion
 
 ![image](https://github.com/anumby-source/jouets/assets/90700891/db0fb0e7-ecb0-4411-b24b-870fc529c9a4)
 
-Avec de beaux schémas [image]https://www.ledauphine.com/magazine-education-jeunesse/2022/04/17/gabriel-pourquoi-le-ciel-est-bleu)
+Avec de beaux schémas du [magazine-education-jeunesse](https://www.ledauphine.com/magazine-education-jeunesse/2022/04/17/gabriel-pourquoi-le-ciel-est-bleu)
 
 ![image](https://github.com/anumby-source/jouets/assets/90700891/8d05ded1-c98c-4ea5-b1f6-36de937ebf7e)
-
 
 Mais l'explication que je préfère est celle de science et vie junior avec les arcs en ciel !
 

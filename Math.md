@@ -87,7 +87,7 @@ pour faire de belles ogives
 
 ![image](https://github.com/anumby-source/jouets/assets/90700891/5b4ba25c-29c8-4e4a-933c-6167dba8f43e)
 
-ou découper une tarte en 6 parts bien égales
+ou découper une tarte en 5 parts bien égales
 
 ![image](https://github.com/anumby-source/jouets/assets/90700891/5845f7f3-f99e-4d06-af4d-c0997c1e6f44)
 

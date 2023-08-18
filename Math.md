@@ -22,11 +22,15 @@ Avec de beaux schémas du [magazine-education-jeunesse](https://www.ledauphine.c
 
 ![image](https://github.com/anumby-source/jouets/assets/90700891/8d05ded1-c98c-4ea5-b1f6-36de937ebf7e)
 
-Mais l'explication que je préfère est celle de science et vie junior avec les arcs en ciel !
+Si j'ai un prisme 
 
 ![image](https://github.com/anumby-source/jouets/assets/90700891/d2c4cfb5-12bb-4a75-bacf-f0c51effc89e)
 
-Et voilà, le bleu traverse plus facilement le ciel, et les couleurs chaudes comme les rouges sont plus déviées 
+Avec un simple voilage derriere un rideau, cela marche aussi !
+
+![image](https://github.com/anumby-source/jouets/assets/90700891/0d4639bf-f92e-43af-b3fb-4f3f28463de3)
+
+Mais l'explication que je préfère est celle de science et vie junior avec les arcs en ciel !Et voilà, le bleu traverse plus facilement le ciel, et les couleurs chaudes comme les rouges sont plus déviées 
 
 ![image](https://github.com/anumby-source/jouets/assets/90700891/531a5db5-8c80-4f1f-b352-a5d42568fe9d)
 

@@ -138,7 +138,7 @@ Je représente les logarithmes sur une règle ou je vais écraser mes notes les 
 
 ![image](https://github.com/anumby-source/jouets/assets/90700891/b9ca241f-7f69-4cd8-8a9b-b6bd98afbaa6)
 
-ce n'est pas facile d'expliquer avec ce graphique : je vais prendre un [marteau](https://github.com/arnaudrco/piano-pour-adulte-debutant/wiki/Changer-de-tonalit%C3%A)
+ce n'est pas facile d'expliquer avec ce graphique : je vais prendre un [marteau](https://github.com/arnaudrco/piano-pour-adulte-debutant/wiki/Changer-de-tonalit%C3%A9)
 
 ![image](https://github.com/anumby-source/jouets/assets/90700891/343b20e8-5739-4910-af52-ae0f7a5ac773)
 

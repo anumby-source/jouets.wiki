@@ -178,7 +178,7 @@ Ce n'est pas facile d'expliquer le piano à un jeune enfant ; amusez vous à met
 
 ![image](https://github.com/anumby-source/jouets/assets/90700891/4bcbfdae-bddc-4dea-b391-9d1671017014)
 
-Amusez vous à jouer le Boléro de Ravel avec le programme [sonic-pi](https://framalibre.org/content/sonic-pi)
+Amusez vous à jouer le Boléro de Ravel avec le programme [sonic-pi](https://github.com/anumby-source/jouets/wiki/Musique#logiciel-sonic-pi)
 
 ![image](https://github.com/anumby-source/jouets/assets/90700891/a5c95e54-cf3b-4607-b67e-fe29086c98fe)
 
@@ -255,6 +255,7 @@ Et voila, nous savons calculer la surface du pavé : 4/3 de l’hexagone inscrit
 
 
 piano :
+1. [logiciel-sonic-pi]https://github.com/anumby-source/jouets/wiki/Musique#logiciel-sonic-pi)
 1. [les-intervalles-au-piano](https://github.com/anumby-source/jouets/wiki/Math#les-intervalles-au-piano)
 1. [Jouer en comptant ses doigts](https://github.com/arnaudrco/piano-pour-adulte-debutant/wiki/Jouer-en-comptant-ses-doigts)
 1. [Faire tomber les armures](https://github.com/arnaudrco/piano-pour-adulte-debutant/wiki/Faire-tomber-les-armures#Armures)

@@ -209,6 +209,15 @@ Pour faire un arpège pour le Boléro
        end
      end
 
+Et voici la base
+
+    live_loop :habanera do
+      use_synth :fm
+      use_transpose -12
+      play (ring :d, :r, :r, :a, :f5, :r, :a, :r).tick
+      sleep 0.25
+    end
+
 # Hamilton
 
 J'utilise les travaux du mathématicien irlandais Hamilton pour réaliser un  [accéléromètre](https://github.com/arnaudrco/exemples/wiki/Capteurs#acc%C3%A9l%C3%A9rom%C3%A8tres) et faire voler mon drone

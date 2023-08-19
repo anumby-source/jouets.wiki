@@ -6,6 +6,11 @@
 
 ![image](https://github.com/anumby-source/jouets/assets/90700891/1e976e19-b07b-45be-bbe4-02a98ad64bb0)
 
+Sous Linux, flatpack n'installe pas toujours la prise jack pour l'audio, prendre la version : 
+
+![image](https://github.com/anumby-source/jouets/assets/90700891/e540d775-eead-4621-a87d-23ecb59582fc)
+
+
 
 1. [les-intervalles-au-piano](https://github.com/anumby-source/jouets/wiki/Math#les-intervalles-au-piano)
 1. [Trouver la bonne partition](#Partition)

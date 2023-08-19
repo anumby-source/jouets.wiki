@@ -215,8 +215,6 @@ Et voici la base
       sleep 0.25
     end
 
-Le Boléro de Ravel mis en équation par Claude Gueganno [ici](https://github.com/anumby-source/jouets/blob/main/demo/sonic-pi-gueganno.txt)
-
 # Hamilton
 
 J'utilise les travaux du mathématicien irlandais Hamilton pour réaliser un  [accéléromètre](https://github.com/arnaudrco/exemples/wiki/Capteurs#acc%C3%A9l%C3%A9rom%C3%A8tres) et faire voler mon drone

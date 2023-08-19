@@ -4,6 +4,16 @@
 
 # Logiciel Sonic Pi
 
+Sonic Pi est décrit [ici](https://sonic-pi.net/)
+
+![image](https://github.com/anumby-source/jouets/assets/90700891/b49c3a3c-823d-4635-914c-b561513bc799)
+
+Essayez les programmes déjà préparés
+
+![image](https://github.com/anumby-source/jouets/assets/90700891/6970c10a-62b7-4d88-b40c-8c2ac2f2b137)
+
+Pour le lancer sous Linux 
+
 ![image](https://github.com/anumby-source/jouets/assets/90700891/1e976e19-b07b-45be-bbe4-02a98ad64bb0)
 
 Sous Linux, flatpack n'installe pas toujours la prise jack pour l'audio, prendre la version : 

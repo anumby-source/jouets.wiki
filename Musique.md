@@ -12,6 +12,11 @@ Essayez les programmes déjà préparés
 
 ![image](https://github.com/anumby-source/jouets/assets/90700891/6970c10a-62b7-4d88-b40c-8c2ac2f2b137)
 
+    loop do
+      sample :perc_bell, rate: (rrand 0.125, 1.5)
+      sleep rrand(0, 2)
+    end
+
 Pour le lancer sous Linux 
 
 ![image](https://github.com/anumby-source/jouets/assets/90700891/1e976e19-b07b-45be-bbe4-02a98ad64bb0)

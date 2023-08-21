@@ -206,7 +206,9 @@ Pour faire un arpège pour le Boléro
        end
      end
 
-Et voici la base
+Code arpège disponibles [ici](https://github.com/anumby-source/jouets/blob/main/Gu%C3%A9ganno.txt)
+
+Et voici la base du Bolero
 
     live_loop :habanera do
       use_synth :fm
@@ -226,7 +228,6 @@ J'utilise les travaux du mathématicien irlandais Hamilton pour réaliser un  [a
 ![image](https://github.com/anumby-source/jouets/assets/90700891/7265b2c8-4d22-4dc0-b6aa-c3cc20897b2f)
 
 "En novembre 2022, Dave Smith, féru de puzzles et de géométrie, découvre par hasard un polygone à 13 côtés qui semble révéler une propriété intéressante… Il faudra attendre quelques semaines supplémentaires et faire appel à trois mathématiciens (Joseph Myers, Craig Kaplan, et Chaim Goodman-Strauss) pour démontrer formellement que cette tuile permet, à elle seule, de constituer un pavage apériodique du plan. L’occasion rêvée pour évoquer cette avancée majeure, mais aussi revenir en images sur quelques pavages – ou dérivés – réalisés avec Grasshopper".[source](https://form2fab.com/pavages-tuile-aperiodique-et-grasshopper/)
-
 
 ## Pavage régulier
 

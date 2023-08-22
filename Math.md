@@ -42,6 +42,8 @@ Ou donner des couleurs aux ailes de papillon. L'optique c'est amusant !
 
 ![image](https://github.com/anumby-source/jouets/assets/90700891/c26033b0-28c4-4fbd-a1a9-191b3c45bfa5)
 
+[source](https://www.enseignementsup-recherche.gouv.fr/ressources-pedagogiques/notice/view/Kezako-Couleur-papillon#fiche-technique)
+
 # programmer .. sans programme
 
 Amuser vous avec Prolog PROgrammation en LOGique [source](https://fr.m.wikipedia.org/wiki/Prolog). J'ajoute les règles logiques attendues d'une solution : l'ajout ou la suppression de règles au cours du temps n'obligent pas à réexaminer toutes les autres ! Je pose mes définitions sous forme de prédicats

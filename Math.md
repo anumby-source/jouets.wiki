@@ -38,7 +38,7 @@ Après, je peux faire de grands réseaux pour le laser du CEA ou de LLNL pour co
 
 ![image](https://github.com/anumby-source/jouets/assets/90700891/3fca8f92-9ac9-4c51-94a4-308c4fa7fe1c)
 
-Ou donner des couleurs aux ailes de papillon. L'optique c'est amusant !
+Ou donner des couleurs aux ailes de papillon : les fils verticaux du voilage de rideau ou les nervures des ailes forment un réseau qui joue avec la lumière. L'optique c'est amusant !
 
 ![image](https://github.com/anumby-source/jouets/assets/90700891/c26033b0-28c4-4fbd-a1a9-191b3c45bfa5)
 

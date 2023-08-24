@@ -27,43 +27,53 @@ J'ai trouvé plein d'exemples
 
 ![image](https://github.com/anumby-source/jouets/assets/90700891/65fe2a29-7152-4747-bcb2-ee20a46a4917)
 
-Marc a donné des références [Rust By Example](https://doc.rust-lang.org/rust-by-example/hello.html) et nous avons commencé ; Marc regrette de ne pas avoir de gestion des pointeurs, mais rust a une très bonne bibliothèque comme le langage C++ et il est complètement multiplateforme
-
+Marc a donné des références [Rust By Example](https://doc.rust-lang.org/rust-by-example/hello.html) et nous avons commencé ; Rust a une très bonne bibliothèque standard comme le langage C++ et il est complètement multiplateforme.
+En revanche contrairement au C++ où les pointeurs nu sont d'usage courant (bien que de moins en moins avec les `shared_ptr` et `unique_ptr`, en Rust bien que disponible il ne sont utilisé que dans des cas extrèmement spécifique (portage d'un bibliothèque C, noyeau de système d'exploitation, ...), et d'un usage moins simple qu'en C++. En revanche la notion de pointeur intelligent existe également avec les `Box<T>`
+L'usage des pointeurs nu se fait dans des blocs `unsafe` qui désactivent un certain nombre de verification faites par le compilateur
 
 https://doc.rust-lang.org/rust-by-example/
-
-     fn main() {
-         // Statements here are executed when the compiled binary is called.
-
-         // Print text to the console.
-         println!("Hello World!");
-     }
-
+```rs
+fn main() {
+    // Statements here are executed when the compiled binary is called.
+    // Print text to the console.
+    println!("Hello World!");
+}
+```
  Marc a été plus loin avec ce code ! Il n'y a pas d'age pour venir au Repair café et je suis un contre exemple de retraité actif 
+```rs
+fn test(age: usize) -> bool {
+	age > 64
+}
 
-     fn test(age: usize) -> bool {
-	     age > 64
-     }
+fn main() {
+	let age = 32usize;
 
-     fn main() {
-	     let age = 32usize;
-
-	     if test(age) {
-		     println!("Retraité");
-	     } else if age < 24 {
-		     println!("Étudiant");
-	     } else {
-		println!("Actif");
-	     }
-
-	     let age = "Test";
-     }
-
+	if test(age) {
+        println!("Retraité");
+	} else if age < 24 {
+        println!("Étudiant");
+    } else {
+        println!("Actif");
+    }
+}
+```
 Sur le navigateur je tape https://play.rust-lang.org/?version=stable&mode=debug&edition=2021
 
 En cliquant sur RUN deux fenêtres apparaissent : le programme et son exécution. 32 ans = actif !
 
 ![image](https://github.com/anumby-source/jouets/assets/90700891/34574c8c-5a61-4bb4-9249-e2ea90a34d21)
+
+## Références pour le rust
+ - [The Rust Programming Language](https://doc.rust-lang.org/book/#the-rust-programming-language) des informations très complète sur le rust
+ - [Rust By Example](https://doc.rust-lang.org/rust-by-example/) un autre style d'introduction, fait en montrant de nombreux exemples de code
+ - [The Embedded Rust Book](https://docs.rust-embedded.org/book/index.html) rust pour les systèmes embarqués
+ - [docs.rs](docs.rs) contient la documentation sur beaucoup de bibliothèques de Rust
+ - [crates.io](crates.io) contient des informations sur beaucoup de bibliothèques Rust
+
+## Exeples de projets en rust
+ - [jeurs](https://github.com/M-Marc-git/jeuxrs) une collection de vieux jeux simples (pong)
+ - [bevy](https://bevyengine.org/) un moteur de jeu écrit en rust
+ - [redoxos](https://www.redox-os.org/) un système d'exploitation type unix écrit en rust
 
 Lire sur le  [site](https://www.repaircafe-orsay.org/reprise-des-activites-dete/)
 

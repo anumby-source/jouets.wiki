@@ -142,7 +142,7 @@ Je représente les logarithmes sur une règle ou je vais écraser mes notes les 
 
 ![image](https://github.com/anumby-source/jouets/assets/90700891/b9ca241f-7f69-4cd8-8a9b-b6bd98afbaa6)
 
-ce n'est pas facile d'expliquer avec ce graphique : je vais prendre un [marteau](https://github.com/arnaudrco/piano-pour-adulte-debutant/wiki/Changer-de-tonalit%C3%A9)
+ce n'est pas facile d'expliquer avec ce graphique : je vais prendre un [marteau](https://github.com/arnaudrco/piano-pour-adulte-debutant/wiki/Changer-de-tonalit%C3%A9)de
 
 ![image](https://github.com/anumby-source/jouets/assets/90700891/343b20e8-5739-4910-af52-ae0f7a5ac773)
 
@@ -255,17 +255,15 @@ Et voila, nous savons calculer la surface du pavé : 4/3 de l’hexagone inscrit
 
 ![image](https://github.com/anumby-source/jouets/assets/90700891/61747440-e051-40fb-a1b3-9478ad3bff18)
 
-"Dans une salle fermée aménagée de petites tables basses, sont disposés tout un assortiment d’objets ludiques et de jeux mathématiques à pratiquer individuellement ou de manière collective. Guidé par un médiateur, le visiteur en posture de chercheur, sera mis à contribution dans différentes situations de recherche : explorations, interrogations, analyses, hypothèses, preuves scientifiques seront au programme de ces récréations autour des maths" au [palais de la découverte](https://www.palais-decouverte.fr/fr/explorer-nos-contenus/les-classiques-du-palais/recreations-mathematiques)
+Je préfère y aller que regarder les vidéos ; cela donne une idée de jeux en groupe : "Dans une salle fermée aménagée de petites tables basses, sont disposés tout un assortiment d’objets ludiques et de jeux mathématiques à pratiquer individuellement ou de manière collective. Guidé par un médiateur, le visiteur en posture de chercheur, sera mis à contribution dans différentes situations de recherche : explorations, interrogations, analyses, hypothèses, preuves scientifiques seront au programme de ces récréations autour des maths" au [palais de la découverte](https://www.palais-decouverte.fr/fr/explorer-nos-contenus/les-classiques-du-palais/recreations-mathematiques)
 
 ## carrés magiques
 
 ![image](https://github.com/anumby-source/jouets/assets/90700891/850297fb-6e7b-4cdb-9f7c-0aab159a2bfd)
 
-[source](https://fr.wikipedia.org/wiki/Math%C3%A9matiques_r%C3%A9cr%C3%A9atives)
+liens sur wikipédia [source](https://fr.wikipedia.org/wiki/Math%C3%A9matiques_r%C3%A9cr%C3%A9atives)
 
-liens sur wikipédia
 
-![image](https://github.com/anumby-source/jouets/assets/90700891/075c0bb7-49d0-4260-9340-3ee914c23605)
 
 
 * [Logiciels-libres-PC](https://github.com/arnaudrco/exemples/wiki/Logiciels-libres-PC)
@@ -292,7 +290,7 @@ piano :
 1. [La gamme pentatonique](https://github.com/arnaudrco/piano-pour-adulte-debutant/wiki/La-gamme-pentatonique)
 1. [Les accords](https://github.com/arnaudrco/piano-pour-adulte-debutant/wiki/les-accords)
 1. [Changer de tonalité](https://github.com/arnaudrco/piano-pour-adulte-debutant/wiki/Changer-de-tonalit%C3%A9)
-1. [Majeur et mineur](https://github.com/arnaudrco/piano-pour-adulte-debutant/wiki/Majeur-et-mineur)
+1. [Majeur et mineur](https://github.comde/arnaudrco/piano-pour-adulte-debutant/wiki/Majeur-et-mineur)
 1. [Lire les notes](https://github.com/arnaudrco/piano-pour-adulte-debutant/wiki/Lire-les-notes)
 1. [Triolet](https://github.com/arnaudrco/piano-pour-adulte-debutant/wiki/Triolet)
 1. [Tables pour connaître la note pour commencer](https://github.com/arnaudrco/piano-pour-adulte-debutant/wiki/tables)

@@ -42,15 +42,15 @@ fn main() {
  Marc a été plus loin avec ce code ! Il n'y a pas d'age pour venir au Repair café et je suis un contre exemple de retraité actif 
 ```rs
 fn test(age: usize) -> bool {
-	age > 64
+    age > 64
 }
 
 fn main() {
-	let age = 32usize;
+    let age = 32usize;
 
-	if test(age) {
+    if test(age) {
         println!("Retraité");
-	} else if age < 24 {
+    } else if age < 24 {
         println!("Étudiant");
     } else {
         println!("Actif");

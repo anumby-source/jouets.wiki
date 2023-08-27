@@ -83,7 +83,7 @@ ils utilisent des cordes pour diviser et des compas pour multiplier les longueur
 
 ![image](https://github.com/anumby-source/jouets/assets/90700891/a6652db2-b917-4228-9f0a-f028b471a93f)
 
-la théorie des cordes [théorie des cordes](https://fr.m.wikipedia.org/wiki/Th%C3%A9orie_des_cordes) pour voir aussi en tout petit
+la théorie des cordes [théorie des cordes](https://fr.m.wikipedia.org/https://www.palais-decouverte.fr/fr/explorer-nos-contenus/les-classiques-du-palais/recreations-mathematiqueswiki/Th%C3%A9orie_des_cordes) pour voir aussi en tout petit
 
 ![image](https://github.com/anumby-source/jouets/assets/90700891/264701fb-cb6c-4a58-a001-f820d0f49942)
 
@@ -142,7 +142,7 @@ Je représente les logarithmes sur une règle ou je vais écraser mes notes les 
 
 ![image](https://github.com/anumby-source/jouets/assets/90700891/b9ca241f-7f69-4cd8-8a9b-b6bd98afbaa6)
 
-ce n'est pas facile d'expliquer avec ce graphique : je vais prendre un [marteau](https://github.com/arnaudrco/piano-pour-adulte-debutant/wiki/Changer-de-tonalit%C3%A9)
+ce n'est pas facile d'expliquer avec ce graphique : je vais prendre un [marteau](https://github.com/arnaudrco/piano-pour-adulte-debutant/wiki/Changer-de-tonalit%C3%A9)de
 
 ![image](https://github.com/anumby-source/jouets/assets/90700891/343b20e8-5739-4910-af52-ae0f7a5ac773)
 
@@ -249,6 +249,22 @@ Et voila, nous savons calculer la surface du pavé : 4/3 de l’hexagone inscrit
 
 ![image](https://github.com/anumby-source/jouets/assets/90700891/bfdb2420-d779-48bf-963b-30bdef3b293b)
 
+# références
+
+## Allez au Palais de la découverte
+
+![image](https://github.com/anumby-source/jouets/assets/90700891/61747440-e051-40fb-a1b3-9478ad3bff18)
+
+Je préfère y aller que regarder les vidéos ; cela donne une idée de jeux en groupe : "Dans une salle fermée aménagée de petites tables basses, sont disposés tout un assortiment d’objets ludiques et de jeux mathématiques à pratiquer individuellement ou de manière collective. Guidé par un médiateur, le visiteur en posture de chercheur, sera mis à contribution dans différentes situations de recherche : explorations, interrogations, analyses, hypothèses, preuves scientifiques seront au programme de ces récréations autour des maths" au [palais de la découverte](https://www.palais-decouverte.fr/fr/explorer-nos-contenus/les-classiques-du-palais/recreations-mathematiques)
+
+## carrés magiques
+
+![image](https://github.com/anumby-source/jouets/assets/90700891/850297fb-6e7b-4cdb-9f7c-0aab159a2bfd)
+
+liens sur wikipédia [source](https://fr.wikipedia.org/wiki/Math%C3%A9matiques_r%C3%A9cr%C3%A9atives)
+
+
+
 
 * [Logiciels-libres-PC](https://github.com/arnaudrco/exemples/wiki/Logiciels-libres-PC)
 * [afficheurs](https://github.com/arnaudrco/exemples/wiki/Les-afficheurs#%C3%A9cran-nokia-5110)
@@ -274,7 +290,7 @@ piano :
 1. [La gamme pentatonique](https://github.com/arnaudrco/piano-pour-adulte-debutant/wiki/La-gamme-pentatonique)
 1. [Les accords](https://github.com/arnaudrco/piano-pour-adulte-debutant/wiki/les-accords)
 1. [Changer de tonalité](https://github.com/arnaudrco/piano-pour-adulte-debutant/wiki/Changer-de-tonalit%C3%A9)
-1. [Majeur et mineur](https://github.com/arnaudrco/piano-pour-adulte-debutant/wiki/Majeur-et-mineur)
+1. [Majeur et mineur](https://github.comde/arnaudrco/piano-pour-adulte-debutant/wiki/Majeur-et-mineur)
 1. [Lire les notes](https://github.com/arnaudrco/piano-pour-adulte-debutant/wiki/Lire-les-notes)
 1. [Triolet](https://github.com/arnaudrco/piano-pour-adulte-debutant/wiki/Triolet)
 1. [Tables pour connaître la note pour commencer](https://github.com/arnaudrco/piano-pour-adulte-debutant/wiki/tables)

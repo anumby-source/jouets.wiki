@@ -2,6 +2,15 @@
 
 J'ai longtemps hésité à faire une page Pi : il y a tellement de tutos qui existent sur internet ; les Pi sont chers par rapport aux Pico mais il existe des anciens Pi souvent donnés ou jetés ; un jour, le jeune Clément m'a demandé : que peut on faire avec un Pi ?
 
+# les derniers Pi
+
+les derniers Pi ne sont pas donnés ! La version la plus puissante est avec un format carte de crédit (cm4)
+
+![image](https://github.com/anumby-source/jouets/assets/90700891/076aa55d-5b0c-4649-bf98-a55c0ab889e8)
+
+
+
+
 # raspberry Pi ou [raspberry-pico](https://github.com/anumby-source/raspberry-pico/wiki) ?
 
 Le débat a passionné l'anumby : fallait il commencer par un Pi ou un Pico ? D'abord, il faut comprendre ce que c'est un [raspberry-pico](https://github.com/anumby-source/raspberry-pico/wiki). Le pico est très orienté micro controlleur pour une multitude de composants avec des kits très riches

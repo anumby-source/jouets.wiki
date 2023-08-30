@@ -4,6 +4,11 @@ J'ai longtemps hésité à faire une page Pi : il y a tellement de tutos qui exi
 
 # les derniers Pi
 
+La promesse du Raspberry Pi est de réaliser un petit PC sous Linux à moindre coût
+
+![image](https://github.com/anumby-source/jouets/assets/90700891/9a84f50c-2793-4e63-9e1c-7e7edd13965e)
+
+
 les derniers Pi ne sont pas donnés ! La version la plus puissante est avec un format carte de crédit (cm4)
 
 ![image](https://github.com/anumby-source/jouets/assets/90700891/076aa55d-5b0c-4649-bf98-a55c0ab889e8)

@@ -8,12 +8,15 @@ les derniers Pi ne sont pas donnés ! La version la plus puissante est avec un f
 
 ![image](https://github.com/anumby-source/jouets/assets/90700891/076aa55d-5b0c-4649-bf98-a55c0ab889e8)
 
-il existe des cartes dites équivalentes" comme les BT1 que j'appelle les clones
+il existe des cartes dites "équivalentes" comme les BT1 
 
 ![image](https://github.com/anumby-source/jouets/assets/90700891/d0f5382c-2ccb-4acd-9870-9578fdae99a0)
 
+Les orange Pi, Banana Pi, etc ne sont pas complètement compatibles mais peuvent faire une serveur [domotique](https://github.com/arnaudrco/exemples/wiki/Connaitre-sa-consommation#serveur-domoticz)
 
+![image](https://github.com/anumby-source/jouets/assets/90700891/9120c01b-d2bc-4037-ac30-fddd36c1f46c)
 
+La pénurie de composants coûte cher ; j'ai une préférence pour le raspberry Pico plus petit, frugal en énergie et économe !
 
 # raspberry Pi ou [raspberry-pico](https://github.com/anumby-source/raspberry-pico/wiki) ?
 

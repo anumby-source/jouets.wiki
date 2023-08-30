@@ -8,6 +8,10 @@ les derniers Pi ne sont pas donnés ! La version la plus puissante est avec un f
 
 ![image](https://github.com/anumby-source/jouets/assets/90700891/076aa55d-5b0c-4649-bf98-a55c0ab889e8)
 
+il existe des cartes dites équivalentes" comme les BT1 que j'appelle les clones
+
+![image](https://github.com/anumby-source/jouets/assets/90700891/d0f5382c-2ccb-4acd-9870-9578fdae99a0)
+
 
 
 

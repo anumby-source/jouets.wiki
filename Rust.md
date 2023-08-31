@@ -70,8 +70,11 @@ En cliquant sur RUN deux fenêtres apparaissent : le programme et son exécution
  - [docs.rs](docs.rs) contient la documentation sur beaucoup de bibliothèques de Rust
  - [crates.io](crates.io) contient des informations sur beaucoup de bibliothèques Rust
 
-## Exeples de projets en rust
+## Exemples de projets en rust
  - [jeurs](https://github.com/M-Marc-git/jeuxrs) une collection de vieux jeux simples (pong)
+
+![image](https://github.com/anumby-source/jouets/assets/90700891/793c662d-7a1d-4703-9a77-1ceb27988d72)
+
  - [bevy](https://bevyengine.org/) un moteur de jeu écrit en rust
  - [redoxos](https://www.redox-os.org/) un système d'exploitation type unix écrit en rust
 

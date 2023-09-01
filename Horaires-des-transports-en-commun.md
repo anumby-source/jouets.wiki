@@ -1,6 +1,6 @@
 8 dépôts github : [exemples-de-montages](https://github.com/arnaudrco/exemples/wiki) [festisol](https://github.com/arnaudUrco/festisol/wiki) [CROUS-micro-python](https://github.com/arnaudrco/CROUS-micro-python/wiki) [piano](https://github.com/arnaudrco/piano-pour-adulte-debutant/wiki) [visio](https://github.com/arnaudrco/visio/wiki) anumby [jouets](https://github.com/anumby-source/jouets/wiki) [developpement-voiture](https://github.com/anumby-source/developpement-voiture/wiki)  [raspberry-pico](https://github.com/anumby-source/raspberry-pico/wiki) Blog ateliers numériques [Repair Café d'Orsay](https://www.repaircafe-orsay.org/category/blog/) 
 
-comment obtenir l'affichage des transports en commun à distance ?
+comment obtenir l'affichage des transports en commun à distance ? j'ai encore raté mon RER : navigo, transilien, scnf connect, les noms changent et les sites ne sont pas à jour ; le projet est de reprendre directement les données brutes et de les afficher sur un petit écran avec un [Afficheur papier électronique](https://github.com/arnaudrco/exemples/wiki/Afficheur-papier-%C3%A9lectronique)
 
 # affichage des données en gare
 

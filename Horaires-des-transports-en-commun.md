@@ -44,6 +44,9 @@ Exemple de requête pour récupérer les horaires des prochains métros de la li
 
 ![image](https://github.com/anumby-source/jouets/assets/90700891/0f141235-26b4-4ab5-a7af-af018843794a)
 
+Pierre Grimaud est bloqué ; pour nanoratp.org : idem ; pour l'instant, les données sont encore en mode expérimental ou inaccessibles ; merci de passer le message à ratp pour qu'ils ouvrent leurs données 
+
+https://data.ratp.fr/api/v1/console/datasets/1.0/search/
 
 1. [Afficheur papier électronique](https://github.com/arnaudrco/exemples/wiki/Afficheur-papier-%C3%A9lectronique)
 1. [Capteurs](https://github.com/arnaudrco/exemples/wiki/Capteurs)

@@ -2,6 +2,8 @@
 
 comment obtenir l'affichage des transports en commun à distance ? j'ai encore raté mon RER : navigo, transilien, scnf connect, les noms changent et les sites ne sont pas à jour ; le projet est de reprendre directement les données brutes et de les afficher sur un petit écran avec un [Afficheur papier électronique](https://github.com/arnaudrco/exemples/wiki/Afficheur-papier-%C3%A9lectronique)
 
+![image](https://github.com/anumby-source/jouets/assets/90700891/6109d9ec-e3ec-44a6-ab62-8599114527a7)
+
 # affichage des données en gare
 
 En rentrant monrer.fr

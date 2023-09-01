@@ -10,7 +10,7 @@ En rentrant monrer.fr
 
 # projets ancients
 
-avant c'était possible ; 
+avant c'était possible ; https://x0r.fr/blog/32
 
 ![image](https://github.com/anumby-source/jouets/assets/90700891/ac92b81e-e787-447c-8818-8178da17f7d8)
 

@@ -36,6 +36,10 @@ Un API marche pour avoir les informations ( indépendante )
 
 ![image](https://github.com/anumby-source/jouets/assets/90700891/432c712d-0d00-4cd1-a525-eee57d23c1eb)
 
+    GET https://api-ratp.pierre-grimaud.fr/v4/schedules/metros/8/daumesnil/R
+
+![image](https://github.com/anumby-source/jouets/assets/90700891/0f141235-26b4-4ab5-a7af-af018843794a)
+
 
 1. [Afficheur papier électronique](https://github.com/arnaudrco/exemples/wiki/Afficheur-papier-%C3%A9lectronique)
 1. [Capteurs](https://github.com/arnaudrco/exemples/wiki/Capteurs)

@@ -32,7 +32,7 @@ la publication des données en open data est obligatoire
 
 # API
 
-Un API marche pour avoir les informations ( indépendante )
+Un API qui marchait pour avoir les informations ( indépendante de RATP )
 
     https://api-ratp.pierre-grimaud.fr/v4/
 

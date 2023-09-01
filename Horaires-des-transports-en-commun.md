@@ -36,6 +36,8 @@ Un API marche pour avoir les informations ( indépendante )
 
 ![image](https://github.com/anumby-source/jouets/assets/90700891/432c712d-0d00-4cd1-a525-eee57d23c1eb)
 
+Exemple de requête pour récupérer les horaires des prochains métros de la ligne 8 en direction de Balard à la station Daumesnil :
+
     GET https://api-ratp.pierre-grimaud.fr/v4/schedules/metros/8/daumesnil/R
 
 ![image](https://github.com/anumby-source/jouets/assets/90700891/0f141235-26b4-4ab5-a7af-af018843794a)

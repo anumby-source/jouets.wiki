@@ -28,6 +28,15 @@ la publication des données en open data est obligatoire
 
 ![image](https://github.com/anumby-source/jouets/assets/90700891/19ca7b25-fff4-46e3-8fc7-e8e66f059cfc)
 
+# API
+
+Un API marche pour avoir les informations ( indépendante )
+
+    https://api-ratp.pierre-grimaud.fr/v4/
+
+![image](https://github.com/anumby-source/jouets/assets/90700891/432c712d-0d00-4cd1-a525-eee57d23c1eb)
+
+
 1. [Afficheur papier électronique](https://github.com/arnaudrco/exemples/wiki/Afficheur-papier-%C3%A9lectronique)
 1. [Capteurs](https://github.com/arnaudrco/exemples/wiki/Capteurs)
 1. [Afficheurs](https://github.com/arnaudrco/exemples/wiki/Les-afficheurs)

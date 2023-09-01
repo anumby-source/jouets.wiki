@@ -12,6 +12,8 @@ En rentrant monrer.fr
 
 avant c'était possible ; https://x0r.fr/blog/32
 
+http://blog.lequellec.xyz/prochain-train-esp8266-ssd1306-api-ratp
+
 ![image](https://github.com/anumby-source/jouets/assets/90700891/ac92b81e-e787-447c-8818-8178da17f7d8)
 
 # données open data

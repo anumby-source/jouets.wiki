@@ -12,7 +12,7 @@ En rentrant
 
 ![image](https://github.com/anumby-source/jouets/assets/90700891/535970e0-3dca-407e-ba7a-0bc8d81bd977)
 
-# projets ancients
+# projets anciens
 
 avant c'était possible ; https://x0r.fr/blog/32
 

@@ -2,11 +2,22 @@
 
 comment obtenir l'affichage des transports en commun à distance ?
 
+# affichage des données en gare
+
+En rentrant monrer.fr
+
 ![image](https://github.com/anumby-source/jouets/assets/90700891/535970e0-3dca-407e-ba7a-0bc8d81bd977)
 
-c'était possible 
+# projets ancients
+
+avant c'était possible ; 
 
 ![image](https://github.com/anumby-source/jouets/assets/90700891/ac92b81e-e787-447c-8818-8178da17f7d8)
 
+# données open data
+
+https://nanoratp.org/
+
+la publication des données en open data est obligatoire 
 
 ![image](https://github.com/anumby-source/jouets/assets/90700891/19ca7b25-fff4-46e3-8fc7-e8e66f059cfc)

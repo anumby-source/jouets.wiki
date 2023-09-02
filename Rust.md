@@ -2,8 +2,7 @@
 
 # un langage moderne et robuste
 
-Rust = rouille en français ! Un langage qui ne rouille pas 
-
+Rust = rouille en français ! Un langage robuste, "rustique", qui ne rouille pas 
 
 ![image](https://github.com/anumby-source/jouets/assets/90700891/a2aea88b-6c43-4a24-b385-806dec60ef80Z)
 

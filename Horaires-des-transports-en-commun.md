@@ -4,6 +4,15 @@ comment obtenir l'affichage des transports en commun à distance ? j'ai encore r
 
 ![image](https://github.com/anumby-source/jouets/assets/90700891/6109d9ec-e3ec-44a6-ab62-8599114527a7)
 
+# les données NAVIGO
+
+NAVIGO change souvent ; iledefrance-mobilites pour créer un point d'entrée [ile-de-france-mobilites](https://prim.iledefrance-mobilites.fr/fr/donnees-dynamiques/idfm-ivtr-requete_unitaire?type=k)
+
+La documentation 
+
+![image](https://github.com/anumby-source/jouets/assets/90700891/ffb4f011-0bea-46c9-9149-1e75ac02388b)
+
+
 # affichage des données en gare
 
 En rentrant 

@@ -2,6 +2,10 @@
 
 ![image](https://github.com/arnaudrco/visio/assets/90700891/6c3d7d96-5ff9-4ac5-911c-82b24738ee91)
 
+# table 2D avec laser de puissance
+
+![image](https://github.com/anumby-source/jouets/assets/90700891/1488a7b0-d473-4779-866c-fb925b13e98a)
+
 
 laser de 405nm
 

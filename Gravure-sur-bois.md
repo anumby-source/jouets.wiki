@@ -2,6 +2,11 @@
 
 ![image](https://github.com/arnaudrco/visio/assets/90700891/6c3d7d96-5ff9-4ac5-911c-82b24738ee91)
 
+# mini graveur commercial
+
+![image](https://github.com/anumby-source/jouets/assets/90700891/7015e790-c6db-4f03-bc68-bacfc512d9a1)
+
+
 # table 2D avec laser de puissance
 
 ![image](https://github.com/anumby-source/jouets/assets/90700891/1488a7b0-d473-4779-866c-fb925b13e98a)

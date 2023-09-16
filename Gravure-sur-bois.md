@@ -12,6 +12,10 @@ Voici le graveur en action
 
 https://github.com/anumby-source/jouets/assets/90700891/e01109bf-428f-4c0d-b787-b3528644f191
 
+Le logiciel est ancien, pas très ergonomique, marche sur windows uniquement
+
+![image](https://github.com/anumby-source/jouets/assets/90700891/f9852488-a16e-4c52-be6e-d291ca8e7ceb)
+
 Je crée des images qui sont transférées au graveur ; avec un peu d'imagination, on peut même voir une photo gravée sur un morceau de bois
 
 ![image](https://github.com/anumby-source/jouets/assets/90700891/7015e790-c6db-4f03-bc68-bacfc512d9a1)

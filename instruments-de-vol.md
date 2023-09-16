@@ -4,7 +4,7 @@
 
 # liseuse GPS
 
-Gilles : Une liseuse Kobo détournée de son activité lecture au coin du feu. On aime bien l'écran réflectif -plus il y a de soleil et mieux on voit- opposé aux écrans habituels qu'on lit très mal en plein soleil, et les pilotes d'aviation légère, ultra légère ou libre volent beaucoup en plein soleil. Les intéressés peuvent me contacter sur ce sujet. Depuis 2015 j'en ai construit plusieurs, qui se promènent encore dans les airs.
+Gilles : Une liseuse Kobo détournée de son activité lecture au coin du feu. On aime bien l'écran réflectif -plus il y a de soleil et mieux on voit- opposé aux écrans habituels qu'on lit très mal en plein soleil, et les pilotes d'aviation légère, ultra légère ou libre volent beaucoup en plein soleil. Les intéressés peuvent me contacter sur ce sujet gilles.eude@free.fr . Depuis 2015 j'en ai construit plusieurs, qui se promènent encore dans les airs.
 
 ![image](https://github.com/anumby-source/jouets/assets/90700891/eab82941-8ba1-4518-a26c-837b57ebb06a)
 

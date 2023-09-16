@@ -24,17 +24,17 @@ j'ai dessiné des lettres pour faire des dés à 6 faces pour écrire MAXENCE
 
 # table 2D avec laser de puissance
 
+Les petites machines à graver ne marchent pas sur des grandes surfaces ; je suis passé aux tables 2D pour déplacer une tête laser plus puissante 
+
 ![image](https://github.com/anumby-source/jouets/assets/90700891/1488a7b0-d473-4779-866c-fb925b13e98a)
 
 Pour les habitués des imprimantes 3D, il faut [decouvrir-laser-grbl](https://benmaker.fr/2022/04/12/decouvrir-laser-grbl/)
 
 ![image](https://github.com/anumby-source/jouets/assets/90700891/5433e723-c139-4cff-bd8f-8a1234d07e42)
 
+La commande se fait par un arduino avec le logiciel GRBL qui active un laser de 405nm
 
-
-laser de 405nm
-
-vue du transistor pour commander le laser de puissance
+vue du transistor au centre du domino pour commander le laser de puissance
 
 ![image](https://github.com/anumby-source/jouets/assets/90700891/d666b7ae-3b1b-4f6d-8287-145e96922b3d)
 

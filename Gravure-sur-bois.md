@@ -26,6 +26,11 @@ j'ai dessiné des lettres pour faire des dés à 6 faces pour écrire MAXENCE
 
 ![image](https://github.com/anumby-source/jouets/assets/90700891/1488a7b0-d473-4779-866c-fb925b13e98a)
 
+Pour les habitués des imprimantes 3D, il faut [decouvrir-laser-grbl](https://benmaker.fr/2022/04/12/decouvrir-laser-grbl/)
+
+![image](https://github.com/anumby-source/jouets/assets/90700891/5433e723-c139-4cff-bd8f-8a1234d07e42)
+
+
 
 laser de 405nm
 

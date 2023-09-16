@@ -4,8 +4,19 @@
 
 # mini graveur commercial
 
+Les logiciels de gravure sur bois sont souvent propriétaires  ; ils deviennent vite obsolètes ; j'ai commencé avec un kit commercial qui peut même graver sur un grain de riz
+
+![image](https://github.com/anumby-source/jouets/assets/90700891/d6c8daaa-67a7-43d1-b974-0af3f3517275)
+
+Voici le graveur en action 
+
+https://github.com/anumby-source/jouets/assets/90700891/e01109bf-428f-4c0d-b787-b3528644f191
+
+Je crée des images qui sont transférées au graveur ; avec un peu d'imagination, on peut même voir une photo gravée sur un morceau de bois
+
 ![image](https://github.com/anumby-source/jouets/assets/90700891/7015e790-c6db-4f03-bc68-bacfc512d9a1)
 
+j'ai dessiné des lettres pour faire des dés à 6 faces pour écrire MAXENCE
 
 # table 2D avec laser de puissance
 

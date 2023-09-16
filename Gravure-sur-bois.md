@@ -38,6 +38,9 @@ vue du transistor au centre du domino pour commander le laser de puissance
 
 ![image](https://github.com/anumby-source/jouets/assets/90700891/d666b7ae-3b1b-4f6d-8287-145e96922b3d)
 
+# Gravure laser avec un lecteur cd
+
+Projet réalisé par Gilles D.
 
 1. [Atelier-Batterie](https://github.com/arnaudrco/exemples/wiki/Atelier-Batterie)
 1. [Fresque](https://github.com/arnaudrco/visio/wiki/Fresque)

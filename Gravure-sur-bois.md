@@ -42,6 +42,10 @@ vue du transistor au centre du domino pour commander le laser de puissance
 
 Projet réalisé par Gilles D.
 
+![image](https://github.com/anumby-source/jouets/assets/90700891/9c9b84ee-8369-4d3e-9dac-5ae09a3d6224)
+
+Une ancienne mécanique de lecteur CD sert pour déplacer la pièce à graver devant le laser
+
 1. [Atelier-Batterie](https://github.com/arnaudrco/exemples/wiki/Atelier-Batterie)
 1. [Fresque](https://github.com/arnaudrco/visio/wiki/Fresque)
 1. [Développements](https://github.com/arnaudrco/visio/wiki/D%C3%A9veloppements)

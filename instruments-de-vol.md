@@ -2,6 +2,11 @@
 
 ![image](https://github.com/arnaudrco/visio/assets/90700891/6c3d7d96-5ff9-4ac5-911c-82b24738ee91)
 
+Recycler une liseuse pour créer un instrument de vol ? L'idée ne m'était pas venue et je pensais qu'il fallait tout acheter. Nous avons des passionnés de vol. Nouvelle page ouverte  
+
+![image](https://github.com/anumby-source/jouets/assets/90700891/2807bd2b-41d4-445f-9c7e-6060e71a0b53)
+
+
 # liseuse GPS
 
 Gilles : Une liseuse Kobo détournée de son activité lecture au coin du feu. On aime bien l'écran réflectif -plus il y a de soleil et mieux on voit- opposé aux écrans habituels qu'on lit très mal en plein soleil, et les pilotes d'aviation légère, ultra légère ou libre volent beaucoup en plein soleil. Les intéressés peuvent me contacter sur ce sujet gilles.eude@free.fr . Depuis 2015 j'en ai construit plusieurs, qui se promènent encore dans les airs.

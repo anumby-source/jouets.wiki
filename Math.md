@@ -160,7 +160,7 @@ Maintenant,  en découpant en 12 parts égales un octave, j'ai les fréquences d
 
 # la règle à calcul 
 
-Les logarithmes sont bien pratiques pour expliquer la gamme tempérée. Encore plus fort : le peux faire des additions ou des soustractions avec 2 règles droites en les déplaçant comme ici 30 - 3
+Les logarithmes sont bien pratiques pour expliquer la gamme tempérée. Encore plus fort : je peux faire des additions ou des soustractions avec 2 règles droites en les déplaçant comme ici 30 - 3
 
 ![image](https://github.com/anumby-source/jouets/assets/90700891/a14fa22a-c703-43a4-a91c-e9c15a23dd2f)
 

@@ -4,7 +4,7 @@ Je me suis amusé ! Petites récréations mathématiques avec les jeux
 
 # Logo pour faire avancer une tortue
 
-J'ai commencé à refaire un programme avec geotortue https://rpibor.marelle.org/2023/04/24/geotortue/
+J'ai commencé à refaire un programme avec [geotortue](https://rpibor.marelle.org/2023/04/24/geotortue/)
 
 ![image](https://github.com/arnaudrco/exemples/assets/90700891/14276fe1-423d-4580-b090-5119a1cc6c71)
 

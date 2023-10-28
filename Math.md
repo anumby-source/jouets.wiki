@@ -16,7 +16,7 @@ Le langage Logo est très pratique pour faire avancer une tortue
 
 geotortue https://rpibor.marelle.org/2023/04/24/geotortue/
 
-https://arduino103.blogspot.com/2019/01/python-turtle-faire-du-logo-mais-avec.html
+sous python https://arduino103.blogspot.com/2019/01/python-turtle-faire-du-logo-mais-avec.html
 
 voiture tortue avec une télécommande IR https://github.com/arnaudrco/exemples/wiki/T%C3%A9l%C3%A9commande-Grave-Digger
 

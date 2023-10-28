@@ -2,7 +2,9 @@
 
 Je me suis amusé ! Petites récréations mathématiques avec les jeux
 
-# Logo pour faire avancer une tortue
+# Une télécommande pour faire avancer une tortue
+
+Pas facile de programmer pour les petits ; avec une télécommande et un vieux jouet je peux faire avancer une tortue
 
 J'ai commencé à refaire un programme avec [geotortue](https://rpibor.marelle.org/2023/04/24/geotortue/)
 

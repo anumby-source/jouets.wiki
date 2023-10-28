@@ -2,6 +2,25 @@
 
 Je me suis amusé ! Petites récréations mathématiques avec les jeux
 
+# Logo pour faire avancer une tortue
+
+J'ai commencé à refaire un programme avec geotortue https://rpibor.marelle.org/2023/04/24/geotortue/
+
+![image](https://github.com/arnaudrco/exemples/assets/90700891/14276fe1-423d-4580-b090-5119a1cc6c71)
+
+Le langage Logo est très pratique pour faire avancer une tortue
+
+![image](https://github.com/anumby-source/jouets/assets/90700891/468c680c-1316-47f0-a406-9fb6185dc3a8)
+
+## références
+
+geotortue https://rpibor.marelle.org/2023/04/24/geotortue/
+
+https://arduino103.blogspot.com/2019/01/python-turtle-faire-du-logo-mais-avec.html
+
+voiture tortue avec une télécommande IR https://github.com/arnaudrco/exemples/wiki/T%C3%A9l%C3%A9commande-Grave-Digger
+
+
 # pourquoi le ciel est bleu
 
 ![image](https://github.com/anumby-source/jouets/assets/90700891/8e3ece24-9d82-43ab-95a7-1a1b120873e6)

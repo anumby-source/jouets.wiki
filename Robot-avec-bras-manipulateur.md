@@ -4,9 +4,9 @@ Pas facile de jouer sans bras pour un robot ; des kits existent : j'ai pris une 
 
 ![image](https://github.com/arnaudrco/exemples/assets/90700891/8c54a6a2-9f2b-480c-9134-44602e8f0a64)
 
-1. [Robots](https://github.com/arnaudrco/visio/wiki/Robots)
-* [ Jouets pour petits et grands](https://github.com/anumby-source/jouets/wiki)
-* [ Jouets pour petits](https://github.com/arnaudrco/exemples/wiki/Jouets-%C3%A0-construire-pour-tout-petit)
-* [ Jouets arduino](https://github.com/arnaudrco/exemples/wiki/Jeux-anciens)
-* [ Réparation de jouets](https://github.com/arnaudrco/festisol/wiki/Reparation-de-jouets)
+* [Robots](https://github.com/arnaudrco/visio/wiki/Robots)
+* [Jouets pour petits et grands](https://github.com/anumby-source/jouets/wiki)
+* [Jouets pour petits](https://github.com/arnaudrco/exemples/wiki/Jouets-%C3%A0-construire-pour-tout-petit)
+* [Jouets arduino](https://github.com/arnaudrco/exemples/wiki/Jeux-anciens)
+* [Réparation de jouets](https://github.com/arnaudrco/festisol/wiki/Reparation-de-jouets)
 1. [Proto 204](https://github.com/arnaudrco/exemples/wiki/Proto-204)

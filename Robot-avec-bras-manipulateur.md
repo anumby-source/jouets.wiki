@@ -16,10 +16,10 @@ right_button  = 3; // B servo_rotation
 
 Les 4 servos sont reliés aux broches
 
-int servo_bras = 9; 
-int servo_bras2 = 10; 
-int servo_rotation = 12; 
-int servo_pince = 13; 
+ servo_bras = 9; 
+ servo_bras2 = 10; 
+ servo_rotation = 12; 
+ servo_pince = 13; 
 
 
 Code [ICI](https://github.com/anumby-source/jouets/blob/main/robot-bras/robot-bras.ino)

@@ -21,17 +21,17 @@ Pour commander les 4 servos; le joystick commande les 2 bras articulés
 ![image](https://github.com/anumby-source/jouets/assets/90700891/e1426c87-9bfe-464e-8f0d-8e162db4289f)
 
 
-up_button     = 2; //  A servo pour la pince
-down_button   = 4; //  C  servo_pince
-left_button   = 5; // D servo pour la rotation
-right_button  = 3; // B servo_rotation
+* up_button     = 2; //  A servo pour la pince
+* down_button   = 4; //  C  servo_pince
+* left_button   = 5; // D servo pour la rotation
+* right_button  = 3; // B servo_rotation
 
 Les 4 servos sont reliés aux broches
 
- servo_bras = 9; 
- servo_bras2 = 10; 
- servo_rotation = 12; 
- servo_pince = 13; 
+*  servo_bras = 9; 
+*  servo_bras2 = 10; 
+*  servo_rotation = 12; 
+*  servo_pince = 13; 
 
 
 Code [ICI](https://github.com/anumby-source/jouets/blob/main/robot-bras/robot-bras.ino)

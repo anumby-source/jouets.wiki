@@ -3,6 +3,9 @@
 
 Francis a construit un vélo générateur électrique dernière génération, et Clément nous a pété plus de 400 w! Perso j'avais du mal à arriver à 200 w.
 
+![image](https://github.com/anumby-source/jouets/assets/90700891/af919698-a276-4f15-b6de-e07551378a38)
+
+Vue du générateur
 
 ![image](https://github.com/anumby-source/jouets/assets/90700891/8de04533-759d-41da-8083-5c6448b96ec6)
 

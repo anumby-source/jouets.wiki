@@ -19,7 +19,8 @@ Vue du générateur
 
 Source https://wiki.lowtechlab.org : Vélo pour produire de l'électricité afin de recharger des appareils du quotidien, comme les smartphones et les tablettes. Le projet a vocation à évoluer pour intégrer du stockage d’énergie sur batterie. Le projet a été réalisé par les éco-délégués du Low-tech ISM (Low-tech lycée Institution Saint-Malo la Providence) en partenariat avec le Low-tech Lab Brest, Explore, Elemen'terre Project et Milwaukee.
 
-## 
+
+## Home trainer transformé
 
 Le cyclopower de Cyril 
 
@@ -28,7 +29,7 @@ Le cyclopower de Cyril
 
 http://cyclopowerv2.blogspot.com/
 
-## Le Vélo d'appartement transformé
+## Vélo d'appartement transformé
 
 Le Vélo d'appartement transformé en générateur électrique
 

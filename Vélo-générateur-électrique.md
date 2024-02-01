@@ -22,12 +22,11 @@ Source https://wiki.lowtechlab.org : Vélo pour produire de l'électricité afin
 
 ## Home trainer transformé
 
-Le cyclopower de Cyril 
+![image](https://github.com/anumby-source/jouets/assets/90700891/809adca9-8ead-4944-8537-a72890691dd7)
+
+Le cyclopower de Cyril source http://cyclopowerv2.blogspot.com/
 
 ![image](https://github.com/anumby-source/jouets/assets/90700891/01437098-fb79-4dfa-88c6-b71284c2819b)
-
-
-http://cyclopowerv2.blogspot.com/
 
 ## Vélo d'appartement transformé
 

@@ -22,5 +22,33 @@ https://hackaday.com/2023/12/08/diy-walkie-talkie-with-esp32-and-esp-now/
 
 ![image](https://github.com/anumby-source/jouets/assets/90700891/08e82cc3-7941-40a7-87b6-0f0cb2464556)
 
-Elektor
+Le "PPT" push to talk dans Elektor https://www.elektormagazine.com/articles/diy-walkie-talkie-based-on-esp-now
 
+![image](https://github.com/anumby-source/jouets/assets/90700891/13f2f20e-08dc-44f1-bd83-bfb9d3b35741)
+
+Pages connexes
+
+1. [robot-a-deux-roues-motorisé](https://github.com/arnaudrco/exemples/wiki/robot-%C3%A0-deux-roues-motoris%C3%A9es#odom%C3%A9trie###)
+1. [récréations mathématiques](https://github.com/anumby-source/jouets/wiki/Math)
+1. [télécommande-IR](https://github.com/arnaudrco/exemples/wiki/T%C3%A9l%C3%A9commande-IR)
+1. [jouets](https://github.com/anumby-source/jouets/wiki)
+1. [Jouets à réparer](https://github.com/arnaudrco/exemples/wiki/Jouets-%C3%A0-r%C3%A9parer)
+1. [Animations-2024](https://github.com/arnaudrco/visio/wiki/Animations-2024)
+1. [Animations-2023](https://github.com/arnaudrco/visio/wiki/Animations-2023)
+1. [Animations-2022](https://github.com/arnaudrco/visio/wiki/Animations-2022)
+1. [Animations-2021](https://github.com/arnaudrco/visio/wiki/Animations-2021)
+1. [Développements](https://github.com/arnaudrco/visio/wiki/D%C3%A9veloppements)
+1. [Status de l'association](https://github.com/arnaudrco/visio/blob/main/Statuts%20RCO%20TMP.pdf)
+1. [Organigramme](https://github.com/arnaudrco/visio/wiki/Organigramme)
+1. [Tiers Lieu 2020](https://github.com/arnaudrco/visio/wiki/Tiers-Lieu)
+1. [Zéro déchet 2021](https://github.com/arnaudrco/visio/wiki/D%C3%A9fi-Z%C3%A9ro-D%C3%A9chet)
+1. [Visio OTOMAT 2021-2022](https://github.com/arnaudrco/visio/wiki/Visio)
+1. [Low-Tech 2023](https://github.com/arnaudrco/visio/wiki/Low-Tech)
+1. [Transmission-des-savoirs](https://github.com/arnaudrco/visio/wiki/Transmission-des-savoirs)
+1. [Repair Café à Gometz le Chatel](https://github.com/arnaudrco/visio/wiki/REPAIR-CAFE-%C3%A0-GOMETZ-LE-CHATEL)
+1. [Olympiade et appels à projets](https://github.com/arnaudrco/visio/wiki/OLYMPIADE)
+*   [Video](https://github.com/arnaudrco/visio/wiki/Video)
+*  [Mode-d'emploi-pour-ajouter-des-animations](https://github.com/arnaudrco/visio/wiki/Mode-d'emploi-pour-ajouter-des-animations)
+*  [Mode-d'emploi-pour-ajouter-des-articles](https://github.com/arnaudrco/visio/wiki/Mode-d'emploi-pour-ajouter-des-articles)
+
+Pour aller plus loin sur les ateliers https://github.com/arnaudrco/exemples/wiki/Proto-204

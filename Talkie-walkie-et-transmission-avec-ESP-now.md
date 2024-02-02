@@ -8,7 +8,16 @@ Pour des transmissions d'information à des distances de l'ordre de 500 m, le pr
 
 Des exemples de Talkie walkie et de transmission pour des capteurs avec ESP now sont un peu complexes ; j'ai commencé à explorer sur des exemples simples
 
+
+
 # références
+
+## échanges de données
+
+https://tingene.com/blog/index.php?page41
+
+![image](https://github.com/anumby-source/jouets/assets/90700891/2d6e252e-0e55-46a5-875e-018154e79d67)
+
 
 ## Protocole nrf24l01
 

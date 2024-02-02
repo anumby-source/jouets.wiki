@@ -18,7 +18,9 @@ Distance correcte
 
 ![image](https://github.com/anumby-source/jouets/assets/90700891/9390290f-b59b-4e76-b534-1e4276eaaf78)
 
-
+1. [Générateur-électrique-vélo](https://github.com/anumby-source/jouets/wiki/V%C3%A9lo-g%C3%A9n%C3%A9rateur-%C3%A9lectrique)
+1. [Réparation-vélo](https://github.com/arnaudrco/exemples/wiki/V%C3%A9lo)
+1. [Avertisseur-pour-vélo](https://github.com/anumby-source/jouets/wiki/Avertisseur-pour-v%C3%A9lo)
 1. [Proto 204](https://github.com/arnaudrco/exemples/wiki/Proto-204)
 1. [Jeux informatiques anciens](https://github.com/arnaudrco/exemples/wiki/Jeux-anciens)
 1. [ludothèque](https://github.com/arnaudrco/exemples/wiki/Ludoth%C3%A8que)

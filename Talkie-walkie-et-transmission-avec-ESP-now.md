@@ -18,6 +18,10 @@ https://tingene.com/blog/index.php?page41
 
 ![image](https://github.com/anumby-source/jouets/assets/90700891/2d6e252e-0e55-46a5-875e-018154e79d67)
 
+Chaque esp fournit une information de capteur 
+
+![image](https://github.com/anumby-source/jouets/assets/90700891/fbed5b1c-542b-4671-bb11-061af0ce2488)
+
 
 ## Protocole nrf24l01
 

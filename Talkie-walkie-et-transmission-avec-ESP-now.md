@@ -2,7 +2,19 @@
 
 Talkie walkie et transmission avec ESP now
 
+Pour des transmissions d'information à des distances de l'ordre de 500 m, le protocole ESP-NOW combine les avantages du Wi-Fi et du Bluetooth. il n’a besoin ni de routeur, ni de passerelle, ni de cloud.
+
+![image](https://github.com/anumby-source/jouets/assets/90700891/441b5e59-b295-489f-b4a5-dcd4629fcb69)
+
+Des exemples de Talkie walkie et de transmission pour des capteurs avec ESP now sont un peu complexes ; j'ai commencé à explorer sur des exemples simples
+
 # références
+
+## Protocole nrf24l01
+
+![image](https://github.com/anumby-source/jouets/assets/90700891/2fc657d4-aab1-41a4-8a32-9422038755df)
+
+## Protocole ESP Now
 
 https://github.com/atomic14/esp32-walkie-talkie
 
@@ -12,4 +24,3 @@ https://hackaday.com/2023/12/08/diy-walkie-talkie-with-esp32-and-esp-now/
 
 Elektor
 
-![image](https://github.com/anumby-source/jouets/assets/90700891/441b5e59-b295-489f-b4a5-dcd4629fcb69)

@@ -15,12 +15,16 @@ Vue du générateur
 
 # références
 
+## vélo low tech
+
 ![image](https://github.com/anumby-source/jouets/assets/90700891/9c9482e7-c2ec-45a0-bfe8-842400352eab)
 
 Source https://wiki.lowtechlab.org : Vélo pour produire de l'électricité afin de recharger des appareils du quotidien, comme les smartphones et les tablettes. Le projet a vocation à évoluer pour intégrer du stockage d’énergie sur batterie. Le projet a été réalisé par les éco-délégués du Low-tech ISM (Low-tech lycée Institution Saint-Malo la Providence) en partenariat avec le Low-tech Lab Brest, Explore, Elemen'terre Project et Milwaukee.
 
+## Les 2 "cyclopower"
 
-## Home trainer transformé
+
+### Home trainer transformé
 
 ![image](https://github.com/anumby-source/jouets/assets/90700891/809adca9-8ead-4944-8537-a72890691dd7)
 
@@ -28,7 +32,7 @@ Le cyclopower de Cyril source http://cyclopowerv2.blogspot.com/
 
 ![image](https://github.com/anumby-source/jouets/assets/90700891/01437098-fb79-4dfa-88c6-b71284c2819b)
 
-## Vélo d'appartement transformé
+### Vélo d'appartement transformé
 
 Le Vélo d'appartement transformé en générateur électrique
 

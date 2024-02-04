@@ -37,9 +37,11 @@ https://turboflip.de/esp-now-multiplayer/
 
 ## Protocole nrf24l01
 
+Le circuit est maintenant ancien ; moins facile pour créer des réseaux ; nrf24l01 est très pratique pour faire de la communication point à point à distance supérieure au simple wifi
+
 ![image](https://github.com/anumby-source/jouets/assets/90700891/2fc657d4-aab1-41a4-8a32-9422038755df)
 
-## Protocole ESP Now
+## Utilisation ESP Now
 
 https://github.com/atomic14/esp32-walkie-talkie
 

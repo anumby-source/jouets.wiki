@@ -12,13 +12,17 @@ Des exemples de Talkie walkie et de transmission pour des capteurs avec ESP now 
 
 
 
-Lors de la première utilisation, le recepteur me donne son adresse (MAC) 
+Lors de la première utilisation, le récepteur me donne son adresse (MAC) 
+
 https://github.com/anumby-source/jouets/blob/main/espnow-recepteur/espnow-recepteur.ino
 
-![image](https://github.com/anumby-source/jouets/assets/90700891/d809e9b0-d9bb-4a78-b232-6ad49e776a0d)
+![image](https://github.com/anumby-source/jouets/assets/90700891/3052ea5d-8929-43bf-8271-a3304ea51d74)
 
-Je recopie l'adresse https://github.com/anumby-source/jouets/blob/main/espnow-emetteur/espnow-emetteur.ino
+Je recopie l'adresse dans le code émetteur
 
+https://github.com/anumby-source/jouets/blob/main/espnow-emetteur/espnow-emetteur.ino
+
+Les 2 esp communiquent 
 
 ![image](https://github.com/anumby-source/jouets/assets/90700891/d4b0ac3c-d14c-41e2-91b9-010e7b772c58)
 

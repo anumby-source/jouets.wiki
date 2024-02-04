@@ -6,11 +6,22 @@ Pour des transmissions d'information à des distances de l'ordre de 500 m, le pr
 
 ![image](https://github.com/anumby-source/jouets/assets/90700891/441b5e59-b295-489f-b4a5-dcd4629fcb69)
 
-Des exemples de Talkie walkie et de transmission pour des capteurs avec ESP now sont un peu complexes ; j'ai commencé à explorer sur des exemples simples
+Des exemples de Talkie walkie et de transmission pour des capteurs avec ESP now sont un peu complexes ; j'ai commencé à explorer sur des exemples simples en utilisant la bibliothèque espnow 
 
+![image](https://github.com/anumby-source/jouets/assets/90700891/3dca1a77-c412-4d40-816b-918d9aac8734)
+
+
+https://github.com/anumby-source/jouets/blob/main/espnow-emetteur/espnow-emetteur.ino
+
+https://github.com/anumby-source/jouets/blob/main/espnow-emetteur/espnow-recepteur.ino
 
 
 # références
+
+## utilisation  bibliothèque espnow
+
+https://www.aranacorp.com/fr/communication-entre-deux-esp8266-avec-esp-now/
+
 
 ## échanges de données
 

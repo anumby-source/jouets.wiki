@@ -1,6 +1,9 @@
 8 dépôts github : [exemples-de-montages](https://github.com/arnaudrco/exemples/wiki) avec les ateliers et projets réalisés au repair café [festisol](https://github.com/arnaudrco/festisol/wiki) animations et projets réalisés pendant FESTISOL et à la MJC ; [CROUS-micro-python](https://github.com/arnaudrco/CROUS-micro-python/wiki) animations et projets commencés au CROUS et poursuivis pendant les ateliers numériques ; [piano](https://github.com/arnaudrco/piano-pour-adulte-debutant/wiki) une nouvelle passion réalisée à coup de marteau [visio](https://github.com/arnaudrco/visio/wiki) et communication ; [jouets](https://github.com/anumby-source/jouets/wiki) réparations, récréations mathématiques, création de nouveaux jouets [developpement-voiture](https://github.com/anumby-source/developpement-voiture/wiki) robot, intelligence artificielle ; [raspberry-pico](https://github.com/anumby-source/raspberry-pico/wiki) et micro-python ; [Repair Café d'Orsay](https://www.repaircafe-orsay.org/category/blog/) Blog 
 
-Talkie walkie et transmission avec ESP now
+Talkie walkie et transmission avec ESP now : j'ai monté 2 esp en émetteur/récepteur de signal pour tester les distances de communication
+
+![image](https://github.com/anumby-source/jouets/assets/90700891/ea1d27ba-183b-41d2-ad57-04941a61ccc1)
+
 
 Pour des transmissions d'information à des distances de l'ordre de 500 m, le protocole ESP-NOW combine les avantages du Wi-Fi et du Bluetooth. il n’a besoin ni de routeur, ni de passerelle, ni de cloud.
 

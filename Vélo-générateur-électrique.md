@@ -3,6 +3,17 @@
 
 Francis a construit un vélo générateur électrique dernière génération, et Clément nous a pété plus de 400 W ! Fred avait du mal à arriver à 200 W.
 
+Le générateur est une roue de patinette électrique équipée d'un moteur brushless qui est un excellent générateur triphasé à aimant permanent (250w, 36v). En pédalant très vite ou en tournant la pédale à la main, il est possible de dépasser 45v à vide. 
+Il est facile de choisir la vitesse de rotation avec effort en prenant une batterie à charger avec une tension définie 
+Avec 12v, il est très difficile de pédaler très vite. 
+Avec 24v, (2 batteries plomb en série ou 6 cellules Lipo en série) Clément produisait 400w en pédalant en danseuse. 
+Avec 25 à 29v (7 cellules Lipo ) on doit pédaler assez vite et l'effort est régulier. Cela doit correspondre aux conditions permettant d'obtenir le rendement optimal. 
+
+![image](https://github.com/anumby-source/jouets/assets/90700891/2a04a2a6-6204-44d8-a88d-43de353ce2e7)
+
+En fonctionnement
+
+
 ![image](https://github.com/anumby-source/jouets/assets/90700891/af919698-a276-4f15-b6de-e07551378a38)
 
 Vue du générateur

@@ -3,10 +3,9 @@
 
 Francis a construit un vélo générateur électrique dernière génération, et Clément nous a pété plus de 400 W ! Fred avait du mal à arriver à 200 W.
 
-correspondances entre l'effort effectué et la pulsation cardiaque. Ce n'est qu'à titre indicatif car cette correspondance est spécifique à chaque personne. Mais cela donne une idée de l'étape où l'effort devient intense. 
+correspondances entre l'effort effectué et la pulsation cardiaque. Ce n'est qu'à titre indicatif car cette correspondance est spécifique à chaque personne
 
-![image](https://github.com/anumby-source/jouets/assets/90700891/90b0df53-9d3c-43c5-9393-8a2b871d64c5)
-
+![image](https://github.com/anumby-source/jouets/assets/90700891/05435f38-2cff-4fbe-8e83-0e10ffcbb064)
 
 Le générateur est une roue de patinette électrique équipée d'un moteur brushless qui est un excellent générateur triphasé à aimant permanent (250w, 36v). En pédalant très vite ou en tournant la pédale à la main, il est possible de dépasser 45v à vide. 
 Il est facile de choisir la vitesse de rotation avec effort en prenant une batterie à charger avec une tension définie 

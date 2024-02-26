@@ -8,6 +8,7 @@ https://github.com/arnaudrco/exemples/blob/main/read-me-camera.pdf
 
 Pages connexes
 
+1. [Animations avec Robots](https://github.com/arnaudrco/visio/wiki/Robots)
 1. [Capteurs](https://github.com/arnaudrco/exemples/wiki/Capteurs)
 1. [Afficheurs](https://github.com/arnaudrco/exemples/wiki/Les-afficheurs)
 1. [Actionneurs](https://github.com/arnaudrco/exemples/wiki/servomoteurs)

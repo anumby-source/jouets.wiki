@@ -1,14 +1,19 @@
 8 dépôts github : [exemples-de-montages](https://github.com/arnaudrco/exemples/wiki) [festisol](https://github.com/arnaudUrco/festisol/wiki) [CROUS-micro-python](https://github.com/arnaudrco/CROUS-micro-python/wiki) [piano](https://github.com/arnaudrco/piano-pour-adulte-debutant/wiki) [visio](https://github.com/arnaudrco/visio/wiki) anumby [jouets](https://github.com/anumby-source/jouets/wiki) [developpement-voiture](https://github.com/anumby-source/developpement-voiture/wiki)  [raspberry-pico](https://github.com/anumby-source/raspberry-pico/wiki) Blog ateliers numériques [Repair Café d'Orsay](https://www.repaircafe-orsay.org/category/blog/) 
 
-réparation | prototype 
--- | -- 
-[réparation](https://github.com/arnaudrco/exemples/tree/main/board-IR-digger-count/READ-ME.md)| [prototype](https://github.com/anumby-source/developpement-voiture/blob/main/odometre/odometre-15-decompte/READ-ME.md)
 
 Avec une connexion WIFI, les objets communiquent entre eux. Un pot de fleur connecté peut détecter de la lumière, deux pots un passage de personnes, trois pots nous pouvons commencer à connaître mieux notre environnement. Pourquoi ne pas construire un jouet avec une télécommande par wifi ? une caméra qui reconnaît des visages ? 
 
 https://github.com/arnaudrco/exemples/blob/main/read-me-jouet-en-bois.pdf
 
 https://github.com/arnaudrco/exemples/blob/main/read-me-camera.pdf
+
+# Codes 
+
+## codes LUDOMAT
+
+réparation | prototype 
+-- | -- 
+[réparation](https://github.com/arnaudrco/exemples/tree/main/board-IR-digger-count/READ-ME.md)| [prototype](https://github.com/anumby-source/developpement-voiture/blob/main/odometre/odometre-15-decompte/READ-ME.md)
 
 Pages connexes
 1. [developpement-voiture](https://github.com/anumby-source/developpement-voiture/wiki)

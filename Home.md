@@ -106,7 +106,7 @@ https://github.com/arnaudrco/exemples/wiki/Domotique
 La progression par 5 niveaux des [exemples-de-montages](https://github.com/arnaudrco/exemples/wiki) est importante pour aborder des projets de plus en plus ambitieux. Compléter votre boite à outils avec des [Capteurs](https://github.com/arnaudrco/exemples/wiki/Capteurs), des [Afficheurs](https://github.com/arnaudrco/exemples/wiki/Les-afficheurs) en utilisant des [Instruments de mesure](https://github.com/arnaudrco/exemples/wiki/G%C3%A9n%C3%A9rateurs-et-mesures). Regarder les [Videos](https://github.com/arnaudrco/visio/wiki/Video) et montez vos propres projets pour refaire les jeux du festival [festisol](https://github.com/arnaudrco/festisol/wiki) et commencer à utiliser les nouveaux [raspberry-pico](https://github.com/anumby-source/raspberry-pico/wiki). Voulez-vous nous aider à développer d'autres applications ? Commencez un peu de code [CROUS-micro-python](https://github.com/arnaudrco/CROUS-micro-python/wiki), participez au [developpement-voiture](https://github.com/anumby-source/developpement-voiture/wiki) ou pour construire des [jouets](https://github.com/anumby-source/jouets/wiki) Anumby
 
 
-Mots clés [en cours]
+[Mots clés](https://github.com/arnaudrco/visio/wiki/Mots-cl%C3%A9s)
 
 A [Actionneurs](https://github.com/arnaudrco/exemples/wiki/servomoteurs)
 [Afficheurs](https://github.com/arnaudrco/exemples/wiki/Les-afficheurs)
@@ -117,6 +117,7 @@ A [Actionneurs](https://github.com/arnaudrco/exemples/wiki/servomoteurs)
 [Archives](https://github.com/arnaudrco/exemples/wiki/Archives)
 B
 [Boite à outils](https://github.com/anumby-source/jouets/wiki#%C3%A9tape-1--la-bo%C3%AEte-%C3%A0-outils)
+[Boomerang](https://github.com/arnaudrco/exemples/wiki/Boomerang)
 C
 [Capteurs](https://github.com/arnaudrco/exemples/wiki/Capteurs)
 [CLIMAT](https://github.com/arnaudrco/visio/wiki/CLIMAT)
@@ -153,11 +154,14 @@ L
 [LUDOMAT](https://github.com/arnaudrco/visio/wiki/LUDOMAT)
 [ludothèque](https://github.com/arnaudrco/exemples/wiki/Ludoth%C3%A8que)
 M
+[Machine à café](https://github.com/arnaudrco/exemples/wiki/Machine-%C3%A0-caf%C3%A9)
 [Math](https://github.com/anumby-source/jouets/wiki/Math)
 [micropython](https://github.com/anumby-source/RobotServiceJeunesse2023/wiki/Serveur-Web)
 [Mini-Austin-avec-batterie-plomb](https://github.com/arnaudrco/exemples/wiki/Mini-Austin-avec-batterie-plomb)
 [Mode-d'emploi](https://github.com/arnaudrco/visio/wiki/Mode-d'emploi-pour-ajouter-des-animations)
 [Montages](https://github.com/anumby-source/jouets/wiki/Montages)
+N
+[nvme](https://github.com/arnaudrco/exemples/wiki/Carte-m%C3%A8re-PC-avec-acc%C3%A9l%C3%A9ration-nvme)
 O
 [Olympiade](https://github.com/arnaudrco/visio/wiki/OLYMPIADE)
 [Organigramme](https://github.com/arnaudrco/visio/wiki/Organigramme)
@@ -193,3 +197,8 @@ V
 [Video](https://github.com/arnaudrco/visio/wiki/Video)
 [Visio](https://github.com/arnaudrco/visio/wiki/Visio)
 Z [Zéro déchet](https://github.com/arnaudrco/visio/wiki/D%C3%A9fi-Z%C3%A9ro-D%C3%A9chet)
+
+
+
+
+

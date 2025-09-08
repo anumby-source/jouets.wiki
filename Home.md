@@ -24,8 +24,6 @@ Avant de construire un nouveau jouet, pensez à refaire des anciens jouets cass�
 
 Partagez vos montages ! Les composants sont souvent complexes ; ici je teste avec des recettes simples économiques et rapides comme pour faire de bons gateaux
 
-![image](https://github.com/anumby-source/jouets/assets/90700891/ce524fb7-97d7-41f4)
-
 Une nouvelle activité est en route avec des ateliers pour tester des composants et réaliser des petits montages pour les assembler sur une base arduino , en suivant les exemples des librairies des composants avec :
 
     quelques câbles,

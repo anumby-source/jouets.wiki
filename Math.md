@@ -11,6 +11,7 @@ https://github.com/arnaudrco/exemples/wiki/Impression-3D-Openscad
 
 <img width="425" height="424" alt="image" src="https://github.com/user-attachments/assets/09685ddd-e881-48d0-9fb0-db4d1c0f61f3" />
 
+ref : I.K. Lee, M.S. Kim, and G. Elber. Polynomial/rational approximation of Minkowski sum boundary curves. Graphical Models and Image Processing, Vol. 60, No. 2, 136–165, 1998
 
 # Une télécommande pour faire avancer une tortue
 

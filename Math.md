@@ -2,6 +2,16 @@
 
 Je me suis amusé ! Petites récréations mathématiques avec les jeux
 
+
+# Somme de [Minkowski](https://perso.liris.cnrs.fr/florent.dupont/publications/2007-CORESA.pdf)
+
+J'ai été très étonné de voir des utilisations pour imprimer des objets 3D ; avec une petite sphère et une forme aux bords tranchants, nous adoucissons les arêtes ; essayez cela marche très bien !
+
+https://github.com/arnaudrco/exemples/wiki/Impression-3D-Openscad 
+
+<img width="425" height="424" alt="image" src="https://github.com/user-attachments/assets/09685ddd-e881-48d0-9fb0-db4d1c0f61f3" />
+
+
 # Une télécommande pour faire avancer une tortue
 
 Pas facile de programmer pour les petits ; avec une télécommande et un vieux jouet je peux faire avancer une tortue

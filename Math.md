@@ -25,6 +25,18 @@ https://github.com/arnaudrco/exemples/wiki/Impression-3D-Openscad
 
 ref : I.K. Lee, M.S. Kim, and G. Elber. Polynomial/rational approximation of Minkowski sum boundary curves. Graphical Models and Image Processing, Vol. 60, No. 2, 136–165, 1998
 
+Pour les passionnés, regardez les calculs de morpho math
+
+<img width="200" height="160" alt="image" src="https://github.com/user-attachments/assets/d3292675-bd2b-4eec-8791-672f38c5f3e6" />
+
+fiche wikipédia
+
+<img width="250" height="312" alt="image" src="https://github.com/user-attachments/assets/bbc157fc-94d0-4a4c-81db-2a494c5a6866" />
+
+Pour aller plus loin sur [telecom-paristech](https://perso.telecom-paristech.fr/bloch/ANIM/morpho.pdf)
+
+
+
 # Une télécommande pour faire avancer une tortue
 
 Pas facile de programmer pour les petits ; avec une télécommande et un vieux jouet je peux faire avancer une tortue

@@ -6,6 +6,10 @@ Je me suis amusé ! Petites récréations mathématiques avec les jeux
 
 <img width="300" height="168" alt="image" src="https://github.com/user-attachments/assets/5b16937e-4f18-4a4c-9220-8b507ab4b131" />
 
+Intersection, union, difference sont apprises à l'école. 
+
+<img width="318" height="159" alt="image" src="https://github.com/user-attachments/assets/a06136c2-1ea9-47e2-814b-4361c38332b6" />
+
 Très pratique pour jouer au [Lego](https://github.com/arnaudrco/exemples/wiki/Impression-3D-Openscad#un-lego) pour réaliser des impressions 3D
 
 <img width="283" height="168" alt="image" src="https://github.com/user-attachments/assets/f5b2f28b-9ca6-46e9-b63f-2f25bff9e009" />

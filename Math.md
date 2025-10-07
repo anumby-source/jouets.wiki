@@ -37,7 +37,9 @@ Image [wikipédia](https://fr.wikipedia.org/wiki/Morphologie_math%C3%A9matique) 
 
 <img width="250" height="312" alt="image" src="https://github.com/user-attachments/assets/bbc157fc-94d0-4a4c-81db-2a494c5a6866" />
 
-Aller plus loin sur [telecom-paristech](https://perso.telecom-paristech.fr/bloch/ANIM/morpho.pdf)
+Aller plus loin sur [telecom-paristech](https://perso.telecom-paristech.fr/bloch/ANIM/morpho.pdf) avec une application directe en traitement d'images
+
+<img width="539" height="309" alt="image" src="https://github.com/user-attachments/assets/fba795d6-1ce9-4ca2-b07a-8d1756648674" />
 
 # Une télécommande pour faire avancer une tortue
 

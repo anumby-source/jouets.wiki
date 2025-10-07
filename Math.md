@@ -2,6 +2,13 @@
 
 Je me suis amusé ! Petites récréations mathématiques avec les jeux
 
+# Théorie des ensembles
+
+<img width="300" height="168" alt="image" src="https://github.com/user-attachments/assets/5b16937e-4f18-4a4c-9220-8b507ab4b131" />
+
+https://github.com/arnaudrco/exemples/wiki/Impression-3D-Openscad#un-lego
+
+
 
 # Somme de [Minkowski](https://perso.liris.cnrs.fr/florent.dupont/publications/2007-CORESA.pdf)
 

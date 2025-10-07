@@ -33,9 +33,7 @@ Image [wikipédia](https://fr.wikipedia.org/wiki/Morphologie_math%C3%A9matique) 
 
 <img width="250" height="312" alt="image" src="https://github.com/user-attachments/assets/bbc157fc-94d0-4a4c-81db-2a494c5a6866" />
 
-Pour aller plus loin sur [telecom-paristech](https://perso.telecom-paristech.fr/bloch/ANIM/morpho.pdf)
-
-
+Aller plus loin sur [telecom-paristech](https://perso.telecom-paristech.fr/bloch/ANIM/morpho.pdf)
 
 # Une télécommande pour faire avancer une tortue
 

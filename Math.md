@@ -25,11 +25,11 @@ https://github.com/arnaudrco/exemples/wiki/Impression-3D-Openscad
 
 ref : I.K. Lee, M.S. Kim, and G. Elber. Polynomial/rational approximation of Minkowski sum boundary curves. Graphical Models and Image Processing, Vol. 60, No. 2, 136–165, 1998
 
-Pour les passionnés, regardez les calculs de morpho math
+Pour les passionnés, regardez une opération mathématique de dilatation sur un objet 
 
 <img width="200" height="160" alt="image" src="https://github.com/user-attachments/assets/d3292675-bd2b-4eec-8791-672f38c5f3e6" />
 
-fiche wikipédia
+Image [wikipédia](https://fr.wikipedia.org/wiki/Morphologie_math%C3%A9matique) illustrant érosion et dilations en Morphologie_mathématique
 
 <img width="250" height="312" alt="image" src="https://github.com/user-attachments/assets/bbc157fc-94d0-4a4c-81db-2a494c5a6866" />
 

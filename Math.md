@@ -9,7 +9,7 @@ Je me suis amusé ! Petites récréations mathématiques avec les jeux
 
 # Planifier
 
-Faire une route, puis la reconstruire plus loin. "Il faut concilier la temporalité du projet et la temporalité du végétal". Cela ne manque pas de poesie ... mais quelquefois, il vaut mieux plannifier !
+Faire une route, puis la reconstruire plus loin. "Il faut concilier la temporalité du projet et la temporalité du végétal". Cela ne manque pas de poesie ... et il faut planifier !
 
 <img width="1219" height="684" alt="image" src="https://github.com/user-attachments/assets/9af58a72-a46d-4e52-9d6c-147549a4b583" />
 

@@ -6,6 +6,14 @@ Je me suis amusé ! Petites récréations mathématiques avec les jeux
 
 <img width="566" height="440" alt="image" src="https://github.com/user-attachments/assets/4ee8c584-01db-4ec9-aa8d-0c03cedc285e" />
 
+Il manque l'intervalle
+
+<img width="150" height="55" alt="image" src="https://github.com/user-attachments/assets/31c0599e-364a-4611-b964-14d51590f48f" />
+
+résultat
+
+<img width="138" height="71" alt="image" src="https://github.com/user-attachments/assets/c7de93c3-66de-4e13-9427-3e6e601830fd" />
+
 
 # Planifier
 

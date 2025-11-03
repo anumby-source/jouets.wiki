@@ -2,6 +2,11 @@
 
 Je me suis amusé ! Petites récréations mathématiques avec les jeux
 
+# Calcul mesquin
+
+<img width="566" height="440" alt="image" src="https://github.com/user-attachments/assets/4ee8c584-01db-4ec9-aa8d-0c03cedc285e" />
+
+
 # Planifier
 
 Faire une route, puis la reconstruire plus loin. "Il faut concilier la temporalité du projet et la temporalité du végétal". Cela ne manque pas de poesie ... mais quelquefois, il vaut mieux plannifier !

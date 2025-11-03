@@ -13,7 +13,7 @@ Faire une route, puis la reconstruire plus loin. "Il faut concilier la temporali
 
 <img width="1219" height="684" alt="image" src="https://github.com/user-attachments/assets/9af58a72-a46d-4e52-9d6c-147549a4b583" />
 
-Les intentions d'[aménagement du territoire](https://agirpourlatransition.ademe.fr/collectivites/conseils/elus/amenagement-territoire) sont bonnes
+"Le problème c'est l'intemporalité de la connerie" m'a répondu un ami... Les intentions d'[aménagement du territoire](https://agirpourlatransition.ademe.fr/collectivites/conseils/elus/amenagement-territoire) sont bonnes. La planification est une invention française et en France nous avons la chance d'avoir de bons ingénieurs !
 
 <img width="981" height="483" alt="image" src="https://github.com/user-attachments/assets/3bde5491-5a36-4e79-96d0-67e308edf862" />
 

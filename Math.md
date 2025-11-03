@@ -12,6 +12,10 @@ Les intentions d'[aménagement du territoire](https://agirpourlatransition.ademe
 
 <img width="981" height="483" alt="image" src="https://github.com/user-attachments/assets/3bde5491-5a36-4e79-96d0-67e308edf862" />
 
+Faire des plans
+
+<img width="300" height="168" alt="image" src="https://github.com/user-attachments/assets/89358022-c821-48da-ba1b-ee02a27374c2" />
+
 
 voir plus loin [architecture du moyen age](https://github.com/anumby-source/jouets/wiki/Math#architecture-du-moyen-age)
 

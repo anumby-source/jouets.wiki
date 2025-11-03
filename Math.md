@@ -2,6 +2,14 @@
 
 Je me suis amusé ! Petites récréations mathématiques avec les jeux
 
+# Planifier
+
+"Il faut concilier la temporalité du projet et la temporalité du végétal". 
+
+<img width="1219" height="684" alt="image" src="https://github.com/user-attachments/assets/9af58a72-a46d-4e52-9d6c-147549a4b583" />
+
+voir plus loin architecture du moyen age
+
 # Théorie des ensembles
 
 <img width="300" height="168" alt="image" src="https://github.com/user-attachments/assets/5b16937e-4f18-4a4c-9220-8b507ab4b131" />

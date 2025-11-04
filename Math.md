@@ -4,7 +4,7 @@ Je me suis amusé ! Petites récréations mathématiques avec les jeux
 
 # Calcul mesquin
 
-Trouvé sur internet ; un ingénieur aurait précisé l'intervalle de calcul de 2 x^3 -4 x + 5 et le résultat depend de x ; d'autres rébus sont possibles !
+Trouvé sur internet ; un ingénieur aurait précisé l'intervalle de calcul de l'intégrale 2 x^3 -4 x + 5 et le résultat depend de x ; d'autres rébus sont possibles !
 
 <img width="566" height="440" alt="image" src="https://github.com/user-attachments/assets/4ee8c584-01db-4ec9-aa8d-0c03cedc285e" />
 

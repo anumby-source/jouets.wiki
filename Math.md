@@ -4,7 +4,7 @@ Je me suis amusé ! Petites récréations mathématiques avec les jeux
 
 # Calcul mesquin
 
-Trouvé sur internet ; les femmes sont plus pratiques : une ingénieure aurait précisé l'intervalle de calcul de l'intégrale 2 x^3 -4 x + 5 et le résultat depend de x ; d'autres rébus sont possibles !
+Trouvé sur internet ; les femmes sont plus pratiques : une ingénieure aurait précisé l'intervalle de calcul de l'intégrale 2 x^3 -4 x + 5 au numérateur et la valeur de x au dénominateur ; d'autres rébus sont possibles !
 
 <img width="566" height="440" alt="image" src="https://github.com/user-attachments/assets/4ee8c584-01db-4ec9-aa8d-0c03cedc285e" />
 
@@ -15,6 +15,8 @@ Il manque l'intervalle
 résultat
 
 <img width="138" height="71" alt="image" src="https://github.com/user-attachments/assets/c7de93c3-66de-4e13-9427-3e6e601830fd" />
+
+<img width="318" height="159" alt="image" src="https://github.com/user-attachments/assets/659c9ec5-dad2-427c-bc0c-53c5d79e6f6d" />
 
 
 # Planifier

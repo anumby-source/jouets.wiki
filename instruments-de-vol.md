@@ -6,8 +6,6 @@
 
 Bienvenue aux nouveaux bénévoles ! Le wiki s'ouvre aux nouvelles idées de recyclage, de récupération ou de créations à partir d'objets donnés ou abandonnés.
 
-![image](https://github.com/anumby-source/jouets/assets/90700891/c33952ba-dae5-47a7-9f42-f07578a73400)
-
 Recycler une liseuse pour créer un instrument de vol ? L'idée ne m'était pas venue et je pensais qu'il fallait tout acheter. Nous avons des passionnés de vol. Nouvelle page ouverte  
 
 ![image](https://github.com/anumby-source/jouets/assets/90700891/2807bd2b-41d4-445f-9c7e-6060e71a0b53)

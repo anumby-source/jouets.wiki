@@ -2,6 +2,10 @@
 
 Je me suis amusé ! Petites récréations mathématiques avec les jeux
 
+# mathématique ou mathématiques ?
+
+Pour Cédric Vilani, la mathématique.Comment donner le [goût des mathématiques](https://www.radiofrance.fr/franceinter/podcasts/le-debat-de-la-grande-matinale/le-debat-du-7-10-du-mercredi-05-novembre-2025-2371607) ? Les branches fondamentales des mathématiques souvent citées : algèbre, géométrie, analyse et statistiques ; mais les grecs anciens avaient la musique dans les mathématiques !
+
 # Calcul mesquin
 
 Trouvé sur internet ; les femmes sont plus pratiques : une ingénieure aurait précisé l'intervalle de calcul de l'intégrale 2 x^3 -4 x + 5 au numérateur et la valeur de x au dénominateur ; d'autres rébus sont possibles !

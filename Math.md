@@ -26,7 +26,7 @@ résultat
 
 # Planifier
 
-Pour aviter d'aller dans le mur, il faut "allumer les phares" demande [Jacques attali](https://www.radiofrance.fr/franceinter/podcasts/le-debat-de-la-grande-matinale/le-debat-du-7-10-du-jeudi-06-novembre-2025-7241144) Peut-on prévoir l’avenir ? jeudi 6 novembre 2025
+Pour éviter d'aller dans le mur, il faut "allumer les phares" demande [Jacques attali](https://www.radiofrance.fr/franceinter/podcasts/le-debat-de-la-grande-matinale/le-debat-du-7-10-du-jeudi-06-novembre-2025-7241144) Peut-on prévoir l’avenir ? jeudi 6 novembre 2025
 
 [gouverner c'est prévoir](https://www.laculturegenerale.com/gouverner-cest-prevoir-origine-signification/)
 

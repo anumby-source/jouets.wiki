@@ -26,6 +26,10 @@ résultat
 
 # Planifier
 
+Pour aviter d'aller dans le mur, il faut "allumer les phares" demande [Jacques attali](https://www.radiofrance.fr/franceinter/podcasts/le-debat-de-la-grande-matinale/le-debat-du-7-10-du-jeudi-06-novembre-2025-7241144) Peut-on prévoir l’avenir ? jeudi 6 novembre 2025
+
+[gouverner c'est prévoir](https://www.laculturegenerale.com/gouverner-cest-prevoir-origine-signification/)
+
 Faire une route, puis la reconstruire plus loin. "Il faut concilier la temporalité du projet et la temporalité du végétal". Cela ne manque pas de poesie ... et il faut planifier !
 
 <img width="1219" height="684" alt="image" src="https://github.com/user-attachments/assets/9af58a72-a46d-4e52-9d6c-147549a4b583" />

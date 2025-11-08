@@ -2,6 +2,11 @@
 
 Je me suis amusé ! Petites récréations mathématiques avec les jeux
 
+
+# [casse-tête-3d](https://github.com/arnaudrco/visio/wiki/Expositions#casse-t%C3%AAte-3d)
+
+Proposes par Alba et [Laurent](https://github.com/arnaudrco/visio/wiki/Expositions#casse-t%C3%AAte-3d)
+
 # mathématique ou mathématiques ?
 
 Pour Cédric Villani, la mathématique. Comment donner le [goût des mathématiques](https://www.radiofrance.fr/franceinter/podcasts/le-debat-de-la-grande-matinale/le-debat-du-7-10-du-mercredi-05-novembre-2025-2371607) ? Les branches fondamentales des mathématiques souvent citées : algèbre, géométrie, analyse et statistiques ; mais les grecs anciens avaient la musique dans les 4 mathématiques ! Pour "le plaisir de comprendre".

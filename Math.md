@@ -5,7 +5,20 @@ Je me suis amusé ! Petites récréations mathématiques avec les jeux
 
 # [casse-tête-3d](https://github.com/arnaudrco/visio/wiki/Expositions#casse-t%C3%AAte-3d)
 
-Proposes par Alba et [Laurent](https://github.com/arnaudrco/visio/wiki/Expositions#casse-t%C3%AAte-3d)
+Proposes par Alba Malaga et [Laurent](https://github.com/arnaudrco/visio/wiki/Expositions#casse-t%C3%AAte-3d)
+
+Exposition Hommage à Pasquer à Amilly ( Loiret )
+
+<img width="994" height="642" alt="image" src="https://github.com/user-attachments/assets/dfac2499-0790-4b52-897a-06d9ee78ac03" />
+
+## référence
+
+[loria](https://www.loria.fr/fr/2021/01/alba-malaga-et-lillustration-mathematique-la-recherche-ouverte-a-tous-entre-science-et-art/) alba-malaga-et-lillustration-mathematique-la-recherche-ouverte-a-tous-entre-science-et-art
+
+
+
+<img width="1129" height="327" alt="image" src="https://github.com/user-attachments/assets/028a91f5-d8df-4f42-b051-eefda226d5c4" />
+
 
 # mathématique ou mathématiques ?
 

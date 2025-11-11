@@ -2,10 +2,9 @@
 
 Je me suis amusé ! Petites récréations mathématiques avec les jeux
 
-
 # [casse-tête-3d](https://github.com/arnaudrco/visio/wiki/Expositions#casse-t%C3%AAte-3d)
 
-Proposes par Alba Malaga et [Laurent](https://github.com/arnaudrco/visio/wiki/Expositions#casse-t%C3%AAte-3d)
+J'ai eu du mal avec le casse-tête ; Alba Malaga et [Laurent](https://github.com/arnaudrco/visio/wiki/Expositions#casse-t%C3%AAte-3d) ; Mathématique et art sont bons amis
 
 Exposition Hommage à Pasquer à Amilly ( Loiret )
 
@@ -13,9 +12,9 @@ Exposition Hommage à Pasquer à Amilly ( Loiret )
 
 ## référence
 
-[loria](https://www.loria.fr/fr/2021/01/alba-malaga-et-lillustration-mathematique-la-recherche-ouverte-a-tous-entre-science-et-art/) alba-malaga-et-lillustration-mathematique-la-recherche-ouverte-a-tous-entre-science-et-art
+Courbes remplissantes, Procès du robot, Escape game sur l'#IA : Nous sommes ravis de prendre part au festival Les Maths En Scène !
 
-
+[LORIA](https://www.loria.fr/fr/2021/01/alba-malaga-et-lillustration-mathematique-la-recherche-ouverte-a-tous-entre-science-et-art/) alba-malaga-et-lillustration-mathematique-la-recherche-ouverte-a-tous-entre-science-et-art
 
 <img width="1129" height="327" alt="image" src="https://github.com/user-attachments/assets/028a91f5-d8df-4f42-b051-eefda226d5c4" />
 

@@ -2,7 +2,9 @@
 
 Je me suis amusé ! Petites récréations mathématiques avec les jeux
 
-# Poly Math
+# [Poly Math](https://www.universite-paris-saclay.fr/graduate-schools/graduate-school-mathematiques/mediation-et-actualites-graduate-school-mathematiques/poly-math-cycle-devenements-pour-des-maths-autrement)
+
+Samuel du repair café pendant la conférence du 27 novembre 2025 : cycle-devenements-pour-des-maths-autrement
 
 <img width="339" height="596" alt="image" src="https://github.com/user-attachments/assets/7644be81-f762-409e-804d-338e1b30c016" />
 

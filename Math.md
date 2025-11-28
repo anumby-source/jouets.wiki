@@ -2,6 +2,10 @@
 
 Je me suis amusé ! Petites récréations mathématiques avec les jeux
 
+# [Ourobo](https://github.com/anumby-source/jouets/blob/main/Ourobo/Ourobo.html)
+
+<img width="1262" height="243" alt="image" src="https://github.com/user-attachments/assets/f8f0e6c1-16d7-42a6-a706-22ce53b14dde" />
+
 # [Poly Math](https://www.universite-paris-saclay.fr/graduate-schools/graduate-school-mathematiques/mediation-et-actualites-graduate-school-mathematiques/poly-math-cycle-devenements-pour-des-maths-autrement)
 
 Samuel du repair café pendant la conférence du 27 novembre 2025 : cycle-devenements-pour-des-maths-autrement

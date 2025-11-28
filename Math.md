@@ -2,6 +2,11 @@
 
 Je me suis amusé ! Petites récréations mathématiques avec les jeux
 
+# Poly Math
+
+<img width="339" height="596" alt="image" src="https://github.com/user-attachments/assets/7644be81-f762-409e-804d-338e1b30c016" />
+
+
 # [casse-tête-3d](https://github.com/arnaudrco/visio/wiki/Expositions#casse-t%C3%AAte-3d)
 
 J'ai eu du mal avec le casse-tête ; Alba Malaga et [Laurent](https://github.com/arnaudrco/visio/wiki/Expositions#casse-t%C3%AAte-3d) ; Mathématique et art sont bons amis

@@ -2,6 +2,9 @@
 
 Nos objets communiquent entre eux. Les installations de domotique existent dans le commerce mais nous pouvons construire nous-même la notre et ajouter autant de capteurs que nous voulons sans dépenser beaucoup : nos capteurs programmés avec des logiciels libres sont visibles partout dans la maison à portée de wifi ; nous pouvons recycler une batterie avec ses cymbales ; nous pouvons perfectionner notre voiture pour qu'elle cherche la lumière comme un tournesol ; avec un vieil écran VGA, nous pouvons construire un superbe affichage pilotable à distance.
 
+# [Objets-connectés](https://github.com/arnaudrco/exemples/wiki/Domotique)
+# [Objets-connectés météo](https://github.com/anumby-source/jouets/wiki/Objets-connect%C3%A9s-m%C3%A9t%C3%A9o)
+
 Fichiers pdf :
 
 https://github.com/arnaudrco/exemples/blob/main/read-me-domotique.pdf
@@ -17,6 +20,7 @@ https://github.com/anumby-source/jouets/blob/main/affichage-a-distance/read-me-a
 https://github.com/anumby-source/jouets/tree/main/voiture-eclairee
 
 Pages connexes
+
 
 1. [Capteurs](https://github.com/arnaudrco/exemples/wiki/Capteurs)
 1. [Afficheurs](https://github.com/arnaudrco/exemples/wiki/Les-afficheurs)

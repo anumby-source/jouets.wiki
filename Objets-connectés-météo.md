@@ -2,6 +2,8 @@
 
 Après la construction de jouets, nous allons ajouter une connexion WIFI. Une multitudes de nouvelles applications sont possibles !
 
+# [Objets-connectés](https://github.com/arnaudrco/exemples/wiki/Domotique)
+
 https://github.com/arnaudrco/exemples/blob/main/clique-et-connect/click-and-connect.pdf
 
 https://github.com/arnaudrco/exemples/blob/main/read-me-clavier.pdf

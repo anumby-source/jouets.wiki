@@ -4,6 +4,8 @@ Nos objets communiquent entre eux. Les installations de domotique existent dans 
 
 # [Objets-connectés](https://github.com/arnaudrco/exemples/wiki/Domotique)
 # [Objets-connectés météo](https://github.com/anumby-source/jouets/wiki/Objets-connect%C3%A9s-m%C3%A9t%C3%A9o)
+# [lampe-connectée-LED-multicolore](https://github.com/arnaudrco/exemples/wiki/Une-lampe-connect%C3%A9e-LED-multicolore)
+
 
 Fichiers pdf :
 

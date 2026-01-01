@@ -2,6 +2,10 @@
 
 Je me suis amusé ! Petites récréations mathématiques avec les jeux
 
+# 2026 une année heureuse
+
+https://fr.wikipedia.org/wiki/Nombre_heureux#:~:text=En%20math%C3%A9matiques%2C%20un%20entier%20naturel,on%20aboutit%20au%20nombre%201.
+
 # [Ourobo](https://github.com/anumby-source/jouets/blob/main/Ourobo/Ourobo.html)
 
 dézipper le [fichier](https://github.com/anumby-source/jouets/blob/main/Ourobo.zip)

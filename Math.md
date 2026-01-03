@@ -4,7 +4,7 @@ Je me suis amusé ! Petites récréations mathématiques avec les jeux
 
 # Récréation quantique
 
-écouter Big bang Michel Devoret et Alain Aspect
+écouter Big bang avec Michel Devoret et Alain Aspect émission France Inter du 3 janvier 2026
 
 ## effet tunnel
 

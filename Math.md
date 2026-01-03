@@ -2,6 +2,12 @@
 
 Je me suis amusé ! Petites récréations mathématiques avec les jeux
 
+# Récréation quantique
+
+écouter Big bang Michel Devoret et Alain Aspect
+[
+Comment un chat peut être à la fois mort et vivant et devenir un ordinateur ? ](https://www.radiofrance.fr/franceinter/podcasts/big-bang/big-bang-du-samedi-03-janvier-2026-5399346)
+
 # 2026 une année heureuse
 
 En [mathématiques](https://fr.wikipedia.org/wiki/Math%C3%A9matiques), un [entier naturel](https://fr.wikipedia.org/wiki/Entier_naturel) non nul est un nombre heureux si, lorsqu'on calcule la somme des carrés de ses [chiffres](https://fr.wikipedia.org/wiki/Chiffre) dans son écriture en [base dix](https://fr.wikipedia.org/wiki/Base_dix) puis la somme des carrés des chiffres du nombre obtenu et ainsi de suite, on aboutit au nombre [1](https://fr.wikipedia.org/wiki/1_(nombre))

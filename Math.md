@@ -18,7 +18,13 @@ Pourquoi l'électron ne s’écrase pas contre le noyau ? Il se vaporise lorsque
 
 <img width="335" height="313" alt="image" src="https://github.com/user-attachments/assets/8a1d1298-c3c4-4b0d-9008-afa443e425ce" />
 
+## correction d'erreur quantique
 
+extrait https://fastercapital.com/fr/mots-cle/erreur-quantique.html
+
+Comment lire une information sans la perturber ? 
+
+L'informatique quantique a le potentiel de révolutionner la façon dont nous traitons les informations, mais c'est aussi une technologie qui en est encore à ses balbutiements.L'un des défis auxquels le calcul quantique est confronté est le problème du bruit.Les qubits utilisés dans les ordinateurs quantiques sont fragiles et facilement perturbés par des facteurs environnementaux tels que la chaleur et le rayonnement électromagnétique.C'est là que la correction d'[erreur quantique](https://fastercapital.com/fr/mots-cle/erreur-quantique.html) entre en jeu. Le but de la correction d'[erreur quantique](https://fastercapital.com/fr/mots-cle/erreur-quantique.html) est de protéger les qubits contre le bruit et les autres erreurs.
 
 # 2026 une année heureuse
 

@@ -25,9 +25,17 @@ Pourquoi l'électron ne s’écrase pas contre le noyau ? Il se vaporise lorsque
 
 extrait https://fastercapital.com/fr/mots-cle/erreur-quantique.html
 
-Comment lire une information sans la perturber ? 
+Comment lire une information sans la perturber ? Un défi pour construire les ordinateurs de demain
+
+<img width="395" height="304" alt="image" src="https://github.com/user-attachments/assets/e7f5ad5b-6526-4823-a2af-9738a20d1f0f" />
+
 
 L'informatique quantique a le potentiel de révolutionner la façon dont nous traitons les informations, mais c'est aussi une technologie qui en est encore à ses balbutiements.L'un des défis auxquels le calcul quantique est confronté est le problème du bruit.Les qubits utilisés dans les ordinateurs quantiques sont fragiles et facilement perturbés par des facteurs environnementaux tels que la chaleur et le rayonnement électromagnétique.C'est là que la correction d'[erreur quantique](https://fastercapital.com/fr/mots-cle/erreur-quantique.html) entre en jeu. Le but de la correction d'[erreur quantique](https://fastercapital.com/fr/mots-cle/erreur-quantique.html) est de protéger les qubits contre le bruit et les autres erreurs.
+
+extrait [ordinateur-quantique](https://www.frenchweb.fr/comprendre-linformatique-quantique-ordinateur-quantique/331993)
+
+<img width="737" height="336" alt="image" src="https://github.com/user-attachments/assets/165c33ac-2674-4695-9e53-16837d989e16" />
+
 
 # 2026 une année heureuse
 

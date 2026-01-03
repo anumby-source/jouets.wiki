@@ -8,6 +8,18 @@ Je me suis amusé ! Petites récréations mathématiques avec les jeux
 [
 Comment un chat peut être à la fois mort et vivant et devenir un ordinateur ? ](https://www.radiofrance.fr/franceinter/podcasts/big-bang/big-bang-du-samedi-03-janvier-2026-5399346)
 
+<img width="707" height="227" alt="image" src="https://github.com/user-attachments/assets/ad5220eb-81b6-41f2-800c-8b826b8b180d" />
+
+lorsqu'une balle touche un mur, elle rebondit. A l'échelle quantique une particule, lorsqu'elle rencontre un obstacle, peut le traverser comme si elle empruntait un tunnel.
+
+<img width="317" height="314" alt="image" src="https://github.com/user-attachments/assets/475821e7-9f7f-470b-8ee3-85850ea015d5" />
+
+Pourquoi l'électron ne s’écrase pas contre le noyau ? Il se vaporise lorsque qu'il se rapproche trop du noyau ? 
+
+<img width="335" height="313" alt="image" src="https://github.com/user-attachments/assets/8a1d1298-c3c4-4b0d-9008-afa443e425ce" />
+
+
+
 # 2026 une année heureuse
 
 En [mathématiques](https://fr.wikipedia.org/wiki/Math%C3%A9matiques), un [entier naturel](https://fr.wikipedia.org/wiki/Entier_naturel) non nul est un nombre heureux si, lorsqu'on calcule la somme des carrés de ses [chiffres](https://fr.wikipedia.org/wiki/Chiffre) dans son écriture en [base dix](https://fr.wikipedia.org/wiki/Base_dix) puis la somme des carrés des chiffres du nombre obtenu et ainsi de suite, on aboutit au nombre [1](https://fr.wikipedia.org/wiki/1_(nombre))

@@ -62,6 +62,7 @@ Voulez vous comprendre le fonctionnement des appareils électroniques qui nous e
 
 clique et connecte toi sur une connexion WIFI pour communiquer avec le monde ; les objets parlent entre eux ou avec internet
 
+https://github.com/anumby-source/jouets/blob/main/clique-et-connect/click-and-connect.pdf
 
 # étape 4 : automates 
 

@@ -36,6 +36,13 @@ extrait [ordinateur-quantique](https://www.frenchweb.fr/comprendre-linformatique
 
 <img width="737" height="336" alt="image" src="https://github.com/user-attachments/assets/165c33ac-2674-4695-9e53-16837d989e16" />
 
+### références
+
+M. McEachern et B. Friedrich, The spectrum of He + as a proving ground for Bohr’s model of the atom :
+A legacy of Williamina Fleming’s astrophysical discovery, in P. Charbonneau et al. (éd.), Women in the
+History of Quantum Physics : Beyond Knabenphysik, Cambridge University Press, 2025.
+O. Passon, Kelvin’s clouds, American Journal of Physics, 2021.
+H. Kragh, Max Planck : The reluctant revolutionary, Physics World, 2000.
 
 # 2026 une année heureuse
 

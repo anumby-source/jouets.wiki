@@ -49,14 +49,6 @@ d’une actualité brûlante qui se mêle à la théorie de l’information.
 
 [Source](https://github.com/anumby-source/jouets/blob/main/M%C3%A9canique%20quantique.pdf)
 
-### références
-
-M. McEachern et B. Friedrich, The spectrum of He + as a proving ground for Bohr’s model of the atom :
-A legacy of Williamina Fleming’s astrophysical discovery, in P. Charbonneau et al. (éd.), Women in the
-History of Quantum Physics : Beyond Knabenphysik, Cambridge University Press, 2025.
-O. Passon, Kelvin’s clouds, American Journal of Physics, 2021.
-H. Kragh, Max Planck : The reluctant revolutionary, Physics World, 2000.
-
 # 2026 une année heureuse
 
 En [mathématiques](https://fr.wikipedia.org/wiki/Math%C3%A9matiques), un [entier naturel](https://fr.wikipedia.org/wiki/Entier_naturel) non nul est un nombre heureux si, lorsqu'on calcule la somme des carrés de ses [chiffres](https://fr.wikipedia.org/wiki/Chiffre) dans son écriture en [base dix](https://fr.wikipedia.org/wiki/Base_dix) puis la somme des carrés des chiffres du nombre obtenu et ainsi de suite, on aboutit au nombre [1](https://fr.wikipedia.org/wiki/1_(nombre))

@@ -30,11 +30,24 @@ Comment lire une information sans la perturber ? Un défi pour construire les or
 <img width="395" height="304" alt="image" src="https://github.com/user-attachments/assets/e7f5ad5b-6526-4823-a2af-9738a20d1f0f" />
 
 
-L'informatique quantique a le potentiel de révolutionner la façon dont nous traitons les informations, mais c'est aussi une technologie qui en est encore à ses balbutiements.L'un des défis auxquels le calcul quantique est confronté est le problème du bruit.Les qubits utilisés dans les ordinateurs quantiques sont fragiles et facilement perturbés par des facteurs environnementaux tels que la chaleur et le rayonnement électromagnétique.C'est là que la correction d'[erreur quantique](https://fastercapital.com/fr/mots-cle/erreur-quantique.html) entre en jeu. Le but de la correction d'[erreur quantique](https://fastercapital.com/fr/mots-cle/erreur-quantique.html) est de protéger les qubits contre le bruit et les autres erreurs.
+L'informatique quantique a le potentiel de révolutionner la façon dont nous traitons les informations, mais c'est aussi une technologie qui en est encore à ses balbutiements. L'un des défis auxquels le calcul quantique est confronté est le problème du bruit.Les qubits utilisés dans les ordinateurs quantiques sont fragiles et facilement perturbés par des facteurs environnementaux tels que la chaleur et le rayonnement électromagnétique.C'est là que la correction d'[erreur quantique](https://fastercapital.com/fr/mots-cle/erreur-quantique.html) entre en jeu. Le but de la correction d'[erreur quantique](https://fastercapital.com/fr/mots-cle/erreur-quantique.html) est de protéger les qubits contre le bruit et les autres erreurs.
+
 
 extrait [ordinateur-quantique](https://www.frenchweb.fr/comprendre-linformatique-quantique-ordinateur-quantique/331993)
 
 <img width="737" height="336" alt="image" src="https://github.com/user-attachments/assets/165c33ac-2674-4695-9e53-16837d989e16" />
+
+l’histoire de la mécanique quantique et de ses concepts fondamentaux.
+1. La genèse de la mécanique quantique.
+2. Que signifient superposition quantique et le fameux chat de Schrödinger ?
+les délicates tentatives d’interprétation de la théorie quantique.
+3. L’intrication quantique est au cœur des réflexions les plus fondamentales
+sur la mécanique quantique. Elle est aussi la clé de voûte de la « seconde
+révolution quantique ».
+4. La question du temps et de la causalité en physique quantique. Un sujet
+d’une actualité brûlante qui se mêle à la théorie de l’information.
+
+[Source](https://github.com/anumby-source/jouets/blob/main/M%C3%A9canique%20quantique.pdf)
 
 ### références
 

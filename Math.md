@@ -2,6 +2,16 @@
 
 Je me suis amusé ! Petites récréations mathématiques avec les jeux
 
+# résoudre des énigmes
+
+Résoudre un exercice mathématique revient à résoudre une énigme passionnante
+
+n personnes sont dans une salle
+chacun serre la main de ceux qu'il connaît
+Est-il possible que tous serrent un nombre de mains différent ?
+
+Combien y a t-il de façon de ranger p objets dans n tiroirs ?
+
 # Récréation quantique
 
 écouter Big bang avec Michel Devoret et Alain Aspect émission France Inter du 3 janvier 2026

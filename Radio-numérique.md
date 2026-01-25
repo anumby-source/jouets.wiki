@@ -10,7 +10,12 @@
 
 ## avec un navigateur
 
+tapez l'adresse
+
    https://radio.ea1iti.es/
+
+<img width="880" height="681" alt="image" src="https://github.com/user-attachments/assets/e87b10fe-2bf7-4c74-99db-d011c6c634db" />
+
 
 ## logiciel
 

@@ -17,11 +17,13 @@ tapez l'adresse
 <img width="880" height="681" alt="image" src="https://github.com/user-attachments/assets/e87b10fe-2bf7-4c74-99db-d011c6c634db" />
 
 
-## logiciel
+non testé
 
 <img width="499" height="217" alt="image" src="https://github.com/user-attachments/assets/4bc47e49-d856-4914-b051-63a8b63fe9b1" />
 
 https://www.rtl-sdr.com/rtl-sdr-radio-receiver-chrome/
+
+## par logiciel
 
 avec Kodi
 

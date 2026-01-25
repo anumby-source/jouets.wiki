@@ -8,6 +8,10 @@
 
 <img width="131" height="352" alt="image" src="https://github.com/user-attachments/assets/10711866-55fd-4d19-82c7-9448ebcfc474" />
 
+## avec un navigateur
+
+   https://radio.ea1iti.es/
+
 ## logiciel
 
 <img width="499" height="217" alt="image" src="https://github.com/user-attachments/assets/4bc47e49-d856-4914-b051-63a8b63fe9b1" />

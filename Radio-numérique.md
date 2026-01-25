@@ -29,7 +29,7 @@ avec Kodi
 
 <img width="495" height="294" alt="image" src="https://github.com/user-attachments/assets/54a5306c-ae40-45d9-8f98-3f6dd857a4c7" />
 
-
+http://esmasol.de/open-source/kodi-add-on-s/fm-radio-receiver/
 
 ### montage sous linux
 

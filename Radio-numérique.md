@@ -8,6 +8,18 @@
 
 <img width="131" height="352" alt="image" src="https://github.com/user-attachments/assets/10711866-55fd-4d19-82c7-9448ebcfc474" />
 
+## logiciel
+
+<img width="499" height="217" alt="image" src="https://github.com/user-attachments/assets/4bc47e49-d856-4914-b051-63a8b63fe9b1" />
+
+https://www.rtl-sdr.com/rtl-sdr-radio-receiver-chrome/
+
+avec Kodi
+
+<img width="495" height="294" alt="image" src="https://github.com/user-attachments/assets/54a5306c-ae40-45d9-8f98-3f6dd857a4c7" />
+
+
+
 ### montage sous linux
 
 <img width="643" height="325" alt="image" src="https://github.com/user-attachments/assets/8f62b832-89d3-4db2-a6e9-33c7aa22b62f" />

@@ -31,6 +31,10 @@ avec Kodi
 
 http://esmasol.de/open-source/kodi-add-on-s/fm-radio-receiver/
 
+installer
+
+    sudo apt-get install kodi-pvr-argustv
+
 ### montage sous linux
 
 <img width="643" height="325" alt="image" src="https://github.com/user-attachments/assets/8f62b832-89d3-4db2-a6e9-33c7aa22b62f" />

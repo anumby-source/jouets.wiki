@@ -25,7 +25,13 @@ https://www.rtl-sdr.com/rtl-sdr-radio-receiver-chrome/
 
 ## par logiciel
 
-avec Kodi
+### avec Kodi
+
+    flatpak install flathub tv.kodi.Kodi
+
+pour lancer Kodi
+
+    flatpak run tv.kodi.Kodi
 
 <img width="495" height="294" alt="image" src="https://github.com/user-attachments/assets/54a5306c-ae40-45d9-8f98-3f6dd857a4c7" />
 

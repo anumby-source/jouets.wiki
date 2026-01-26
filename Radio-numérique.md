@@ -56,6 +56,16 @@ sudo nano 20.rtlsdr.rules
 
 SUBSYSTEM=="usb", ATTRS{idVendor}=="0bda", ATTRS{idProduct}=="2838", GROUP="adm", MODE="0666", SYMLINK+="rtl_sdr"
 
+# DAB+
+
+https://aerogus.net/posts/enregistrer-multiplex-radio-dab/
+
+<img width="681" height="139" alt="image" src="https://github.com/user-attachments/assets/57d626c0-bc6f-4856-b638-f0253ea5a593" />
+
+la clé sdr utilisée
+
+<img width="451" height="349" alt="image" src="https://github.com/user-attachments/assets/b5317fed-ce3c-4385-a7bb-6e63c56a4a64" />
+
 # référence
 
 https://medium.com/poka-techblog/a-newbies-guide-to-software-defined-radios-on-kali-linux-part-1-fun-with-fm-radios-3a3589b78608

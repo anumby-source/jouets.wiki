@@ -35,6 +35,11 @@ installer
 
     sudo apt-get install kodi-pvr-argustv
 
+* Go to [Settings ▶ Add-ons ▶ My Add-ons ▶ PVR Clients](https://kodi.wiki/view/Settings/Services/Weather)
+* Open the Information page for the PVR add-on
+* Select Enable
+* From this page, you can also adjust the add-on settings using the configure button
+
 ### montage sous linux
 
 <img width="643" height="325" alt="image" src="https://github.com/user-attachments/assets/8f62b832-89d3-4db2-a6e9-33c7aa22b62f" />

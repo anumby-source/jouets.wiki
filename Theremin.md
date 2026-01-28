@@ -2,7 +2,15 @@
 
 ![image](https://github.com/arnaudrco/visio/assets/90700891/6c3d7d96-5ff9-4ac5-911c-82b24738ee91)
 
-# lumière
+# Theremine
+
+<img width="619" height="582" alt="image" src="https://github.com/user-attachments/assets/f5753287-a628-48aa-9420-52193f278791" />
+
+"Composé d'un boîtier électronique équipé de deux antennes, l'instrument a la particularité de produire de la musique sans être touché par l’instrumentiste. Dans sa version la plus répandue, la main droite commande la hauteur de la note, en faisant varier sa distance à l’antenne verticale. L’antenne horizontale, en forme de boucle, est utilisée pour faire varier le volume selon sa distance à la main gauche."
+
+source : wikipedia
+
+# orgue à lumière
 
 <img width="296" height="347" alt="image" src="https://github.com/user-attachments/assets/ebc0c44a-a409-46ab-985c-e6420b757fd6" />
 

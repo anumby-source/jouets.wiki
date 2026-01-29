@@ -26,5 +26,11 @@ ref : https://innovation.iha.unistra.fr/books/1-fablab-vos-projets/page/theremin
 
 <img width="536" height="286" alt="image" src="https://github.com/user-attachments/assets/4b96729c-4a01-4f33-9296-9186e60eee6c" />
 
+## fonctionnement
+
+Le son varie en fonction de la distance ; avec un capteur à ultrasons, lorsque le musicien enlève ses mains, les capteurs mesurent la distance jusqu’au plafond ; lorsque la distance dépasse une valeur prédéfinie, le son est coupé.
+
+<img width="541" height="263" alt="image" src="https://github.com/user-attachments/assets/5ccbba21-a3b7-4d89-9b9f-e82165f998a6" />
+
 
 https://projecthub.arduino.cc/tdelatorre/theremino-a-theremin-made-with-arduino-3e661f

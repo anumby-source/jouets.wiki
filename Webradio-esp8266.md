@@ -4,7 +4,7 @@ Des hauts parleurs ou des anciennes enceintes de PC recyclées en une radio inte
 
 # [webradio](https://github.com/arnaudrco/exemples/wiki/Webradio)
 
-montage facile avec un esp32S3 
+montage facile avec un esp32S3 et plus compliqué en ajoutant de la mémoire ( SDRAM ) sur un esp32 doté d'écran tactile
 
 # un montage avec un esp8266
 

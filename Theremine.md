@@ -12,9 +12,11 @@ source : wikipedia
 
 # orgue à lumière
 
+Montage d'un buzzer piezzo emettant un son dont la fréquence correspond à la luminosité percue par une photorésistance
+
 <img width="296" height="347" alt="image" src="https://github.com/user-attachments/assets/ebc0c44a-a409-46ab-985c-e6420b757fd6" />
 
-https://innovation.iha.unistra.fr/books/1-fablab-vos-projets/page/theremine-arduino
+ref : https://innovation.iha.unistra.fr/books/1-fablab-vos-projets/page/theremine-arduino
 
 # par ultrason
 

@@ -4,8 +4,13 @@ Des hauts parleurs ou des anciennes enceintes de PC recyclées en une radio inte
 
 # [webradio](https://github.com/arnaudrco/exemples/wiki/Webradio)
 
-# un montage ancien facile avec un esp8266 ou un esp32
+montage facile avec un esp32S3 
 
+# un montage avec un esp8266 ou un esp32
+
+montage ancien facile avec un esp8266 ou un esp32 sans mémoire spéciale ( SDRAM )
+
+<img width="383" height="483" alt="image" src="https://github.com/user-attachments/assets/f4da8055-e58a-4825-90ea-16a20f01c2a0" />
 
 ## [radio par internet](https://kevinsaye.wordpress.com/2021/03/03/using-an-esp8266-pcm5102a-for-an-mp3-internet-radio/) simple
 
@@ -29,8 +34,6 @@ le son est haché avec ce montage ancien esp8266 très simple ; esp8266 est trè
 * D8  Bck
 
 Sck est relié à la masse
-
-<img width="383" height="483" alt="image" src="https://github.com/user-attachments/assets/f4da8055-e58a-4825-90ea-16a20f01c2a0" />
 
 une page internet
 

@@ -2,7 +2,7 @@
 
 ![image](https://github.com/arnaudrco/visio/assets/90700891/6c3d7d96-5ff9-4ac5-911c-82b24738ee91)
 
-Il existe des versions commerciales de Theremin ; c'est amusant de construire son propre exemplaire avec des capteurs de lumière ou de distance 
+Comment jouer de la musique avec les mains ? Il existe des versions commerciales de Theremin ; c'est amusant de construire son propre exemplaire avec des capteurs de lumière ou de distance 
 
 <img width="324" height="155" alt="image" src="https://github.com/user-attachments/assets/cfec8ccd-c6a2-4bc5-b563-fcac546683f2" />
 

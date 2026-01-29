@@ -6,7 +6,7 @@ Des hauts parleurs ou des anciennes enceintes de PC recyclées en une radio inte
 
 montage facile avec un esp32S3 
 
-# un montage avec un esp8266 ou un esp32
+# un montage avec un esp8266
 
 montage ancien facile avec un esp8266 ou un esp32 sans mémoire spéciale ( SDRAM )
 
@@ -16,7 +16,9 @@ montage ancien facile avec un esp8266 ou un esp32 sans mémoire spéciale ( SDRA
 
 [code WebRadio](https://github.com/arnaudrco/exemples/tree/main/WebRadio)
 
-Le mode d'emploi est en anglais mais cette petite radio sans écran est facile à installer ; avec un esp32 à la place de esp8266 les performances sont correctes
+# un montage avec un esp32
+
+Le mode d'emploi est en anglais mais cette petite radio sans écran est facile à installer ; avec un esp32 à la place de esp8266 les performances sont correctes.
 
 * In Arduino add the ESP8266 Board Manger, discussed here: https://github.com/esp8266/Arduino/blob/master/README.md#using-git-version
 * In Arduino, add the library ESP8266Audio
@@ -50,3 +52,22 @@ le son est bien meilleur avec un esp32, les broches 22, 25 et 26
 * GPIO 26 Bck
 
 <img width="455" height="392" alt="image" src="https://github.com/user-attachments/assets/48f19002-14a6-4e67-a444-cb1a4d0cd050" />
+
+
+## construction 
+
+<img width="803" height="503" alt="image" src="https://github.com/user-attachments/assets/563072d1-b113-4df3-915e-7a012ba56169" />
+
+Télécharger avant audioI2S le [zip](https://github.com/schreibfaul1/ESP32-audioI2S) avant ; code [testé](https://github.com/arnaudrco/CROUS-micro-python/blob/main/jack.h)
+
+<img width="594" height="360" alt="image" src="https://github.com/user-attachments/assets/dfe13865-6c5a-4aff-8496-ab67b1e28831" />
+
+
+## logiciel
+
+<img width="670" height="517" alt="image" src="https://github.com/user-attachments/assets/73171380-597b-42af-b751-1974e4cf4b02" />
+
+MAX98357A (sortie haut parleur 3W) ou PCM5102a (sortie jack)
+
+<img width="354" height="216" alt="image" src="https://github.com/user-attachments/assets/396b09ae-e90e-4480-ba76-0d340b9fba5f" />
+

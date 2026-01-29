@@ -12,9 +12,9 @@ montage ancien facile avec un esp8266 ou un esp32 sans mémoire spéciale ( SDRA
 
 <img width="383" height="483" alt="image" src="https://github.com/user-attachments/assets/f4da8055-e58a-4825-90ea-16a20f01c2a0" />
 
-## [radio par internet](https://kevinsaye.wordpress.com/2021/03/03/using-an-esp8266-pcm5102a-for-an-mp3-internet-radio/) simple
-
 [code WebRadio](https://github.com/arnaudrco/exemples/tree/main/WebRadio)
+
+Source https://kevinsaye.wordpress.com/2021/03/03/using-an-esp8266-pcm5102a-for-an-mp3-internet-radio/
 
 # un montage avec un esp32
 

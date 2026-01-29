@@ -5,6 +5,8 @@
 Comment jouer de la musique avec les mains ? Il existe des versions commerciales de Theremin ; c'est amusant de construire son propre exemplaire avec des capteurs de lumière ou de distance 
 
 <img width="324" height="155" alt="image" src="https://github.com/user-attachments/assets/cfec8ccd-c6a2-4bc5-b563-fcac546683f2" />
+<img width="1500" height="1500" alt="image" src="https://github.com/user-attachments/assets/3d0d1150-2114-472d-8427-350a8d81efd3" />
+
 
 # Theremine
 

@@ -23,6 +23,11 @@ Montage d'un buzzer piezzo emettant un son dont la fréquence correspond à la l
 
 <img width="296" height="347" alt="image" src="https://github.com/user-attachments/assets/ebc0c44a-a409-46ab-985c-e6420b757fd6" />
 
+le montage utilise une photo resistance 
+
+<img width="551" height="589" alt="image" src="https://github.com/user-attachments/assets/331971c1-902d-4f6c-af41-d00e59723540" />
+
+
 ref : https://innovation.iha.unistra.fr/books/1-fablab-vos-projets/page/theremine-arduino
 
 # par ultrason

@@ -53,6 +53,8 @@ https://projecthub.arduino.cc/tdelatorre/theremino-a-theremin-made-with-arduino-
 
 # avec un laser
 
-<img width="510" height="541" alt="image" src="https://github.com/user-attachments/assets/b5e257ed-d58a-4197-a5f2-5599dd3257fc" />
+version en Python ; un télémètre laser calcule la distance 
+
+<img width="539" height="588" alt="image" src="https://github.com/user-attachments/assets/94c8c6c1-650d-4aac-8a87-a2a1041e4d56" />
 
 https://www.grzesina.de/az/theremin/magicmusic.pdf

@@ -57,4 +57,8 @@ version en Python ; un télémètre laser calcule la distance
 
 <img width="539" height="588" alt="image" src="https://github.com/user-attachments/assets/94c8c6c1-650d-4aac-8a87-a2a1041e4d56" />
 
+[CODE](https://github.com/anumby-source/jouets/blob/main/theremin-son/magic5.py)
+
+
+
 https://www.grzesina.de/az/theremin/magicmusic.pdf

@@ -50,3 +50,9 @@ Si vous n'avez pas l'amplificateur LM358 : version Buzzer branché sur D9
 
 
 https://projecthub.arduino.cc/tdelatorre/theremino-a-theremin-made-with-arduino-3e661f
+
+# avec un laser
+
+<img width="510" height="541" alt="image" src="https://github.com/user-attachments/assets/b5e257ed-d58a-4197-a5f2-5599dd3257fc" />
+
+https://www.grzesina.de/az/theremin/magicmusic.pdf

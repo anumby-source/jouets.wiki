@@ -44,5 +44,9 @@ montage sur arduino
 
 <img width="570" height="540" alt="image" src="https://github.com/user-attachments/assets/9dc60b8e-0688-483c-9e3b-feea4c4a07f0" />
 
+Si vous n'avez pas l'amplificateur LM358 : version Buzzer branché sur D9
+
+<img width="670" height="445" alt="image" src="https://github.com/user-attachments/assets/9a63f490-0826-4b3a-9b93-dd357e2a77d6" />
+
 
 https://projecthub.arduino.cc/tdelatorre/theremino-a-theremin-made-with-arduino-3e661f

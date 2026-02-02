@@ -10,14 +10,19 @@
 
 ## avec un navigateur
 
-tapez l'adresse
+### avec le navigateur BRAVE
+
+tapez l'adresse 
 
    https://radio.ea1iti.es/
 
-<img width="880" height="681" alt="image" src="https://github.com/user-attachments/assets/e87b10fe-2bf7-4c74-99db-d011c6c634db" />
+<img width="718" height="556" alt="image" src="https://github.com/user-attachments/assets/551ab8b1-c5f9-4ee8-87e5-2ccdeb1ab52e" />
 
+cliquez sur le bouton pour installer la clé TNT
 
-non testé
+### avec le navigateur CHROME 
+
+Cette application ne fonctionne plus ; l'application n'est plus supportée ; le logiciel etait vraiment bien construit
 
 <img width="499" height="217" alt="image" src="https://github.com/user-attachments/assets/4bc47e49-d856-4914-b051-63a8b63fe9b1" />
 

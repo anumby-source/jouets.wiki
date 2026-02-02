@@ -67,6 +67,15 @@ sudo nano 20.rtlsdr.rules
 
 SUBSYSTEM=="usb", ATTRS{idVendor}=="0bda", ATTRS{idProduct}=="2838", GROUP="adm", MODE="0666", SYMLINK+="rtl_sdr"
 
+### réception FM
+
+    rtl_fm -f 95.4e6 -M wbfm -s 200000 -r 48000 - | aplay -r 38400 -f S16_LE
+
+<img width="642" height="257" alt="image" src="https://github.com/user-attachments/assets/0112ca13-a6cf-495c-ab5b-40d47aa382a3" />
+
+
+https://doc.ubuntu-fr.org/rtl-sdr
+
 # DAB+
 
 https://aerogus.net/posts/enregistrer-multiplex-radio-dab/

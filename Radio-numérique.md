@@ -9,6 +9,12 @@ https://github.com/user-attachments/assets/658f5413-8a91-4c5b-872a-124bc629f6ab
 
 ## clé USB
 
+avec une clé rtl-sdr v2 un peu ancienne
+
+<img width="452" height="387" alt="image" src="https://github.com/user-attachments/assets/be1fdcdd-36f9-4d7b-baf0-ecc2e08cf203" />
+
+avec une simple clé TNT
+
 <img width="131" height="352" alt="image" src="https://github.com/user-attachments/assets/10711866-55fd-4d19-82c7-9448ebcfc474" />
 
 ## avec un navigateur

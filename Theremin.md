@@ -51,7 +51,7 @@ Si vous n'avez pas l'amplificateur LM358 : version Buzzer branché sur D9
 
 https://projecthub.arduino.cc/tdelatorre/theremino-a-theremin-made-with-arduino-3e661f
 
-# avec un laser
+# avec un LIDAR
 
 version en Python ; un télémètre laser calcule la distance 
 

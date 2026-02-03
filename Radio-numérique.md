@@ -85,19 +85,23 @@ SUBSYSTEM=="usb", ATTRS{idVendor}=="0bda", ATTRS{idProduct}=="2838", GROUP="adm"
 
 https://doc.ubuntu-fr.org/rtl-sdr
 
-### nrsc5
+### ecouter avec une ligne de commande
+
+nrsc5 est un lecteur FM en ligne de commande 
+
+    nrsc5 107.1 0
 
 https://github.com/theori-io/nrsc5
 
     sudo apt install git build-essential cmake autoconf libtool libao-dev libfftw3-dev librtlsdr-dev
-git clone https://github.com/theori-io/nrsc5.git
-cd nrsc5
-   mkdir build
-   cd build
-   cmake [options] ..
-   make
-  sudo make install
-  sudo ldconfig
+    git clone https://github.com/theori-io/nrsc5.git
+    cd nrsc5
+    mkdir build
+    cd build
+    cmake [options] ..
+    make
+    sudo make install
+    sudo ldconfig
 
 # DAB+
 

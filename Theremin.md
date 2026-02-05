@@ -40,7 +40,7 @@ Le son varie en fonction de la distance ; avec un capteur à ultrasons, lorsque 
 
 <img width="541" height="263" alt="image" src="https://github.com/user-attachments/assets/5ccbba21-a3b7-4d89-9b9f-e82165f998a6" />
 
-montage sur arduino
+montage sur arduino , le schéma ne correspond pas et l'ampli n'est pas celui du code proposé par le site arduino ; mais l'idée est bonne 
 
 <img width="570" height="540" alt="image" src="https://github.com/user-attachments/assets/9dc60b8e-0688-483c-9e3b-feea4c4a07f0" />
 

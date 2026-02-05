@@ -62,10 +62,9 @@ version en Python ; un télémètre laser calcule la distance
 
 <img width="539" height="588" alt="image" src="https://github.com/user-attachments/assets/94c8c6c1-650d-4aac-8a87-a2a1041e4d56" />
 
-buzzer sur broche 3 en attendant d'avoir un ampli ; il est très petit avec un esp32C3 
+buzzer sur broche 3 avec un ampli PAM8403 ; il est très petit avec un esp32C3 
 
-<img width="410" height="378" alt="image" src="https://github.com/user-attachments/assets/f758d641-3ea3-4312-8c44-82722fd4bbe0" />
-
+<img width="331" height="412" alt="image" src="https://github.com/user-attachments/assets/b92e0a60-449e-47cc-8d33-3a3af83e8cf0" />
 
 [CODE](https://github.com/anumby-source/jouets/blob/main/theremin-son/vl53)
 

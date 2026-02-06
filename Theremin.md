@@ -39,6 +39,11 @@ ref : https://innovation.iha.unistra.fr/books/1-fablab-vos-projets/page/theremin
 
 <img width="536" height="286" alt="image" src="https://github.com/user-attachments/assets/4b96729c-4a01-4f33-9296-9186e60eee6c" />
 
+avec un ampli PAM
+
+<img width="1077" height="722" alt="image" src="https://github.com/user-attachments/assets/4df17b0a-eab4-48a3-b892-77b473e6523e" />
+
+
 ## fonctionnement
 
 Le son varie en fonction de la distance ; avec un capteur à ultrasons, lorsque le musicien enlève ses mains, les capteurs mesurent la distance jusqu’au plafond ; lorsque la distance dépasse une valeur prédéfinie, le son est coupé.

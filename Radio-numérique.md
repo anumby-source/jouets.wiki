@@ -64,17 +64,15 @@ installer
 
 <img width="643" height="325" alt="image" src="https://github.com/user-attachments/assets/8f62b832-89d3-4db2-a6e9-33c7aa22b62f" />
 
-montage complique ; mode d'emploi https://wiki.quietlife.nl/manuals/hardware/sdr-gnu-linux 
+montage complique ; mode d'emploi https://wiki.quietlife.nl/manuals/hardware/sdr-gnu-linux ; cela marche en modifiant de pilote RTL2838 DVB-T
 
-RTL2838 DVB-T
+<img width="637" height="225" alt="image" src="https://github.com/user-attachments/assets/7b117087-d287-493f-91ba-6449ca9d22cc" />
 
-sudo apt-get install rtl-sdr
+    sudo apt-get install rtl-sdr
 
-rtl_test
+    rtl_test
 
-sudo nano 20.rtlsdr.rules
-
-SUBSYSTEM=="usb", ATTRS{idVendor}=="0bda", ATTRS{idProduct}=="2838", GROUP="adm", MODE="0666", SYMLINK+="rtl_sdr"
+Si le port USB est illisible, modifier les règles et relancer l'utilitaire systemctl
 
     sudo systemctl restart udev
 

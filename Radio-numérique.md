@@ -64,6 +64,7 @@ installer
 
 <img width="643" height="325" alt="image" src="https://github.com/user-attachments/assets/8f62b832-89d3-4db2-a6e9-33c7aa22b62f" />
 
+montage complique ; mode d'emploi https://wiki.quietlife.nl/manuals/hardware/sdr-gnu-linux 
 
 RTL2838 DVB-T
 
@@ -73,8 +74,9 @@ rtl_test
 
 sudo nano 20.rtlsdr.rules
 
-
 SUBSYSTEM=="usb", ATTRS{idVendor}=="0bda", ATTRS{idProduct}=="2838", GROUP="adm", MODE="0666", SYMLINK+="rtl_sdr"
+
+    sudo systemctl restart udev
 
 ### réception FM
 

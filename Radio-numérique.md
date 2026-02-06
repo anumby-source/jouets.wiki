@@ -66,8 +66,11 @@ installer
 
 montage complique ; mode d'emploi https://wiki.quietlife.nl/manuals/hardware/sdr-gnu-linux ; cela marche en modifiant de pilote RTL2838 DVB-T
 
-<img width="637" height="225" alt="image" src="https://github.com/user-attachments/assets/7b117087-d287-493f-91ba-6449ca9d22cc" />
+    sudo rmmod dvb_usb_rtl28xxu
 
+    sudo modprobe rtl2832_sdr
+
+Puis installer rtl-sdr
     sudo apt-get install rtl-sdr
 
     rtl_test

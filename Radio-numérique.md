@@ -89,7 +89,7 @@ https://doc.ubuntu-fr.org/rtl-sdr
 
 nrsc5 est un lecteur FM en ligne de commande 
 
-    nrsc5 107.1 0
+    nrsc5 95.4 0
 
 https://github.com/theori-io/nrsc5
 

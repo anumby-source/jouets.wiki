@@ -75,7 +75,11 @@ Puis installer rtl-sdr
 
     rtl_test
 
-Si le port USB est illisible, modifier les règles et relancer l'utilitaire systemctl
+Si le port USB est illisible, modifier les règles du fichier /etc/udev/rules.d/20.rtlsdr.rules
+
+    SUBSYSTEM=="usb", ATTRS{idVendor}=="0bda", ATTRS{idProduct}=="2832", GROUP="adm", MODE="0666", SYMLINK+="rtl
+
+relancer l'utilitaire systemctl
 
     sudo systemctl restart udev
 

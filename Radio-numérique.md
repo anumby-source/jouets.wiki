@@ -62,7 +62,9 @@ installer
 
 ### montage sous linux
 
-COmmentaire de Laurent : "il n'y a pas de solution mirable ; beaucoup de bidouille pour installer les pilotes ; prendre le blog rtl-sdr et installer gqrx"
+
+
+COmmentaire de Laurent : "il n'y a pas de solution mirable ; beaucoup de bidouille pour installer les pilotes ; prendre le blog rtl-sdr et installer [gqrx](https://github.com/gqrx-sdr/gqrx/releases)"
 
     https://www.rtl-sdr.com/
 

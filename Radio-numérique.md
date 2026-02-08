@@ -62,6 +62,10 @@ installer
 
 ### montage sous linux
 
+COmmentaire de Laurent : "il n'y a pas de solution mirable ; beaucoup de bidouille pour installer les pilotes ; prendre le blog rtl-sdr et installer gqrx"
+
+    https://www.rtl-sdr.com/
+
 <img width="643" height="325" alt="image" src="https://github.com/user-attachments/assets/8f62b832-89d3-4db2-a6e9-33c7aa22b62f" />
 
 montage complique ; mode d'emploi https://wiki.quietlife.nl/manuals/hardware/sdr-gnu-linux ; cela marche en modifiant de pilote RTL2838 DVB-T

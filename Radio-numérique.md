@@ -87,6 +87,11 @@ relancer l'utilitaire systemctl
 
     sudo systemctl restart udev
 
+les règles dans udev occasionnent des pannes ; appliquez la commande rm pour les supprimer 
+
+    cd /etc/udev/rules.d
+    rm 99-librtlsdr.rules
+
 ### réception FM
 
     rtl_fm -f 95.4e6 -M wbfm -s 200000 -r 48000 - | aplay -r 38400 -f S16_LE

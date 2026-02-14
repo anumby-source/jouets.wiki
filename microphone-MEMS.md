@@ -19,6 +19,11 @@ Pour jack PCM5100 l'entree DIN est branchée sur la sortie microphone SD ; le co
 
 [CODE](https://github.com/anumby-source/jouets/blob/main/inmp441/README.md)
 
+# Réception bluetooth
+
+<img width="310" height="314" alt="image" src="https://github.com/user-attachments/assets/35eb8d4b-0b39-405d-8306-2b49f69c2e07" />
+
+
 
 # Transmission de la voix
 

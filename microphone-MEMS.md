@@ -23,7 +23,16 @@ Pour jack PCM5100 l'entree DIN est branchée sur la sortie microphone SD ; le co
 
 <img width="310" height="314" alt="image" src="https://github.com/user-attachments/assets/35eb8d4b-0b39-405d-8306-2b49f69c2e07" />
 
+circuit à l'envers
 
+<img width="514" height="424" alt="image" src="https://github.com/user-attachments/assets/afc581d9-5273-435d-8a97-c3a236eefe06" />
+
+ESP Pin	I2S Signal	PCM5102 Pin
+* GPIO15	LRCK	LRCK
+* GPIO2	DATA	DIN
+* GPIO4	BCK	BCK
+
+https://hackaday.io/project/166122-esp32-as-bt-receiver-with-dsp-capabilities
 
 # Transmission de la voix
 

@@ -3,8 +3,19 @@
 
 # microphone [INMP441](https://github.com/anumby-source/jouets/wiki/INMP441)
 
+Comment enregistrer ou transmettre avec un microphone ? il existe des mm de très grande fidélité ; pour tester je branche un microphone sur une sortie jack PCM5100 en utilisant un esp32c3 "super mini"
 
 <img width="838" height="731" alt="image" src="https://github.com/user-attachments/assets/6917b96a-6ecc-4b7a-a901-e427ad687cb3" />
+
+* I2S_BCK_IO      0         // Serial clock (SCK)
+* I2S_WS_IO       1         // Word select (WS)
+* I2S_DATA_IN_IO  2         // Serial data (SD)
+
+Pour microphone 
+
+L/R mis à Vcc
+
+Pour jack PCM5100 l'entree DIN est branchée sur la sortie microphone SD ; le code affiche les données 
 
 [CODE](https://github.com/anumby-source/jouets/blob/main/inmp441/README.md)
 

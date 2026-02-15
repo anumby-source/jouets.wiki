@@ -35,7 +35,7 @@ ESP Pin	I2S Signal	PCM5102 Pin
 
 [CODE](https://github.com/anumby-source/jouets/tree/main/a2dp-i2s)
 
-https://hackaday.io/project/166122-esp32-as-bt-receiver-with-dsp-capabilities
+https://github.com/pschatzmann/arduino-audio-tools
 
 # Transmission de la voix
 

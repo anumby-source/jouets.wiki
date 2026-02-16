@@ -2,7 +2,7 @@
 
 ![image](https://github.com/arnaudrco/visio/assets/90700891/6c3d7d96-5ff9-4ac5-911c-82b24738ee91)
 
-Avec les deux mains Theremine pour jouer de la musique et piano de l'autre main : cela amuse beaucoup les enfants !
+Avec les deux mains Theremine pour jouer de la musique et piano de l'autre main ; l'enceinte est récupérée sur un vieux PC et le capteur (modèle ultrason) est tout au fond : cela amuse beaucoup les enfants !
 
 <img width="737" height="576" alt="image" src="https://github.com/user-attachments/assets/3385d83a-3be6-4998-9b96-bc7fce20e611" />
 

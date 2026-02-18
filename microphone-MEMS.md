@@ -15,9 +15,9 @@ MAX LRC <> WS INMP
 
 la bibliothèque i2s est bien documentée  https://dronebotworkshop.com/esp32-i2s/
 
-# microphone [INMP441](https://github.com/anumby-source/jouets/wiki/INMP441)
+# microphone [INMP441](https://github.com/anumby-source/jouets/wiki/INMP441) sur prise jack
 
-Comment enregistrer ou transmettre avec un microphone ? il existe des mm de très grande fidélité ; pour tester je branche un microphone sur une sortie jack PCM5100 en utilisant un esp32c3 "super mini"
+Comment enregistrer ou transmettre avec un microphone ? il existe des micros de très grande fidélité ; pour tester je branche un microphone sur une sortie jack PCM5100 en utilisant un esp32c3 "super mini"
 
 <img width="838" height="731" alt="image" src="https://github.com/user-attachments/assets/6917b96a-6ecc-4b7a-a901-e427ad687cb3" />
 
@@ -64,6 +64,8 @@ utilisation du micro INMP441
 <img width="438" height="514" alt="image" src="https://github.com/user-attachments/assets/964b4909-d179-4b77-9d66-6e7287c7a3e8" />
 
 https://www.instructables.com/ESP32-Mic-Testing-With-INMP441-and-DumbDisplay/
+
+## génération de code avec IA
 
 Solution : ESP32 en périphérique Bluetooth (BLE ou A2DP)
 1. Configurer l'ESP32 :
@@ -120,5 +122,5 @@ Smartphone
 3. Utilise une app audio (ex : "SoundSource" sur iOS/Android) pour écouter.
 
 Alternative : BLE avec app dédiée
-Si A2DP ne fonctionne pas, utilise BLE pour envoyer l'audio à une app spécifique (ex : "BLE Microphone" sur Play Store).
+Si A2DP ne fonctionne pas, utiliser BLE pour envoyer l'audio à une app spécifique (ex : "BLE Microphone" sur Play Store).
 

@@ -10,9 +10,9 @@ MAX LRC <> WS INMP
 
 <img width="599" height="444" alt="image" src="https://github.com/user-attachments/assets/847dbdf6-cd1b-4356-8a72-f25bb342a41d" />
 
-<img width="632" height="252" alt="image" src="https://github.com/user-attachments/assets/ee18edc4-6b10-4f89-98cc-5dabb441c0c7" />
+la boucle
 
-
+<img width="1024" height="408" alt="image" src="https://github.com/user-attachments/assets/06cbff66-08e7-4074-a5d7-a683ce2913b7" />
 
 la bibliothèque "pschatzmann" est bien documentée  https://github.com/pschatzmann/arduino-audio-tools
 

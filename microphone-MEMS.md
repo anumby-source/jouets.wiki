@@ -10,10 +10,11 @@ MAX LRC <> WS INMP
 
 <img width="599" height="444" alt="image" src="https://github.com/user-attachments/assets/847dbdf6-cd1b-4356-8a72-f25bb342a41d" />
 
+<img width="632" height="252" alt="image" src="https://github.com/user-attachments/assets/ee18edc4-6b10-4f89-98cc-5dabb441c0c7" />
 
 
 
-la bibliothèque i2s est bien documentée  https://dronebotworkshop.com/esp32-i2s/
+la bibliothèque "pschatzmann" est bien documentée  https://github.com/pschatzmann/arduino-audio-tools
 
 # microphone [INMP441](https://github.com/anumby-source/jouets/wiki/INMP441) sur prise jack
 

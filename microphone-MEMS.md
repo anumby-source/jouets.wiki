@@ -12,7 +12,7 @@ la boucle
 
 la bibliothèque "pschatzmann" est bien documentée  https://github.com/pschatzmann/arduino-audio-tools
 
-# microphone [INMP441](https://github.com/anumby-source/jouets/wiki/INMP441) sur prise jack
+# microphone INMP441 sur prise jack
 
 Comment enregistrer ou transmettre avec un microphone ? il existe des micros de très grande fidélité ; pour tester je branche un microphone sur une sortie jack PCM5100 en utilisant un esp32c3 "super mini"
 

@@ -5,8 +5,8 @@
 pour réaliser une boucle pour ecouter le micro et sortir sur un haut parleur : je réalise une boucle de lecture du micro vers l'ampli en reliant la sortie SD est reliée à l'entrée Din de l'ampli
 
 
-MAX LRC <> WS INMP
-    B   <> SCK 
+* MAX LRC <> WS INMP
+*     B   <> SCK 
 
 <img width="599" height="444" alt="image" src="https://github.com/user-attachments/assets/847dbdf6-cd1b-4356-8a72-f25bb342a41d" />
 

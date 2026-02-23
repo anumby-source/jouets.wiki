@@ -52,6 +52,19 @@ ESP Pin	I2S Signal	PCM5102 Pin
 
 https://github.com/pschatzmann/arduino-audio-tools
 
+## réglage du son
+
+avec la bibliothèque audio  
+
+    audio.setVolume(6); // 0...21
+
+le réglage n'est pas linéaire ; pschatzmann propose un réglage exponentiel ; le wiki est très bien fait 
+
+<img width="399" height="301" alt="image" src="https://github.com/user-attachments/assets/b3bb19bd-31e8-447a-b737-c67125bd4550" />
+
+https://github.com/pschatzmann/ESP32-A2DP/wiki/Volume-Control
+
+
 # Transmission de la voix
 
 <img width="328" height="235" alt="image" src="https://github.com/user-attachments/assets/d18f3856-bddb-4198-84ea-6cdc87a00f82" />

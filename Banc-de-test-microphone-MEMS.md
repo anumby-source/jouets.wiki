@@ -134,3 +134,11 @@ Smartphone
 Alternative : BLE avec app dédiée
 Si A2DP ne fonctionne pas, utiliser BLE pour envoyer l'audio à une app spécifique (ex : "BLE Microphone" sur Play Store).
 
+# Comprendre le bus I2S
+
+Il faut disposer d'un oscilloscope  ; pour les 3 signaux SD ( serial data ) SCK ( horloge ) et WS ( mots transmis ) le signal a une fréquence de 174 KHz et seulement de 17 KHz pour WS 
+
+<img width="780" height="585" alt="image" src="https://github.com/user-attachments/assets/05c739e7-9737-4111-96fd-da07be4f98d5" />
+
+Lire [comprendre-le-fonctionnement](https://github.com/arnaudrco/exemples/wiki/Webradio#comprendre-le-fonctionnement)
+

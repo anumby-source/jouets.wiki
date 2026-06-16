@@ -6,6 +6,8 @@ Comment réaliser soi-même une box TV ? Ma box est en location et tombe souvent
 
 1. Matériel
 
+[Raspberry Pi](https://github.com/anumby-source/jouets/wiki/Raspberry-Pi)
+
 <img width="411" height="203" alt="image" src="https://github.com/user-attachments/assets/ba8e3bc8-86df-4656-8b00-fa46e81b25b9" />
 
 

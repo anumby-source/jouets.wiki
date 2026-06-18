@@ -8,6 +8,7 @@ Comment réaliser soi-même une box TV ? Ma box est en location et tombe souvent
 
 <img width="738" height="306" alt="image" src="https://github.com/user-attachments/assets/8fc0d0a3-2301-42d2-a0a6-14631d3653db" />
 
+https://konstakang.com/devices/rpi4/LineageOS23-ATV/
 
 1. Matériel
 

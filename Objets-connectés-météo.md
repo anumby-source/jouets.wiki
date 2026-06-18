@@ -4,6 +4,8 @@
 
 Après la construction de jouets, nous allons ajouter une connexion WIFI. Une multitude de nouvelles applications sont possibles !
 
+# [Station météo](https://github.com/arnaudrco/exemples/wiki/Afficheur-meteo)
+
 # [Objets-connectés](https://github.com/arnaudrco/exemples/wiki/Domotique)
 
 https://github.com/arnaudrco/exemples/blob/main/clique-et-connect/click-and-connect.pdf

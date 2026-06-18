@@ -1,6 +1,8 @@
 8 dépôts github : [exemples-de-montages](https://github.com/arnaudrco/exemples/wiki) [festisol](https://github.com/arnaudUrco/festisol/wiki) [CROUS-micro-python](https://github.com/arnaudrco/CROUS-micro-python/wiki) [piano](https://github.com/arnaudrco/piano-pour-adulte-debutant/wiki) [visio](https://github.com/arnaudrco/visio/wiki) anumby [jouets](https://github.com/anumby-source/jouets/wiki) [developpement-voiture](https://github.com/anumby-source/developpement-voiture/wiki)  [raspberry-pico](https://github.com/anumby-source/raspberry-pico/wiki) Blog ateliers numériques [Repair Café d'Orsay](https://www.repaircafe-orsay.org/category/blog/) 
 
-Après la construction de jouets, nous allons ajouter une connexion WIFI. Une multitudes de nouvelles applications sont possibles !
+"Les stations « Star Météo » de La Crosse Technology n'afficheront plus jamais les prévisions de de Météo-France, a confirmé le 1er juin 2026 l'entreprise américaine. Les particuliers lésés n'ont plus qu'à se tourner vers un nouvel appareil… à leurs propres frais."
+
+Après la construction de jouets, nous allons ajouter une connexion WIFI. Une multitude de nouvelles applications sont possibles !
 
 # [Objets-connectés](https://github.com/arnaudrco/exemples/wiki/Domotique)
 
@@ -22,6 +24,7 @@ réaliser une station météo avec une rose-des-vents
 
 Pages connexes
 
+1.[LED-multicolore](https://github.com/arnaudrco/exemples/wiki/Une-lampe-connect%C3%A9e-LED-multicolore)
 1. [Capteurs](https://github.com/arnaudrco/exemples/wiki/Capteurs)
 1. [Afficheurs](https://github.com/arnaudrco/exemples/wiki/Les-afficheurs)
 1. [Actionneurs](https://github.com/arnaudrco/exemples/wiki/servomoteurs)

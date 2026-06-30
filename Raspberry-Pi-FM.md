@@ -5,10 +5,6 @@ arrêt de la FM pour passer au DAB+ ; une webradio montée sur un rapberry pour 
 
 https://www.framboise314.fr/le-raspberry-pi-comme-emetteur-fm-experimental/
 
-L'antenne est à brancher sur GPIO04
-
-<img width="563" height="576" alt="image" src="https://github.com/user-attachments/assets/428dc2fd-979e-4127-bf33-f3ed219807f4" />
-
 
     cd /home/pi
     sudo apt-get install ffmpeg sox oggfwd
@@ -24,9 +20,7 @@ lancer l'émission avec
 
     sudo ./pi_fm_rds
 
-
-
-
+L'antenne est à brancher sur GPIO04
 
 <img width="563" height="576" alt="image" src="https://github.com/user-attachments/assets/17282fad-c17f-4cbd-919a-a6bc428310df" />
 

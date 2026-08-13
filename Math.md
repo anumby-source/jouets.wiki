@@ -2,6 +2,32 @@
 
 Je me suis amusé ! Petites récréations mathématiques avec les jeux
 
+# Eclipse solaire
+
+Ne pas regarder le soleil sans protection
+
+## Projecteur à sténopé 
+
+carton, papier et stylo
+
+<img width="640" height="511" alt="image" src="https://github.com/user-attachments/assets/8b258576-a12a-4259-a2ae-c4cab7d2654d" />
+
+## Passoire
+
+<img width="395" height="338" alt="image" src="https://github.com/user-attachments/assets/9aa4d06c-4fa4-455d-8688-946905c9e307" />
+
+chaque trou est une projection de l'éclipse
+
+<img width="459" height="339" alt="image" src="https://github.com/user-attachments/assets/d6a51b9b-6964-40f8-88b4-2e5d8b732a66" />
+
+
+source https://www.bbc.com/afrique/articles/cp8epyem4zko
+
+2 lunettes solaires pour voir l'éclipse
+
+<img width="620" height="298" alt="image" src="https://github.com/user-attachments/assets/8de4eabb-0e1b-4580-b919-17967a48aa0d" />
+
+
 # résoudre des énigmes
 
 Résoudre un exercice mathématique revient à résoudre une énigme passionnante

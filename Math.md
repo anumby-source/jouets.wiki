@@ -35,6 +35,8 @@ principe d'une lunette polarisante
 
 <img width="673" height="342" alt="image" src="https://github.com/user-attachments/assets/a5413ef3-9081-4dee-bee1-ed90f3d10090" />
 
+2 lunettes solaires croisées à 90° filtrent la lumière : pratique pour voir l'éclipse
+
 # résoudre des énigmes
 
 Résoudre un exercice mathématique revient à résoudre une énigme passionnante

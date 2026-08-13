@@ -20,13 +20,20 @@ chaque trou est une projection de l'éclipse
 
 <img width="459" height="339" alt="image" src="https://github.com/user-attachments/assets/d6a51b9b-6964-40f8-88b4-2e5d8b732a66" />
 
+boite complète
+
+<img width="672" height="500" alt="image" src="https://github.com/user-attachments/assets/12c7f2a1-110d-47eb-8eb2-da9b064f1859" />
+
 
 source https://www.bbc.com/afrique/articles/cp8epyem4zko
 
-2 lunettes solaires pour voir l'éclipse
+## 2 lunettes polarisantes 
 
 <img width="620" height="298" alt="image" src="https://github.com/user-attachments/assets/8de4eabb-0e1b-4580-b919-17967a48aa0d" />
 
+principe d'une lunette polarisante
+
+<img width="673" height="342" alt="image" src="https://github.com/user-attachments/assets/a5413ef3-9081-4dee-bee1-ed90f3d10090" />
 
 # résoudre des énigmes
 

@@ -12,6 +12,10 @@ carton, papier et stylo
 
 <img width="640" height="511" alt="image" src="https://github.com/user-attachments/assets/8b258576-a12a-4259-a2ae-c4cab7d2654d" />
 
+boite complète
+
+<img width="672" height="500" alt="image" src="https://github.com/user-attachments/assets/12c7f2a1-110d-47eb-8eb2-da9b064f1859" />
+
 ## Passoire
 
 <img width="395" height="338" alt="image" src="https://github.com/user-attachments/assets/9aa4d06c-4fa4-455d-8688-946905c9e307" />
@@ -19,10 +23,6 @@ carton, papier et stylo
 chaque trou est une projection de l'éclipse
 
 <img width="459" height="339" alt="image" src="https://github.com/user-attachments/assets/d6a51b9b-6964-40f8-88b4-2e5d8b732a66" />
-
-boite complète
-
-<img width="672" height="500" alt="image" src="https://github.com/user-attachments/assets/12c7f2a1-110d-47eb-8eb2-da9b064f1859" />
 
 
 source https://www.bbc.com/afrique/articles/cp8epyem4zko

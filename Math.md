@@ -4,6 +4,8 @@ Je me suis amusé ! Petites récréations mathématiques avec les jeux
 
 # Eclipse solaire
 
+carte Éclipse solaire du 2 août 2027 (Wikipédia)
+
 <img width="728" height="729" alt="image" src="https://github.com/user-attachments/assets/785ea841-c529-4fef-86ca-61ebe7b5278c" />
 
 Ne pas regarder le soleil sans protection

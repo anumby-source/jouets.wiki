@@ -41,7 +41,7 @@ principe d'une lunette polarisante
 
 2 lunettes solaires croisées à 90° filtrent la lumière : pratique pour voir l'éclipse
 
-<img width="447" height="318" alt="image" src="https://github.com/user-attachments/assets/579da2c3-aae1-4b52-a531-dfc983919b75" />
+<img width="447" height="318" alt="image" src="https://github.com/user-attachments/assets/32dc2d66-da6e-4e17-afc7-63f554420cb8" />
 
 # résoudre des énigmes
 

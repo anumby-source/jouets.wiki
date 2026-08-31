@@ -24,7 +24,9 @@ réaliser une station météo avec une rose-des-vents
 
 ![co](https://github.com/arnaudrco/exemples/blob/main/clique-et-connect/rose-des%20vents.gif)
 
-Pages connexes
+# Liens
+
+* [balise LORA](https://github.com/arnaudrco/exemples/blob/main/LORA-blink/README.md)
 
 1. [LED-multicolore](https://github.com/arnaudrco/exemples/wiki/Une-lampe-connect%C3%A9e-LED-multicolore)
 1. [Capteurs](https://github.com/arnaudrco/exemples/wiki/Capteurs)

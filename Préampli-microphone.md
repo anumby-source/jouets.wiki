@@ -13,6 +13,6 @@ Il est possible de monter un bargraphe
 <img width="218" height="182" alt="image" src="https://github.com/user-attachments/assets/9de9f600-1f05-47b6-aa94-ec6a16b118f4" />
 
 
-[montage-avec-bargraphe](https://github.com/arnaudrco/festisol/wiki#montage-avec-microphone)
-
+* [montage-avec-bargraphe](https://github.com/arnaudrco/festisol/wiki#montage-avec-microphone)
+* [INMP441](https://github.com/arnaudrco/CROUS-micro-python/wiki/INMP441)
 

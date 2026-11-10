@@ -2,10 +2,6 @@
 
 Des hauts parleurs ou des anciennes enceintes de PC recyclées en une radio internet 
 
-# [webradio](https://github.com/arnaudrco/exemples/wiki/Webradio)
-
-montage facile avec un esp32S3 et plus compliqué en ajoutant de la mémoire ( SDRAM ) sur un esp32 doté d'écran tactile
-
 # un montage avec un esp8266
 
 montage ancien facile avec un esp8266 ou un esp32 sans mémoire spéciale ( SDRAM )
@@ -74,3 +70,7 @@ MAX98357A (sortie haut parleur 3W) ou PCM5102a (sortie jack)
 
 <img width="354" height="216" alt="image" src="https://github.com/user-attachments/assets/396b09ae-e90e-4480-ba76-0d340b9fba5f" />
 
+# Liens
+
+* [webradio](https://github.com/arnaudrco/exemples/wiki/Webradio)
+* [Webradio-avec-affichage](https://github.com/arnaudrco/exemples/wiki/Webradio-avec-affichage)

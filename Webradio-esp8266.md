@@ -4,7 +4,7 @@ Des hauts parleurs ou des anciennes enceintes de PC recyclées en une radio inte
 
 # un montage avec un esp8266
 
-montage ancien facile avec un esp8266 ou un esp32 sans mémoire spéciale ( SDRAM )
+montage ancien facile avec un esp8266 ou un esp32 sans mémoire spéciale
 
 <img width="383" height="483" alt="image" src="https://github.com/user-attachments/assets/f4da8055-e58a-4825-90ea-16a20f01c2a0" />
 

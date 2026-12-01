@@ -20,7 +20,7 @@ voici le montage
 
 <img width="396" height="390" alt="image" src="https://github.com/user-attachments/assets/f84ecc15-da5a-4b9b-8025-d8915bd123f7" />
 
-
+[CODE](https://github.com/anumby-source/jouets/blob/main/guirlande-vintage/README.MD)
 
 1. [Jeux informatiques anciens](https://github.com/arnaudrco/exemples/wiki/Jeux-anciens)
 1. [ludothèque](https://github.com/arnaudrco/exemples/wiki/Ludoth%C3%A8que)

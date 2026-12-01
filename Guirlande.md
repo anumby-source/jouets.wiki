@@ -4,11 +4,15 @@ Dépôts [exemples](https://github.com/arnaudrco/exemples/wiki) [festisol](https
 
 # Guirlande vélo
 
+Réaliser des guirlandes programmées avec un arduino : très facile avec des bibliothèques de neopixel ou fastLED !
+
 ## Arduino
 
 <img width="760" height="630" alt="image" src="https://github.com/user-attachments/assets/9b308537-3009-4380-917b-c24ff7f1e1c7" />
 
 ## esp
+
+Le montage n'accepte pas toutes les LEDs ; esp01 a une sortie GPIO2 en 3.3V ; il existe un support très petit 
 
 <img width="199" height="181" alt="image" src="https://github.com/user-attachments/assets/745d397b-7c46-4ac8-9ac3-0428251ff573" />
 

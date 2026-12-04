@@ -6,6 +6,10 @@ Bandeaux de LEDs multicolores
 
 <img width="297" height="264" alt="image" src="https://github.com/user-attachments/assets/88b9c0b4-8004-407c-a34c-0a71ee69bf57" />
 
+chaque LED est programmable : cela donne de belles animations
+
+<img width="380" height="428" alt="image" src="https://github.com/user-attachments/assets/828abcbd-8d76-46ec-a89a-362348a33044" />
+
 
 # Guirlande vélo
 

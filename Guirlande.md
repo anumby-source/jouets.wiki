@@ -8,8 +8,7 @@ Bandeaux de LEDs multicolores
 
 chaque LED est programmable : cela donne de belles animations
 
-<img width="380" height="428" alt="image" src="https://github.com/user-attachments/assets/828abcbd-8d76-46ec-a89a-362348a33044" />
-
+<img width="221" height="261" alt="image" src="https://github.com/user-attachments/assets/39ee89a9-ca47-4c38-ba1a-1489df2a91d1" />
 
 # Guirlande vélo
 

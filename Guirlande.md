@@ -2,6 +2,11 @@ Dépôts [exemples](https://github.com/arnaudrco/exemples/wiki) [festisol](https
 
 ![image](https://github.com/arnaudrco/visio/assets/90700891/6c3d7d96-5ff9-4ac5-911c-82b24738ee91)
 
+Bandeaux de LEDs multicolores
+
+<img width="297" height="264" alt="image" src="https://github.com/user-attachments/assets/88b9c0b4-8004-407c-a34c-0a71ee69bf57" />
+
+
 # Guirlande vélo
 
 Réaliser des guirlandes programmées avec un arduino : très facile avec des bibliothèques de neopixel ou fastLED !

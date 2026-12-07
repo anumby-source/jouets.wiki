@@ -2,6 +2,19 @@
 
 Je me suis amusé ! Petites récréations mathématiques avec les jeux
 
+# Inégalités de Bell
+
+Alain Aspect a reçu le prix Nobel 
+
+<img width="365" height="136" alt="image" src="https://github.com/user-attachments/assets/8b493b90-699b-43ac-84ea-baaa884f60e3" />
+
+dispositif expérimental
+
+<img width="1046" height="491" alt="image" src="https://github.com/user-attachments/assets/bf58c7f4-3277-432d-9a38-b235cf146e5b" />
+
+
+[Bell](https://github.com/anumby-source/jouets/blob/main/Des%20ine%CC%81galite%CC%81s%20de%20Bell_compresse%CC%81.pdf)
+
 # Eclipse solaire
 
 carte Éclipse solaire du 2 août 2027 (Wikipédia)

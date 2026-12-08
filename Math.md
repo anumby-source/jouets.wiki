@@ -22,7 +22,7 @@ Alain Aspect a reçu le prix Nobel de physique pour ses travaux sur l’intricat
 
 ## inégalités mathématiques
 
-Merci à Pascal pour ta démonstration mathématique sur la violation des inégalités mathématiques et le calcul de l'angle optimal
+Merci Pascal pour ta démonstration mathématique sur la violation des inégalités mathématiques et le calcul de l'angle optimal
 
 [Bell](https://github.com/anumby-source/jouets/blob/main/Des%20ine%CC%81galite%CC%81s%20de%20Bell_compresse%CC%81.pdf)
 

@@ -12,11 +12,11 @@ Avoir des jumeaux ? c'est très facile d'avoir des photons jumeaux ("intriqués"
 
 Source https://fr.wikipedia.org/wiki/Intrication_quantique
 
-Alain Aspect a reçu le prix Nobel pour ses travaux 
+Alain Aspect a reçu le prix Nobel de physique pour ses travaux sur l’intrication quantique en 2022  
 
 <img width="365" height="136" alt="image" src="https://github.com/user-attachments/assets/8b493b90-699b-43ac-84ea-baaa884f60e3" />
 
-dispositif expérimental
+## dispositif expérimental
 
 <img width="1046" height="491" alt="image" src="https://github.com/user-attachments/assets/bf58c7f4-3277-432d-9a38-b235cf146e5b" />
 

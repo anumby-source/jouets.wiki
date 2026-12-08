@@ -4,7 +4,15 @@ Je me suis amusé ! Petites récréations mathématiques avec les jeux
 
 # Inégalités de Bell
 
-Alain Aspect a reçu le prix Nobel 
+## Photos jumeaux
+
+Avoir des jumeaux ? c'est très facile d'avoir des photons jumeaux ("intriqués") : ils sont générés avec un cristal . Après leur fabrication, les jumeaux gardent la mémoire de leur état ("spin") présentent des [états quantiques](https://fr.wikipedia.org/wiki/%C3%89tat_quantique) dépendant l'un de l'autre quelle que soit la distance qui les sépare !
+
+<img width="247" height="318" alt="image" src="https://github.com/user-attachments/assets/94ecb018-741b-4fcd-a0c4-d79b40b54a6b" />
+
+Source https://fr.wikipedia.org/wiki/Intrication_quantique
+
+Alain Aspect a reçu le prix Nobel pour ses travaux 
 
 <img width="365" height="136" alt="image" src="https://github.com/user-attachments/assets/8b493b90-699b-43ac-84ea-baaa884f60e3" />
 

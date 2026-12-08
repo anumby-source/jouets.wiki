@@ -26,6 +26,8 @@ Merci Pascal pour ta démonstration mathématique sur la violation des inégalit
 
 [Bell](https://github.com/anumby-source/jouets/blob/main/Des%20ine%CC%81galite%CC%81s%20de%20Bell_compresse%CC%81.pdf)
 
+Lire plus loin "ordinateur quantique"
+
 # Eclipse solaire
 
 carte Éclipse solaire du 2 août 2027 (Wikipédia)

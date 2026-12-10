@@ -24,9 +24,7 @@ Alain Aspect a reçu le prix Nobel de physique pour ses travaux sur l’intricat
 
 Merci Pascal pour ta démonstration mathématique sur la violation des inégalités mathématiques et le calcul de l'angle optimal
 
-[Bell](https://github.com/anumby-source/jouets/blob/main/Des%20ine%CC%81galite%CC%81s%20de%20Bell_compresse%CC%81.pdf)
-
-Depuis sa formalisation théorique (au milieu des années 1920), la physique quantique
+"Depuis sa formalisation théorique (au milieu des années 1920), la physique quantique
 conduit à des prédictions qui heurtent pour certaines d'entre elles le sens commun.
 Ainsi, deux particules créées simultanément à partir d'une même source sont dans un
 état dit "intriqué", le résultat d'une mesure sur l'une étant corrélé à celui d'une mesure
@@ -44,10 +42,12 @@ cachées" communes aux deux particules et qui permettent d'expliquer les corrél
 observées une fois que l'éloignement entre elles a eu lieu; ces variables sont dites
 "cachées" car peu accessibles à la mesure, cette dernière pouvant ne donner que des
 résultats statistiques d'ensemble seuls décrits par la théorie quantique, sans forcément
-permettre d'accéder à la réalité ultime des particules.
+permettre d'accéder à la réalité ultime des particules."
 
 [1] "Can Quantum-Mechanical Description of Physical Reality Be Considered Complete ?"
 Einstein, Podolsky, Rosen , Physical Review, vol. 47, 1935
+
+[Bell](https://github.com/anumby-source/jouets/blob/main/Des%20ine%CC%81galite%CC%81s%20de%20Bell_compresse%CC%81.pdf)
 
 Lire plus loin "ordinateur quantique"
 

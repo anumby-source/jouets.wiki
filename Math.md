@@ -1,4 +1,4 @@
-8 dépôts github : [exemples-de-montages](https://github.com/arnaudrco/exemples/wiki) [festisol](https://github.com/arnaudrco/festisol/wiki) [CROUS-micro-python](https://github.com/arnaudrco/CROUS-micro-python/wiki) [piano](https://github.com/arnaudrco/piano-pour-adulte-debutant/wiki) [visio](https://github.com/arnaudrco/visio/wiki) anumby [jouets](https://github.com/anumby-source/jouets/wiki) [developpement-voiture](https://github.com/anumby-source/developpement-voiture/wiki)  [raspberry-pico](https://github.com/anumby-source/raspberry-pico/wiki) Blog ateliers numériques [Repair Café d'Orsay](https://www.repaircafe-orsay.org/category/blog/ateliers-numeriques-blog/) 
+Dépôts [exemples](https://github.com/arnaudrco/exemples/wiki) [festisol](https://github.com/arnaudrco/festisol/wiki) [CROUS](https://github.com/arnaudrco/CROUS-micro-python/wiki) [piano](https://github.com/arnaudrco/piano-pour-adulte-debutant/wiki) [visio](https://github.com/arnaudrco/visio/wiki)  [jeux](https://github.com/anumby-source/jouets/wiki) [developpement](https://github.com/anumby-source/developpement-voiture/wiki) [raspberry](https://github.com/anumby-source/raspberry-pico/wiki) [Blog](https://www.repaircafe-orsay.org/category/blog/)
 
 Je me suis amusé ! Petites récréations mathématiques avec les jeux
 
@@ -25,6 +25,26 @@ Alain Aspect a reçu le prix Nobel de physique pour ses travaux sur l’intricat
 Merci Pascal pour ta démonstration mathématique sur la violation des inégalités mathématiques et le calcul de l'angle optimal
 
 [Bell](https://github.com/anumby-source/jouets/blob/main/Des%20ine%CC%81galite%CC%81s%20de%20Bell_compresse%CC%81.pdf)
+
+Depuis sa formalisation théorique (au milieu des années 1920), la physique quantique
+conduit à des prédictions qui heurtent pour certaines d'entre elles le sens commun.
+Ainsi, deux particules créées simultanément à partir d'une même source sont dans un
+état dit "intriqué", le résultat d'une mesure sur l'une étant corrélé à celui d'une mesure
+sur l'autre, ceci quelle que soit a priori la distance qui sépare les deux particules : cette
+corrélation semble violer, soit le principe relativiste d'une vitesse maximum (égale à la
+vitesse de la lumière) pour la transmission de matière ou d'information, soit le postulat
+de réalité locale (un système physique observable est borné par un domaine d'espace-
+temps à l'intérieur duquel se déroulent les phénomènes et expériences, sans
+interférence de l'extérieur).
+Refusant alors chacune de ces deux transgressions, Einstein en arrive à penser en
+1935 [1] , à l'inverse du physicien Bohr, que le formalisme quantique est incomplet, qu'il
+manque des éléments à cette théorie, appelés souvent par la suite des "variables
+cachées" communes aux deux particules et qui permettent d'expliquer les corrélations
+observées une fois que l'éloignement entre elles a eu lieu; ces variables sont dites
+"cachées" car peu accessibles à la mesure, cette dernière pouvant ne donner que des
+résultats statistiques d'ensemble seuls décrits par la théorie quantique, sans forcément
+permettre d'accéder à la réalité ultime des particules.
+
 
 Lire plus loin "ordinateur quantique"
 

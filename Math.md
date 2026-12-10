@@ -47,8 +47,6 @@ permettre d'accéder à la réalité ultime des particules."
 ### calcul de l'angle optimal
 
 "Une mesure du coefficient de corrélation avec un écart angulaire de 22,5 ° entre les deux polariseurs permet donc de mieux valider le résultat de la mesure (écart maximum de 2(√(2) - 1)  entre la mesure et le seuil de l'inégalité de Bell,  le plus grand possible par rapport à l'écart-type associé à cette mesure, permettant ainsi de mieux valider cette dernière)."
-
-Pour n=3,  Tn (θ) = 3cos(2θ ) - cos(6θ) , on peut donner  sa représentation graphique :
      
 <img width="558" height="322" alt="image" src="https://github.com/user-attachments/assets/30ec8948-7b54-40fa-923a-0625f2b3b077" />
 

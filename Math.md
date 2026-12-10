@@ -45,7 +45,7 @@ observées une fois que l'éloignement entre elles a eu lieu; ces variables sont
 résultats statistiques d'ensemble seuls décrits par la théorie quantique, sans forcément
 permettre d'accéder à la réalité ultime des particules."
 
-### calcul de l'angle optimal
+### calcul de l'angle optimal entre polariseurs
 
 "Une mesure du coefficient de corrélation avec un écart angulaire de 22,5 ° entre les deux polariseurs permet donc de mieux valider le résultat de la mesure (écart maximum de 2(√(2) - 1)  entre la mesure et le seuil de l'inégalité de Bell,  le plus grand possible par rapport à l'écart-type associé à cette mesure, permettant ainsi de mieux valider cette dernière)."
      

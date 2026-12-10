@@ -14,7 +14,8 @@ Source https://fr.wikipedia.org/wiki/Intrication_quantique
 
 Alain Aspect a reçu le prix Nobel de physique pour ses travaux sur l’intrication quantique en 2022  
 
-<img width="365" height="136" alt="image" src="https://github.com/user-attachments/assets/8b493b90-699b-43ac-84ea-baaa884f60e3" />
+<img width="402" height="220" alt="image" src="https://github.com/user-attachments/assets/4fdf6d6d-3b02-43e9-a2d3-23ad4ec2690d" />
+
 
 ## dispositif expérimental
 

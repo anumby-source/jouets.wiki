@@ -36,6 +36,7 @@ vitesse de la lumière) pour la transmission de matière ou d'information, soit 
 de réalité locale (un système physique observable est borné par un domaine d'espace-
 temps à l'intérieur duquel se déroulent les phénomènes et expériences, sans
 interférence de l'extérieur).
+
 Refusant alors chacune de ces deux transgressions, Einstein en arrive à penser en
 1935 [1] , à l'inverse du physicien Bohr, que le formalisme quantique est incomplet, qu'il
 manque des éléments à cette théorie, appelés souvent par la suite des "variables
@@ -45,6 +46,8 @@ observées une fois que l'éloignement entre elles a eu lieu; ces variables sont
 résultats statistiques d'ensemble seuls décrits par la théorie quantique, sans forcément
 permettre d'accéder à la réalité ultime des particules.
 
+[1] "Can Quantum-Mechanical Description of Physical Reality Be Considered Complete ?"
+Einstein, Podolsky, Rosen , Physical Review, vol. 47, 1935
 
 Lire plus loin "ordinateur quantique"
 

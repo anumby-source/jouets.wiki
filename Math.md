@@ -44,8 +44,20 @@ observées une fois que l'éloignement entre elles a eu lieu; ces variables sont
 résultats statistiques d'ensemble seuls décrits par la théorie quantique, sans forcément
 permettre d'accéder à la réalité ultime des particules."
 
+### calcul de l'angle optimal
+
+"Une mesure du coefficient de corrélation avec un écart angulaire de 22,5 ° entre les deux polariseurs permet donc de mieux valider le résultat de la mesure (écart maximum de 2(√(2) - 1)  entre la mesure et le seuil de l'inégalité de Bell,  le plus grand possible par rapport à l'écart-type associé à cette mesure, permettant ainsi de mieux valider cette dernière)."
+
+Pour n=3,  Tn (θ) = 3cos(2θ ) - cos(6θ) , on peut donner  sa représentation graphique :
+     
+<img width="558" height="322" alt="image" src="https://github.com/user-attachments/assets/30ec8948-7b54-40fa-923a-0625f2b3b077" />
+
+Le maximum de  T3  apparaît pour θ = π/8   = 22,5 ° (ou x = 1/2  ),  C'est cet écart angulaire optimal de 22,5 ° qui a été retenu dans l'expérience d'Aspect [4]
+
 [1] "Can Quantum-Mechanical Description of Physical Reality Be Considered Complete ?"
 Einstein, Podolsky, Rosen , Physical Review, vol. 47, 1935
+
+[4] "Si Einstein avait su", Alain Aspect, Odile Jacob, 2025
 
 [Bell](https://github.com/anumby-source/jouets/blob/main/Des%20ine%CC%81galite%CC%81s%20de%20Bell_compresse%CC%81.pdf)
 
